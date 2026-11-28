@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fragments Read by Hand</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>html{color-scheme:light} body{margin:0} 
+/* One catalogue table, ordered by number; catalogue numbers in mono like shelfmarks. */
+:root{
+  --bg:#eef0ee; --sheet:#fafbf9; --ink:#1b2321; --muted:#57615d; --rule:#d3d8d4;
+  --lapis:#1f4e8c; --ochre:#9a6a17; --birch:#c9cfc9; --hatch:#b9c0ba; --red:#9b3b2a;
+  --display:"Gentium Book Plus","Noto Serif",Georgia,serif;
+  --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#141917; --sheet:#1b2220; --ink:#e3e8e5; --muted:#9aa5a0; --rule:#2f3835;
+  --lapis:#8fb2e8; --ochre:#e0b060; --birch:#3a4441; --hatch:#4a5550; --red:#e08a76; color-scheme:dark }}
+:root[data-theme="dark"]{
+  --bg:#141917; --sheet:#1b2220; --ink:#e3e8e5; --muted:#9aa5a0; --rule:#2f3835;
+  --lapis:#8fb2e8; --ochre:#e0b060; --birch:#3a4441; --hatch:#4a5550; --red:#e08a76; color-scheme:dark }
+body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);margin:0;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:1180px;margin:0 auto;padding-block:44px 64px;display:flex;flex-direction:column;gap:32px}
+header{display:flex;flex-direction:column;gap:12px;max-width:800px}
+.eyebrow{font:500 12.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+h1{font:700 clamp(32px,5.6vw,46px)/1.08 var(--display);margin:0;text-wrap:balance}
+h2{font:700 25px/1.2 var(--display);margin:0;text-wrap:balance}
+p{margin:0;max-width:72ch} .lede{font:400 20px/1.5 var(--display)}
+section{display:flex;flex-direction:column;gap:14px}
+i,em{font-family:var(--display);font-style:italic}
+.sht{font:500 .95em var(--mono);white-space:nowrap}
+a{color:var(--lapis)} a.sht{text-underline-offset:2px} a:focus-visible,button:focus-visible{outline:2px solid var(--ochre);outline-offset:2px}
+.small{font-size:14px;color:var(--muted)}
+.stats{display:flex;flex-wrap:wrap;gap:10px}
+.stats button{font:inherit;background:var(--sheet);border:1px solid var(--rule);color:var(--ink);padding:8px 14px;cursor:pointer;display:flex;align-items:baseline;gap:8px;border-radius:2px}
+.stats button b{font:700 22px var(--display);font-variant-numeric:tabular-nums;color:var(--lapis)}
+.stats button span{font-size:13.5px;color:var(--muted)}
+.stats button[aria-pressed="true"]{border-color:var(--lapis);box-shadow:inset 0 -3px 0 var(--lapis)}
+.tablewrap{overflow-x:auto;border:1px solid var(--rule);background:var(--sheet)}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:8px 10px;overflow-wrap:break-word;border-bottom:1px solid var(--rule);vertical-align:top}
+thead th{font:600 11.5px var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);background:var(--bg);position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+td.k{white-space:nowrap} a.img{font-size:12px;color:var(--muted)} td.vol{white-space:nowrap;color:var(--muted);font-size:13.5px}
+td.lab{color:var(--muted);font-size:13.5px} td.xl{font-size:13.5px}
+td.basis{color:var(--muted);font-size:13.5px}
+table.main{table-layout:fixed}
+table.main th:nth-child(1){width:11%} table.main th:nth-child(2){width:6%} table.main th:nth-child(3){width:11%} table.main th:nth-child(4){width:36%} table.main th:nth-child(5){width:14%} table.main th:nth-child(6){width:22%}
+@media (max-width:760px){ table{font-size:13px} th,td{padding:6px 6px} td.lab,td.basis,td.xl{font-size:12px} table.main td.k,table.main td.vol{white-space:normal} thead th{letter-spacing:0;font-size:10.5px} }
+@media (max-width:600px){ table.main th:nth-child(3),table.main td:nth-child(3){display:none} table.main th:nth-child(1){width:19%} table.main th:nth-child(2){width:9%} table.main th:nth-child(4){width:34%} table.main th:nth-child(5){width:16%} table.main th:nth-child(6){width:22%} }
+tr[hidden]{display:none}
+.tag{display:inline-block;font:600 10.5px var(--body);letter-spacing:.04em;text-transform:uppercase;padding:0 5px;border:1px solid currentColor;border-radius:2px;color:var(--ochre);margin-left:2px;white-space:nowrap}
+.tag.q{color:var(--muted)}
+.lost{display:inline-block;font:600 10.5px var(--body);letter-spacing:.04em;text-transform:uppercase;padding:0 5px;border-radius:2px;background:var(--red);color:var(--sheet);margin-left:2px;white-space:nowrap}
+footer{font-size:13.5px;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;display:flex;flex-direction:column;gap:6px;max-width:900px}
+ 
+.ev{background:var(--sheet);border:1px solid var(--rule);padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0;scroll-margin-top:16px}
+.ev h3{font:700 20px/1.25 var(--display);margin:0;text-wrap:balance}
+.ev .meta{font-size:13.5px;color:var(--muted)}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media (max-width:760px){.pair{grid-template-columns:1fr}}
+.col{display:flex;flex-direction:column;gap:6px;min-width:0}
+.col h4{font:600 11.5px var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:0}
+.frag{font:13.5px/1.7 var(--mono);overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;margin:0}
+.lib{font:16px/1.65 var(--display);margin:0;overflow-wrap:anywhere}
+code{overflow-wrap:anywhere}
+mark{background:color-mix(in srgb,var(--ochre) 28%,transparent);color:inherit;border-radius:2px;padding:0 1px}
+.cut{color:var(--muted)}
+nav.top{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
+.toc{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:13.5px}
+.toc a{font-family:var(--mono)}
+.fig{margin:4px 0 0;font-size:13px;color:var(--muted)}
+ 
+.cmp{display:grid;grid-template-columns:auto minmax(0,5fr) minmax(0,7fr);gap:0 14px;align-items:baseline}
+.cmp>div{padding:5px 0;border-top:1px solid var(--rule);min-width:0}
+.cmp .sec{grid-column:1/-1;border-top:0;padding-top:14px;font:600 11.5px var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.cmp .ln{font:12.5px var(--mono);color:var(--muted);white-space:nowrap}
+.cmp .ref{font:12.5px var(--mono);color:var(--muted);white-space:nowrap;margin-right:8px}
+.cmp .none{color:var(--muted);font-size:13.5px}
+@media (max-width:760px){.cmp{grid-template-columns:auto minmax(0,1fr)} .cmp .par{grid-column:2;border-top:0;padding-top:0} .cmp .par.empty{display:none}}
+</style></head><body>
+<main>
+<nav class="top"><a href="index.html">← Findings</a> <a href="evidence-1.html">Undetermined fragments</a> <a href="evidence-2.html">Genre-labelled fragments</a> <a href="evidence-3.html">Other hits</a> <a href="evidence-4.html">SHT VIII and XI</a> <a href="evidence-5.html">British Library</a> <a href="evidence-6.html">Through Chinese</a> <a href="evidence-7.html">St Petersburg</a> <b>Read by hand</b></nav>
+<header><div class="eyebrow">Central Asian Sanskrit fragments · evidence</div><h1>Fragments Read by Hand</h1><p>Fragments for which the searches gave a lead and which were then read line by line against the text.</p>
+<p class="small">Highlighted: the wording of the fragment and the wording of the parallel that corresponds. Only lines with a counterpart are shown. Taishō references give page, column and line.</p></header>
+<div class="toc"><a href="#sht-1946">1946</a><a href="#sht-1837">1837</a><a href="#sht-4232">4232</a><a href="#sht-1439">1439, 1753, 1986</a><a href="#sht-4604">4604 + 1429</a><a href="#sht-1877">1877 (and 1158)</a><a href="#sht-1883">1883</a><a href="#sht-950">950</a><a href="#sht-1992">1992</a><a href="#bl-or-15009-121">Or.15009/121</a><a href="#bl-or-15010-40">Or.15010/40</a><a href="#bl-or-15007-537">Or.15007/537</a><a href="#bl-or-15007-329">Or.15007/329</a><a href="#bl-or-15009-468">Or.15009/468</a><a href="#sht-1252">1252</a><a href="#sht-1185">1185</a><a href="#sht-1380">1380</a><a href="#sht-1574">1574</a><a href="#sht-1622">1622</a><a href="#sht-1636">1636</a><a href="#sht-2094">2094</a><a href="#sht-2127">2127</a><a href="#sht-4501">4501</a><a href="#sht-1327">1327</a><a href="#sht-3421">3421 + 1958 + 3921; 3961</a><a href="#sht-4474">4474</a><a href="#sht-1505">1505</a><a href="#sht-1855">1855</a><a href="#sht-1916">1916</a><a href="#sht-2070">2070</a><a href="#sht-3030">3030</a><a href="#sht-3316">3316</a><a href="#sht-3633">3633</a><a href="#sht-4243">4243</a><a href="#sht-23">23</a><a href="#sht-1630">1630</a><a href="#sht-1665">1665</a><a href="#sht-1641">1620 and 1641</a></div>
+<article class="ev" id="sht-1946">
+  <h3><span class="sht">SHT 1946</span> · Jñānaprasthāna, on the fetters (T 1544, 931c10–20)</h3>
+  <div class="meta">SHT VIII; left corner, five lines a side; printed as undetermined. Found by the terms it shares, in order, with the Chinese. The older translation (T 1543, 787b) has the same passage. The Sanskrit of the Jñānaprasthāna is lost but for fragments. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Taishō 1544</div>
+<div class="sec">Side A</div>
+<div class="ln">A1</div><div class="frag"><mark>(ārūpya)pratisaṁyuktā ekatriṁśa(t)</mark> ///</div><div class="lib par"><span class="ref">T 1544, 931c10</span>九十八隨眠中，三十六欲界繫，三十一色界繫，<mark>三十一無色界繫</mark></div>
+<div class="ln">A2</div><div class="frag"><mark>kāmadhātuparyāpa(nna)</mark> ///</div><div class="lib par"><span class="ref">931c12</span><mark>諸結墮欲界</mark>，彼結在欲界耶？</div>
+<div class="ln">A3–4</div><div class="frag"><mark>kāmadhātupa(ryāpanna)</mark> /// <mark>kāmadhātuparyā(panna)</mark> ///</div><div class="lib par"><span class="ref">931c12</span>答：應作四句。<mark>有結墮欲界</mark>，彼結非在欲界</div>
+<div class="ln">A5</div><div class="frag">… tāni <mark>kāmadhātā(v)</mark> ///</div><div class="lib par"><span class="ref">931c13</span>彼結非<mark>在欲界</mark></div>
+<div class="sec">Side B</div>
+<div class="ln">B1</div><div class="frag"><mark>(parya)vasthitaḥ māraḥ pāpī(yān)</mark> ///</div><div class="lib par"><span class="ref">931c13</span>謂：纏所纏色界沒，起欲界中有；及<mark>惡魔</mark>住梵世，<mark>纏所纏</mark>故，訶拒如來</div>
+<div class="ln">B2–3</div><div class="frag"><mark>kāmadhātuparyāpa(nna)</mark> /// <mark>paryāpannā</mark> ///</div><div class="lib par"><span class="ref">931c15</span>有結在欲界，彼結非<mark>墮欲界</mark> …</div>
+<div class="ln">B4</div><div class="frag">… te yena <mark>paryava(sthānena)</mark> ///</div><div class="lib par"><span class="ref">931c16</span>謂：<mark>纏所纏</mark>欲界沒，起色界中有</div>
+<div class="ln">B5</div><div class="frag">(saṁyojanā)ni <mark>kāmadhātuparyāpannā(ni)</mark> ///</div><div class="lib par"><span class="ref">931c18</span>有結<mark>墮欲界</mark>，彼結亦在欲界</div>
+  </div>
+  <p class="fig">Lines B2–B5 are placed by the recurring phrase only.</p>
+</article>
+<article class="ev" id="sht-1837">
+  <h3><span class="sht">SHT 1837</span> · Jñānaprasthāna, on the cultivation of the knowledges (T 1544, 962a13–22)</h3>
+  <div class="meta">SHT VIII; middle of a leaf, five lines a side; “Abhidharma text”. The fragment has the end of one tetralemma and the beginning of the next. Which pair it is follows from side B: there the knowledge of cessation is the second member, and the list before it names the insight into cessation among the cases where neither is cultivated. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Taishō 1544</div>
+<div class="sec">Side A: the end of the tetralemma on the knowledges of suffering and of origin (neither is cultivated)</div>
+<div class="ln">A1</div><div class="frag">/// <mark>(abhi)samayāntike nirodhe</mark> ///</div><div class="lib par"><span class="ref">T 1544, 962a13</span>有俱不修。謂：<mark>入現觀滅</mark>法、類智，道法智時</div>
+<div class="ln">A2</div><div class="frag">/// <mark>pratilabdhakaṁ laukikaṁ jñā(naṁ)</mark> ///</div><div class="lib par"><span class="ref">962a15</span><mark>已得世俗智</mark>現在前時</div>
+<div class="ln">A3</div><div class="frag">/// <mark>(samuda)yajñāne śaikṣo dṛṣṭa(padaḥ)</mark> ///</div><div class="lib par"><span class="ref">962a14</span><mark>學見迹</mark>、阿羅漢，已得無漏智現在前，非苦、<mark>集智</mark>時</div>
+<div class="ln">A4</div><div class="frag">/// <mark>(aprati)labdhakam api laukikaṁ</mark> ///</div><div class="lib par"><span class="ref">962a16</span><mark>未得世俗智</mark>現在前，俱不修時</div>
+<div class="ln">A5</div><div class="frag">/// <mark>(ni)rodhasamāpannānām asaṁjñi(samāpannānām)</mark> ///</div><div class="lib par"><span class="ref">962a17</span>一切異生染污心、無記心、<mark>無想定、滅定</mark></div>
+<div class="sec">Side B: the next tetralemma, suffering and cessation</div>
+<div class="ln">B1</div><div class="frag">/// <mark>(lau)kikaṁ jñānaṁ saṁmukhīkaroti</mark> ///</div><div class="lib par"><span class="ref"></span><mark>世俗智現在前</mark></div>
+<div class="ln">B2</div><div class="frag">/// <mark>(asaṁjñi)satvānāñ ca devānāṁ</mark> sarva… ///</div><div class="lib par"><span class="ref">962a17</span><mark>無想天</mark>、無漏忍時</div>
+<div class="ln">B3</div><div class="frag">/// <mark>(bhā)vyate na nirodhajñānam</mark> ///</div><div class="lib par"><span class="ref">962a19</span>若修苦智，亦滅智耶？答：應作四句。<mark>有修苦智非滅智</mark></div>
+<div class="ln">B4</div><div class="frag">/// <mark>jñānam abhisamayāntike</mark> ///</div><div class="lib par"><span class="ref">962a20</span>謂：<mark>入現觀</mark>苦法、<mark>類智</mark>時</div>
+<div class="ln">B5</div><div class="frag">/// <mark>nirodhajñānam bhāvyate</mark> ///</div><div class="lib par"><span class="ref">962a21</span><mark>有修滅智</mark>非苦智</div>
+  </div>
+  <p class="fig">The members of the list on side A stand in a slightly different order from Xuanzang’s; B1 has no counterpart at this point of the Chinese.</p>
+</article>
+<article class="ev" id="sht-4232">
+  <h3><span class="sht">SHT 4232</span> · Jñānaprasthāna, on the fetters (T 1543, 791a; T 1544, 933c–934b) — plausible</h3>
+  <div class="meta">SHT X; middle of a leaf; “probably Abhidharma”. The editors restore samudayajñāne utpanne nirodhajñāne ’nutpanne and compare the Kośabhāṣya. The same formulas are repeated for every pair of fetters in this chapter of the Jñānaprasthāna; the fragment names anger (pratigha) and, it seems, views. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Taishō 1543 / 1544</div>
+<div class="sec">Side A</div>
+<div class="ln">A2</div><div class="frag">/// <mark>(kā)mebhya avīta(rāgasya)</mark> ///</div><div class="lib par"><span class="ref">T 1543, 791a28</span>云何有瞋恚無失願？答曰：<mark>欲愛未盡</mark></div>
+<div class="ln">A3</div><div class="frag">/// <mark>(bhāva)nāprahātavyaṁ</mark> dṛṣṭisaṁ(yojana) ///</div><div class="lib par"><span class="ref">791a29</span>習智已生、盡智未生，<mark>欲界思惟所斷法</mark>瞋恚未盡</div>
+<div class="ln">A5</div><div class="frag">/// <mark>(saṁ)yukto na pratigha(saṁyojanena)</mark> ///</div><div class="lib par"><span class="ref"></span>（云何有失願無瞋恚）</div>
+<div class="sec">Side B</div>
+<div class="ln">B1</div><div class="frag">/// <mark>(bhāva)nāprahātavyam</mark> a(prahīṇam) ///</div><div class="lib par"><span class="ref">T 1544, 934a</span><mark>於修所斷法</mark>，有 … 結未斷</div>
+<div class="ln">B2</div><div class="frag">/// <mark>(saṁ)yojanena saṁyukto</mark> ///</div><div class="lib par"><span class="ref"></span>有 … <mark>結繫</mark></div>
+<div class="ln">B3</div><div class="frag">/// <mark>(samudaya)jñāne utpanne nirodhajñāne (’nutpanne)</mark> ///</div><div class="lib par"><span class="ref">934a2</span><mark>集智已生，滅智未生</mark></div>
+<div class="ln">B4</div><div class="frag">/// <mark>nirodhajñāne u(tpanne)</mark> ///</div><div class="lib par"><span class="ref">934a4</span><mark>滅智已生</mark>，道智未生</div>
+  </div>
+  <p class="fig">The reading dṛṣṭisaṁ(yojana) in A3 is mine for the printed dṛṣṭisa[ty].; the place within the chapter is not fixed.</p>
+</article>
+<article class="ev" id="sht-1439">
+  <h3><span class="sht">SHT 1439, 1753, 1986</span> · A treatise with the Mahāvibhāṣā’s tetralemmas on the attainments (cf. T 1545, 852c–856b) — plausible</h3>
+  <div class="meta">SHT VI 1439 (with SHT X 3279, joined to it by the editors), VII 1753 and VIII 1986; the editors compare the three for the phrase āsvādanāsaṁprayukta. In the Mahāvibhāṣā this is the commentary on the Jñānaprasthāna’s chapter on concentration: for each kind of dhyāna, which attainments have it as cause, as immediate antecedent, as object, each case with a count. The questions agree and so does one count with its list; other counts differ. SHT XII (Ergänzungen, p. 471) adds SHT XII 6604 as probably of the same manuscript; that volume is not held here. As K. Kano reports it, piece c of 6604 reads (kṛt)[s]n. c=ā[k]āśānan(t)[yāy]. … śuddhaka[mā] on one side and [t]. vat=triṇi dravyā … [saṃ]prayukta[m] on the other: the sphere of infinite space, the pure attainment and a count of dravyas, as here. SHT XII and XIII do not name the text (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Taishō 1545</div>
+<div class="sec">SHT 1439, side A</div>
+<div class="ln">A1</div><div class="frag">/// <mark>(āsvādanāsaṁpray)uktaprathamadhyānahetukāny</mark> … <mark>āsvādanāsaṁprayuktaprathamadhyānasamanant(arāṇi)</mark> ///</div><div class="lib par"><span class="ref">T 1545, 852c22</span>問：若等至隨以何<mark>味相應靜慮為因</mark>，即以彼<mark>為等無間</mark>耶？</div>
+<div class="ln">A2</div><div class="frag">/// <mark>(ās)v(ā)danāsaṁprayuktaprathamadhyānasamanantarāṇy api tāni syur āsvādanāsaṁpra(yukta…)</mark> ///</div><div class="lib par"><span class="ref">856a27</span>問：若等至隨以何<mark>味相應靜慮為等無間</mark>，即以彼為所緣耶？</div>
+<div class="ln">A3</div><div class="frag">/// <mark>paṁcābhijñāś catvāry apramāṇā(ni)</mark> ///</div><div class="lib par"><span class="ref">856b03</span>此有十三。謂：<mark>四無量</mark>、初二解脫、前四勝處、<mark>三通</mark>所依</div>
+<div class="sec">SHT 1439, side B</div>
+<div class="ln">Bx</div><div class="frag">/// <mark>vimokṣaś catvāry abhibhvāya(tanāni)</mark> ///</div><div class="lib par"><span class="ref">856b04</span><mark>初二解脫、前四勝處</mark></div>
+<div class="ln">Bz</div><div class="frag">/// yāvat <mark>paṁca dravyāṇi svabhūmikāni</mark> trīṇi <mark>śuddhak(a)</mark>… ///</div><div class="lib par"><span class="ref">856b08</span>此有四。謂：<mark>自地</mark>味相應、<mark>淨</mark>、二通所依</div>
+<div class="sec">SHT 1753</div>
+<div class="ln">Ay</div><div class="frag">/// <mark>paṁcābhijñāś catvāry apramāṇā</mark> ///</div><div class="lib par"><span class="ref">856b03</span><mark>四無量</mark> … <mark>三通</mark>所依</div>
+<div class="ln">Az</div><div class="frag">/// <mark>(āsvādanā)saṁprayuktaprathamadhyānahetu</mark>… ///</div><div class="lib par"><span class="ref"></span><mark>味相應初靜慮為因</mark></div>
+<div class="ln">B1</div><div class="frag">/// <mark>(āsvāda)nāsaṁprayuktaprathamadhyānālaṁ(bana)</mark> ///</div><div class="lib par"><span class="ref">856b02</span>有等至以<mark>味相應初靜慮為</mark>等無間，而非<mark>所緣</mark></div>
+<div class="ln">B2</div><div class="frag">/// <mark>(tra)yodaśa dravyāṇi</mark> śuddhakānāsravā… ///</div><div class="lib par"><span class="ref">856b03</span><mark>此有十三</mark></div>
+<div class="ln">B3</div><div class="frag">/// caturdaśa dravyāṇi ///</div><div class="lib par"><span class="ref">856b05</span>此有十 (the count differs)</div>
+<div class="sec">SHT 1986</div>
+<div class="ln">A2–3</div><div class="frag">/// <mark>(da)śa kṛtsnāyatanāny</mark> … yathā <mark>trayodaśa dravyā(ṇi)</mark> ///</div><div class="lib par"><span class="ref"></span><mark>十遍處</mark> … <mark>此有十三</mark></div>
+<div class="ln">A4, B4</div><div class="frag">/// <mark>praṇidhijñānaṁ</mark> ///</div><div class="lib par"><span class="ref"></span><mark>願智</mark>所依</div>
+<div class="ln">B3</div><div class="frag">/// (dvau) <mark>vimokṣau</mark> ca | <mark>śuddhakākā(śānantyāyatana)</mark> ///</div><div class="lib par"><span class="ref"></span><mark>淨</mark>無漏<mark>空無邊處</mark>，即彼<mark>解脫</mark></div>
+  </div>
+  <p class="fig">Not Xuanzang’s text word for word. Whether it is another recension of the Mahāvibhāṣā or another commentary of the kind is open.</p>
+</article>
+<article class="ev" id="sht-4604">
+  <h3><span class="sht">SHT 4604 + 1429</span> · Saṃyuktāgama 1172–1173 (T 99, 313c25–314a13)</h3>
+  <div class="meta">SHT XI 4604 and SHT VI 1429, joined by the editors as one leaf (no. 92), both printed as undetermined; the editors note the closing exhortation as a phrase found at the end of many sūtras. What follows it is the opening of the next sūtra of the Chinese collection, on knowing the arising and passing of all things that bring suffering and seeing sense pleasures as a pit of coals (Pāli SN 35.203). No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · the leaf (both pieces) · Taishō 99</div>
+<div class="sec">Side A: the end of sūtra 1172, then 1173</div>
+<div class="ln">A1</div><div class="frag"><mark>śrāvakānāṁ karaṇīyam anukaṁpakena</mark> ///</div><div class="lib par"><span class="ref">T 99, 313c25</span><mark>大師慈悲安慰弟子，為其所作</mark>；我今已作</div>
+<div class="ln">A2</div><div class="frag">(vṛkṣamū)<mark>lāni śūnyāgārāṇi</mark> parvata- ///</div><div class="lib par"><span class="ref">313c27</span><mark>於空閑樹下，房舍清淨</mark>，敷草為座，露地、塚間</div>
+<div class="ln">A3</div><div class="frag">(dhyāya)<mark>dhvaṁ mā paścād vipratisāriṇo bhavi(ṣyatha)</mark> ///</div><div class="lib par"><span class="ref">313c28</span><mark>精勤禪思，慎莫放逸，令後悔恨</mark></div>
+<div class="ln">A3–4</div><div class="frag">/// (asta)<mark>gamaś cāsvādaś cādīnavaś ca niḥsa(raṇaṁ)</mark> ///</div><div class="lib par"><span class="ref">314a3</span>多聞聖弟子於一切苦法<mark>集、滅、味、患、離</mark>如實知見</div>
+<div class="ln">A5</div><div class="frag">… bhavaṁti <mark>yathāsya kāmāṁ jānataḥ kā(meṣu)</mark> ///</div><div class="lib par"><span class="ref">314a5</span><mark>如是觀察五欲已，於五欲</mark>貪、欲愛、欲念、欲著</div>
+<div class="sec">Side B</div>
+<div class="ln">B1</div><div class="frag"><mark>cittaṁ na paryādāya tiṣṭhati</mark> | <mark>cāraś cānen(a)</mark> ///</div><div class="lib par"><span class="ref">314a6</span><mark>不永覆心</mark>，<mark>知其欲心行處</mark>、住處</div>
+<div class="ln">B1–2</div><div class="frag">/// (abhi)<mark>dhyā loke daurmanasyaṁ pāpakā a(kuśalā)</mark> ///</div><div class="lib par"><span class="ref">314a8</span><mark>世間貪、憂、惡不善法</mark>不漏其心</div>
+<div class="ln">B3</div><div class="frag">(ā)<mark>dīnavaś ca niḥsaraṇaṁ ca yathābhū(taṁ)</mark> ///</div><div class="lib par"><span class="ref">314a9</span>云何名為多聞聖弟子於一切苦法集、滅、味、<mark>患、離如實知見</mark>？</div>
+<div class="ln">B4</div><div class="frag"><mark>samudayaḥ ayaṁ duḥkhanirodha(ḥ)</mark> ///</div><div class="lib par"><span class="ref">314a10</span>於此苦聖諦如實知，<mark>此苦集、此苦滅</mark>、此苦滅道跡聖諦如實知</div>
+<div class="ln">B5</div><div class="frag"><mark>dharmāṇāṁ samudayaś cāstagamaś ca</mark> pū(rvavad) ///</div><div class="lib par"><span class="ref">314a12</span>是名多聞聖弟子於<mark>一切苦法集、滅</mark>、味、患、離如實知見</div>
+  </div>
+  <p class="fig"></p>
+</article>
+<article class="ev" id="sht-1877">
+  <h3><span class="sht">SHT 1877 (and 1158)</span> · A series of sūtras on practising even for a finger-snap, Ekottarikāgama type (the parallel with Tridaṇḍamālā 4.2: J.-U. Hartmann, SHT XIII)</h3>
+  <div class="meta">SHT VIII 1877 and SHT V 1158 (“Lehrbegriffe”), probably one manuscript: five-line leaves of the same height and script. Compared with Tridaṇḍamālā 4.2, which quotes one item of the series. The Pāli has the series as the second finger-snap chapter of the Ones (AN 1.394–574); two short Chinese sūtras (T 604, T 605) give other stretches. The Gilgit Ekottarikāgama does not have it. SHT XIII (Ergänzungen) already has the parallel with Tridaṇḍamālā 4.2 (J.-U. Hartmann, letter of October 2021), with these readings: A2 ends antatt; A3 (anirākṛtadh)[yā]y[ī] vipaśyanayā; A5 (sa)[mā]dadhāti śrāddhāṃ pratilabh, given as probable; B3 (a)cchaṭāsaṃghātamātram=api (reported by K. Kano; SHT XIII is not held here). Added here: the series as a whole and SHT 1158.</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Tridaṇḍamālā 4.2</div>
+<div class="ln">1877 A2</div><div class="frag">/// <mark>(stoka)stokaṁ muhūrtamuhūrtam anta(to)</mark> ///</div><div class="lib par"><span class="ref">TDM 4.2 [2]</span><mark>stokastokaṃ muhūrtamuhūrtam antato</mark> ’cchaṭāsaṃghātamātrakam api</div>
+<div class="ln">1877 A4</div><div class="frag">/// (bu)ddham <mark>ākārataḥ samanu(smarati)</mark> ///</div><div class="lib par"><span class="ref">[2]</span>tathāgatam <mark>ākārataḥ samanusmarati</mark></div>
+<div class="ln">1877 B4, A5</div><div class="frag">/// <mark>upasthāpayati damayati</mark> /// … /// (samā)dadhāti <mark>śraddhāṁ pratila(bhate)</mark> ///</div><div class="lib par"><span class="ref">[3]</span>cittaṃ sthāpayati saṃsthāpayaty <mark>upasthāpayati damayati</mark> … samādhatte | <mark>śraddhāṃ pratilabhate</mark></div>
+<div class="ln">1877 B5, A3, B2</div><div class="frag">/// <mark>(śāsa)nakaraḥ anirākṛ(tadhyāyī)</mark> /// … (dhyā)yī vipaśyanayā <mark>samanvā(gato)</mark> /// … <mark>(svakā)rthayogam anuyuktaḥ a(garhito)</mark> ///</div><div class="lib par"><span class="ref">[4]</span>śāstuḥ <mark>śāsanakaro ’nirākṛtadhyāyī</mark> vidarśanayā <mark>samanvāgato</mark> … <mark>svārthayogam anuyukto</mark> viharaty <mark>agarhito</mark></div>
+<div class="sec">The same formula with other objects (not in the anthology)</div>
+<div class="ln">1877 B3, A1</div><div class="frag">/// (a)cchaṭāsaṁghātamātram api amṛ(taṁ) /// … || yathā amṛtaṁ dhātu- ///</div><div class="lib par"><span class="ref"></span>(the deathless element; then an abridgement: “as for the deathless element, so …”)</div>
+<div class="ln">1158</div><div class="frag">/// kāyagatā smṛ(tiḥ) /// … -anusmṛtiṁ anityasaṁjñām anitye duḥkhas(aṁjñām) /// … (acchaṭāsaṁghāta)mātram api cakṣur anityam iti samanupaśyati ///</div><div class="lib par"><span class="ref"></span>(mindfulness of the body; the notions of impermanence and of suffering in the impermanent: T 605 無常想、無常為苦想)</div>
+  </div>
+  <p class="fig">Not the Tridaṇḍamālā itself, which has one item only.</p>
+</article>
+<article class="ev" id="sht-1883">
+  <h3><span class="sht">SHT 1883</span> · The great robber and the bad monk, in triads: as in the Sarvāstivāda Vinaya, section of threes (T 1435, 356a13–b19)</h3>
+  <div class="meta">SHT VIII. Found while the Pāli was collated: the Shisonglü has the text in its numerical section (毘尼增一, threes), as three triads, each told of the robber and then of the bad monk. The fragment agrees with it where the Pāli (AN 5.103, 3.50) does not: the monk on rough ground is of bad conduct and rotten within; the thicket is wrong view, given with the whole formula down to the arhats; the robber’s strength is that of his limbs (ūru-bala, 脚力); the supports are counted in triads, not as five. Side B is read first. The order of the later triads differs from the Chinese (there wealth, then the power of the king). No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · 十誦律 (T 1435) and Pāli</div>
+<div class="sec">Side B: the bad monk of the first triad</div>
+<div class="ln">B1</div><div class="frag">/// (saṁghama)dhy(e) utkṣepam āpadyate | <mark>ciraṁ saṁgha(ṁ)</mark> … ///</div><div class="lib par"><span class="ref">T 1435, 356a18–19</span>有惡比丘，久壽作大罪<mark>久住，僧</mark>不能擯</div>
+<div class="ln">B2</div><div class="frag">/// <mark>(duḥśī)lo bhavati pāpadharmā antaḥpūtir avasru(taḥ)</mark> ///</div><div class="lib par"><span class="ref">356a19–20</span>野住者，<mark>破戒內爛流出</mark>，非沙門自言沙門</div>
+<div class="ln">B3</div><div class="frag">/// <mark>(ga)h(a)naniśrito bhavati | mithyādṛṣṭir bhavati</mark> vipar(ītadarśī) ///</div><div class="lib par"><span class="ref">356a21; AN 5.103</span><mark>嶮住者，邪見</mark>、不如實說 · Pāli: gahananissito hoti … micchādiṭṭhiko hoti</div>
+<div class="ln">B4</div><div class="frag">/// <mark>(pha)lavipāko | nāsty ayaṁ loko … nāsti mātā nāsti pitā</mark> ///</div><div class="lib par"><span class="ref">356a22</span>無施<mark>無果、無善惡報、無父母世間</mark></div>
+<div class="ln">B5</div><div class="frag">/// <mark>(kṣīṇā me) jāti(r uṣita)ṁ (bra)hmacaryaṁ kṛtaṁ karaṇīyaṁ nāp(aram)</mark> ///</div><div class="lib par"><span class="ref">356a23–24</span>無阿羅漢、無須陀洹 … 無今世無後世、<mark>無得證法</mark></div>
+<div class="sec">Side A: the triads that follow</div>
+<div class="ln">A1</div><div class="frag">/// … karma karoti | <mark>tasyaivaṁ bhavati</mark> ///</div><div class="lib par"><span class="ref">356b12</span><mark>作是念</mark>：有道我者，此人助我 · Pāli: tassa evaṁ hoti</div>
+<div class="ln">A2–3</div><div class="frag">/// <mark>(ba)laniśrito bhavati | kathaṁ balaniśrito bhavati</mark> | ūru-bal(a)… /// … balaniśrito bhavati | kathaṁ balaniḥś(rito) ///</div><div class="lib par"><span class="ref">356a15–16; b10–11</span><mark>強力住。云何強力住</mark>？謂手力<mark>脚力</mark> … 依力住。云何依力住</div>
+<div class="ln">A4</div><div class="frag">/// <mark>kathaṁ bhoganiśrito bhavati | āḍhyo</mark> ///</div><div class="lib par"><span class="ref">356a29–b1</span><mark>云何名多有財物？大有</mark>田宅人民財寶 · Pāli: aḍḍho hoti mahaddhano mahābhogo</div>
+<div class="ln">A5</div><div class="frag">/// <mark>cīvarapiṇḍapātaśayanāsanaglāna(pratyayabhaiṣajyapariṣkāra-)</mark> ///</div><div class="lib par"><span class="ref">356b5–6</span>云何依物住？若多得施物：<mark>衣被、飲食、臥具、醫藥</mark>種種諸物 · Pāli: lābhī hoti cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhārānaṁ</div>
+  </div>
+  <p class="fig">The reading (ga)h(a)na- in B3 follows the parallels and needs the photograph. Whether the leaf is from the Vinaya or from a sūtra collection with the same text is open.</p>
+</article>
+<article class="ev" id="sht-950">
+  <h3><span class="sht">SHT 950</span> · Gaṇḍavyūha, Nidānaparivarta: the verses of the bodhisattvas from the ten directions (vv. 13–26)</h3>
+  <div class="meta">SHT III; middle of a leaf with string hole, much holed, six lines a side; “Sūtra-Fragment”. Compared with Vaidya’s edition (pp. 18–19): the end of the second bodhisattva’s verses, the prose that introduces the third, and his verses. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Gaṇḍavyūha</div>
+<div class="ln">A2</div><div class="frag">/// …bhite | … <mark>kīrṇe samyaksaṁbuddha-āśrame</mark> ||</div><div class="lib par"><span class="ref">v. 13</span>jetāhvaye mahāraṇye mahāvyūhopaśobhite | bodhisattvasamā<mark>kīrṇe samyaksaṃbuddha-āśrame</mark></div>
+<div class="ln">A4</div><div class="frag">/// … <mark>(ani)rvṛteṣu dharmeṣu</mark> …</div><div class="lib par"><span class="ref">v. 16</span><mark>anirvṛteṣu dharmeṣu</mark> nirvāṇaṃ darśayanti te</div>
+<div class="ln">A5</div><div class="frag">/// <mark>saṁkrāntā(n) dv(aya)saṁjñāvi(varji)ta-</mark> …</div><div class="lib par"><span class="ref">v. 17</span>saṃbuddham upa<mark>saṃkrāntān dvayasaṃjñāvivarjitān</mark></div>
+<div class="ln">A6</div><div class="frag">/// <mark>(bud)dhadharmeṣv asaṁbhedya dharmadhātu(tale)ṣu ca | vya-</mark></div><div class="lib par"><span class="ref">v. 19</span><mark>buddhadharmeṣv asaṃbhedā dharmadhātutaleṣu ca | vya</mark>vahāramātrasaṃbheda-</div>
+<div class="ln">B1</div><div class="frag">/// … <mark>dharmapra(bheda)nam || atha khalu</mark></div><div class="lib par"><span class="ref">v. 20</span>padair <mark>dharmaprabhedanam</mark> || 20 || <mark>atha khalu</mark> samantaśrīsamudgatatejorājo bodhisattvo</div>
+<div class="ln">B2</div><div class="frag">/// <mark>(ve)lāyām imā gāthā babhāṣe || paśya … sārasa</mark></div><div class="lib par"><span class="ref">v. 21</span>tasyāṃ <mark>velāyām imā gāthā</mark> abhāṣata | <mark>paśyadhvaṃ sattvasārasya</mark> vipulaṃ jñānamaṇḍalam</div>
+<div class="ln">B3</div><div class="frag">/// … <mark>(samā)kīrṇam</mark> ||</div><div class="lib par"><span class="ref">v. 22</span>nānātīrthya<mark>samākīrṇa</mark>paravādipramardanaḥ</div>
+<div class="ln">B5</div><div class="frag">/// … <mark>pūrṇimāsyā(ṁ) ya(thā)</mark> …</div><div class="lib par"><span class="ref">v. 25</span><mark>pūrṇamāsyāṃ yathā</mark> rātrau bhāsate candramaṇḍalam</div>
+<div class="ln">B6</div><div class="frag">/// … <mark>(vi)tiṣṭhate</mark> …</div><div class="lib par"><span class="ref">v. 26</span><mark>vitiṣṭhate</mark> naiveha taṃ tathā buddhavikurvitam</div>
+  </div>
+  <p class="fig"></p>
+</article>
+<article class="ev" id="sht-1992">
+  <h3><span class="sht">SHT 1992</span> · Saṃyuktāgama 1032 (T 99, 269c8–270a6): Śāriputra with the sick Anāthapiṇḍada — plausible</h3>
+  <div class="meta">SHT VIII; a small piece, four lines a side. The sūtra is short, so its beginning and its end stand on the two sides of one leaf. Madhyamāgama 28 ends with the same meal, but there the sickness formula stands three Taishō pages before it. Saṃyuktāgama 1030–1033 all end alike; only 1032 has Śāriputra. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Taishō 99</div>
+<div class="ln">A a</div><div class="frag">/// <mark>śāripūtrasya</mark> ///</div><div class="lib par"><span class="ref">T 99, 269c9</span>爾時，<mark>尊者舍利弗</mark>聞給孤獨長者身遭苦患</div>
+<div class="ln">A b</div><div class="frag">/// <mark>(a)nāthapiṇḍado gṛ(hapatiḥ)</mark> ///</div><div class="lib par"><span class="ref">269c13</span><mark>長者</mark>遙見尊者舍利弗，扶床欲起</div>
+<div class="ln">A c</div><div class="frag">/// … <mark>pratikkramaḥ</mark> ///</div><div class="lib par"><span class="ref">269c15</span>身諸苦患<mark>轉增無損</mark> (the pains advance, they do not recede)</div>
+<div class="ln">B b</div><div class="frag">/// … <mark>sādhu sā(dhu)</mark> ///</div><div class="lib par"><span class="ref">270a1</span><mark>善哉</mark>！尊者舍利弗！當為居家白衣說深妙法</div>
+<div class="ln">B c</div><div class="frag">/// (anāthapiṇḍada)sya <mark>gṛhapates t(ūṣṇīṁbhāvena)</mark> ///</div><div class="lib par"><span class="ref">270a3</span>尊者舍利弗等<mark>默然受請</mark></div>
+<div class="ln">B d</div><div class="frag">/// <mark>(khādanīyabhoja)nīyena saṁ(tarpayati)</mark> ///</div><div class="lib par"><span class="ref">270a4</span><mark>即設種種淨美飲食</mark>，恭敬供養</div>
+  </div>
+  <p class="fig">SHT XI 5214 (glānāvavāda, Anāthapiṇḍada) is of the same group of sūtras; too short to say which.</p>
+</article>
+<article class="ev" id="bl-or-15009-121">
+  <h3><span class="sht">Or.15009/121</span> · Sarvāstivāda Vinaya: the care of the community’s bedding, as definitions — plausible</h3>
+  <div class="meta">British Library, Hoernle collection (BLSF II.1), no title. The Shisonglü has the same rulings as a run of cases; the fragment gives them as definitions (katame … idam ucyate), so the wording is not the same. The definition lists of the Chinese Vinayamātṛkā texts (T 1435, 410–423; T 1441) do not have these items in this form. Not named in BLSF I–III; the later literature is not checked.</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · 十誦律 (T 1435)</div>
+<div class="ln">A1</div><div class="frag">/// (śa)yanāsanasya … paribhogāḥ katame ///</div><div class="lib par"><span class="ref"></span>(the heading: which are the uses of bedding …)</div>
+<div class="ln">A3</div><div class="frag">/// <mark>na varcakuṇḍikā na pādadhov(anikā)</mark> ///</div><div class="lib par"><span class="ref">T 1435, 467a14</span>不得著僧臥具衣<mark>入大小便處，及洗大小便處</mark>、入浴室</div>
+<div class="ln">A4</div><div class="frag">/// (sāṁghi)kaṁ <mark>śayanāsanaṁ kāyasparś-</mark> ///</div><div class="lib par"><span class="ref">466c29</span>僧臥具，<mark>不聽比丘不著覆身衣便取用</mark></div>
+<div class="ln">A7</div><div class="frag">/// …kṣitavyam | idam ucya(te) ///</div><div class="lib par"><span class="ref"></span>(“this is called …”: the end of a definition)</div>
+<div class="ln">B6</div><div class="frag">/// (bh)ikṣuṇā <mark>cāturdiśaṁ sāṁghikaṁ śay(anāsanam)</mark> ///</div><div class="lib par"><span class="ref">467a5</span><mark>僧臥具</mark>不得不護惜用</div>
+<div class="ln">B7</div><div class="frag">/// <mark>(ā)tapenāgnyāgāre</mark> upanikṣipitavyam <mark>na dhūm(ena)</mark> ///</div><div class="lib par"><span class="ref">467a6–10</span>五事不護惜：水、<mark>日</mark>、塵、垢、揩突 … <mark>向火</mark>炙身，是衣<mark>烟</mark>臭色弊</div>
+  </div>
+  <p class="fig">Not placed: B1–B4 (krośa-, āmiṣasaṃbhoga, saṃmanyitavyam, (pramā)dam āpannaiḥ).</p>
+</article>
+<article class="ev" id="bl-or-15010-40">
+  <h3><span class="sht">Or.15010/40</span> · Śūraṃgamasamādhisūtra: where the samādhi goes, where the Tathāgata goes (T 642, 636a27–b28)</h3>
+  <div class="meta">British Library, Hoernle collection (BLSF II.1: H.143, S.B.61; South Turkestan Brāhmī, main type; folio 36). Printed with no title and not in the volume’s list of Śūraṃgamasamādhi fragments (Or.15010/51, 60, 71, 102, 106, 207). The left part of a leaf, eleven lines a side: the dialogue of Dṛḍhamati with the devaputra, in the order of Kumārajīva’s translation. The wording is fuller than the Chinese in places. The search through Tibetan gave the same passage on its own (D 132, 280b–281b). Not named in BLSF I–III; the later literature is not checked.</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · 首楞嚴三昧經 (T 642)</div>
+<div class="sec">Recto</div>
+<div class="ln">r1</div><div class="frag">(sa)<mark>rvadharm(a) ākāśaviviktatāyāṁ</mark> · yukt. ///</div><div class="lib par"><span class="ref">T 642, 636a27</span><mark>一切法集，虛空相故</mark></div>
+<div class="ln">r2</div><div class="frag">kulaputra <mark>samādhi sarvasatvacittacaritagāmī</mark> ///</div><div class="lib par"><span class="ref">636a29–b1</span>首楞嚴<mark>三昧去至一切眾生心行</mark>，而亦不緣心行取相</div>
+<div class="ln">r4</div><div class="frag">(gā)mī · <mark>na ca buddha«rū(pa)»lakṣaṇavikalpa</mark>darśanagāmī ///</div><div class="lib par"><span class="ref">636b2–3</span>去至一切世界佛所，<mark>而不分別佛身相好</mark></div>
+<div class="ln">r5</div><div class="frag"><mark>buddhadharma</mark>-ādarśanagāmī · <mark>na ca atyant(a)</mark> ///</div><div class="lib par"><span class="ref">636b4–5</span>普能開示<mark>一切佛法，而不至於畢竟盡處</mark></div>
+<div class="ln">r6</div><div class="frag"><mark>(ta)th(ā)gato · taṅgāmī · eṣa sa(m)ā(dh)i</mark> ///</div><div class="lib par"><span class="ref">636b6</span><mark>隨佛所至，是三昧者亦如是至</mark></div>
+<div class="ln">r7–9</div><div class="frag">āha · <mark>parinirvā(ṇa)</mark> /// <mark>parinirvāṇagāmī</mark> · parinirvāy. /// parinirvāṇag(ā)mī · utpannā āha ///</div><div class="lib par"><span class="ref">636b8–11</span>又問：<mark>佛不至涅槃耶</mark>？… 是故如來<mark>不至涅槃</mark> … 恒沙諸佛為是生耶</div>
+<div class="ln">r10</div><div class="frag">/// <mark>(vā)likāsamā b(u)d(dh)(ā)</mark> ///</div><div class="lib par"><span class="ref">636b10</span>過去<mark>恒河沙等諸佛</mark></div>
+<div class="sec">Verso</div>
+<div class="ln">v4–5</div><div class="frag">tathā <mark>utpannā</mark> … <mark>parinirvāya</mark> /// … abhisam(buddh). ///</div><div class="lib par"><span class="ref">636b16–19</span>雖說<mark>諸佛出於世間</mark> … 雖說諸佛<mark>至於涅槃</mark> … 得成道不</div>
+<div class="ln">v6–7</div><div class="frag">āha · <mark>atyanta(ṁ) parinir(vṛto)</mark> … abhisambuddhyānāyā · āha ///</div><div class="lib par"><span class="ref">636b22–23</span>若<mark>一切法畢竟寂滅</mark>，涅槃相者可通達耶</div>
+<div class="ln">v8–9</div><div class="frag"><mark>yatra na</mark> kulaputra tathāgatena <mark>utpāde</mark> /// idaṁ t. (par)inirvāṇa(ṁ) · <mark>yatra na utpādo na ni(r)o(dhaḥ)</mark> ///</div><div class="lib par"><span class="ref">636b25–26</span>如來<mark>不以生住滅出，無生住滅</mark>是名佛出</div>
+<div class="ln">v10</div><div class="frag">āha · nāhaṁ kulaputra <mark>kvacid dharm(e) pratiṣṭhihitvā</mark> ///</div><div class="lib par"><span class="ref">636b26–27</span>汝<mark>住</mark>首楞嚴三昧，能作如是說耶</div>
+<div class="ln">v11</div><div class="frag">(ya)thā <mark>nirmāṇo nirdeśati kvahi so</mark> … <mark>tiṣṭha(t)i</mark> ///</div><div class="lib par"><span class="ref">636b27–28</span>如來<mark>化人，住何法中而有所說</mark></div>
+  </div>
+  <p class="fig">Whether the leaf belongs to the manuscript of one of the six fragments named above is not examined.</p>
+</article>
+<article class="ev" id="bl-or-15007-537">
+  <h3><span class="sht">Or.15007/537</span> · Saṃyuktāgama 263 (T 99, 67a25–b5): effort without cultivation, the hen and her eggs</h3>
+  <div class="meta">British Library, Hoernle collection (BLSF III.1), no title; a narrow strip, six lines a side. The sūtra of the adze handle (Pāli SN 22.101; the hen also in AN 7.67 and MN 16). The aggregates, the one who is not given to cultivation, the list of the aids to awakening and the hen follow one another as in the Chinese. Not named in BLSF I–III; the later literature is not checked.</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Taishō 99</div>
+<div class="sec">Side A</div>
+<div class="ln">A a</div><div class="frag">/// <mark>saṃsk(ā)r(āḥ)</mark> ///</div><div class="lib par"><span class="ref">T 99, 67a25–26</span>此受、想、<mark>行</mark>、識</div>
+<div class="ln">A e</div><div class="frag">/// <mark>(a)nuyuktasya</mark> ///</div><div class="lib par"><span class="ref">67a26</span><mark>不修方便隨順成就</mark></div>
+<div class="ln">A f</div><div class="frag">/// <mark>(ta)t k(a)smād dheto(ḥ)</mark> ///</div><div class="lib par"><span class="ref">67a28</span><mark>所以者何</mark>？不修習故</div>
+<div class="sec">Side B</div>
+<div class="ln">B a</div><div class="frag">/// <mark>(indri)yāṇāṁ paṃcā(nāṁ balānām)</mark> ///</div><div class="lib par"><span class="ref">67a29–b1</span>念處、正勤、如意足、<mark>根、力</mark>、覺、道</div>
+<div class="ln">B b</div><div class="frag">/// (aṇḍā)ni <mark>sā kukkuṭī</mark> ///</div><div class="lib par"><span class="ref">67b1–2</span>譬如<mark>伏鷄</mark>，生子眾多，不能隨時蔭餾</div>
+<div class="ln">B e</div><div class="frag">/// <mark>(a)ṇḍāni</mark> n. ///</div><div class="lib par"><span class="ref">67b2–3</span>而欲令子以觜、以爪<mark>啄卵</mark>自生</div>
+  </div>
+  <p class="fig">The same similes stand in other sūtras; the opening with the aggregates (A a) speaks for this one.</p>
+</article>
+<article class="ev" id="bl-or-15007-329">
+  <h3><span class="sht">Or.15007/329</span> · A sūtra on what is foremost, with the prince Cunda (cf. AN 5.32, Cundīsutta) — plausible</h3>
+  <div class="meta">British Library, Hoernle collection (BLSF III.1), no title; six lines a side, about fifty letters. Collated with the Pāli Cundīsutta (text of the local Dharmamitra database). There the princess Cundī reports what her brother, the prince Cunda, says (who has gone for refuge and keeps the five precepts is reborn well), and the Buddha answers with the declarations of the foremost. The fragment has both parts: the foremost and its result on side A, the prince and a precept on side B. It differs in that the prince himself seems to come and speak, and in that side A ends with the prince, so that the declarations may stand before his coming, or belong to a sūtra before this one. No Chinese or Sanskrit parallel with Cunda was found. Not named in BLSF I–III; the later literature is not checked.</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Pāli (AN 5.32)</div>
+<div class="sec">Side A: the declarations of what is foremost</div>
+<div class="ln">A b</div><div class="frag">/// <mark>(a)graprajñ(apti)</mark> ///</div><div class="lib par"><span class="ref">AN 5.32 (III 35)</span>tathāgato tesaṁ <mark>aggamakkhāyati</mark></div>
+<div class="ln">A d</div><div class="frag">/// <mark>(a)gra eva vipāk(aḥ)</mark> ///</div><div class="lib par"><span class="ref">III 35–36</span>Agge kho pana pasannānaṁ <mark>aggo vipāko</mark> hoti.</div>
+<div class="ln">A f</div><div class="frag">/// <mark>(r)ājakumāro</mark> ye(na) … ///</div><div class="lib par"><span class="ref">III 35</span>bhātā <mark>cundo nāma rājakumāro</mark>, so evamāha</div>
+<div class="sec">Side B: the prince and what he says</div>
+<div class="ln">B b</div><div class="frag">/// …yitvā utthā(ya) … ///</div><div class="lib par"><span class="ref"></span>(someone salutes and rises; not in the Pāli)</div>
+<div class="ln">B c</div><div class="frag">/// atha <mark>cunda rājaku(māra-)</mark> ///</div><div class="lib par"><span class="ref"></span><mark>cundo</mark> nāma <mark>rājakumāro</mark> (in the Pāli his sister, cundī rājakumārī, speaks)</div>
+<div class="ln">B d</div><div class="frag">/// (ida)m <mark>avocad</mark> | iha ma… ///</div><div class="lib par"><span class="ref"></span>bhagavantaṁ <mark>etadavoca</mark></div>
+<div class="ln">B e</div><div class="frag">/// … <mark>(mṛṣā)vādā(t)</mark> … ///</div><div class="lib par"><span class="ref"></span>pāṇātipātā paṭivirato … <mark>musāvādā</mark> paṭivirato … so kāyassa bhedā … sugatiṁyeva upapajjati</div>
+  </div>
+  <p class="fig">Which side comes first is not known.</p>
+</article>
+<article class="ev" id="bl-or-15009-468">
+  <h3><span class="sht">Or.15009/468</span> · The list of headings of the Vinayamātṛkā (T 1441, 593b29–c6; Tib. D 7A, pa 234a)</h3>
+  <div class="meta">British Library, Hoernle collection (BLSF III.1), “not yet identified”; five lines a side, north Turkestan Brāhmī. A bare list of Vinaya headings divided by dots. The same headings stand in the same order in the list that opens the mātṛkā of the 薩婆多部毘尼摩得勒伽: the acts of suspension, the giving of probation and of the return to the beginning, and then the questions “what is the benefit of probation?”, “what is the benefit of the return to the beginning?”, which are not headings of the usual kind and fix the place. The Tibetan Uttaragrantha has the list at the opening of its Mātṛkā (Upāli asks how many groups of Vinaya there are), and it agrees with the fragment where the Chinese is shorter: “the offence that is not grave”, the act “with something to be said”, “no instruction”. Not named in BLSF I–III; the later literature is not checked.</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · 薩婆多部毘尼摩得勒伽 (T 1441) · Uttaragrantha (D 7)</div>
+<div class="sec">Side B (read first)</div>
+<div class="ln">B1</div><div class="frag">/// <mark>adarśanena u(tkṣepaṇīyam)</mark> ///</div><div class="lib par"><span class="ref">T 1441, 593b29; D 7A, pa 234a</span><mark>不見擯羯磨</mark> · <mark>ma mthong ba’i phyir spangs pa’i las</mark></div>
+<div class="ln">B2</div><div class="frag">/// … <mark>(aprati)niḥsṛṣṭāyā(ṁ) pāp(i)k(āyāṁ dṛṣṭau)</mark> ///</div><div class="lib par"><span class="ref">593b29–c1</span>捨擯羯磨、<mark>惡邪不除擯羯磨</mark> · <mark>sdig par lta ba slar ma btang ba’i phyir spang ba’i las</mark></div>
+<div class="ln">B3</div><div class="frag">/// <mark>(parivāsa)dānam | mūlāpakarṣadā(nam)</mark> ///</div><div class="lib par"><span class="ref">593c1</span><mark>別住羯磨、本日羯磨</mark> · <mark>chad pas gcad pa dang / gzhi nas bslang ba</mark></div>
+<div class="ln">B4</div><div class="frag">/// …ṇ.ḥ | <mark>parivāsaḥ kim ānuś(aṁsa)ṁ</mark> ///</div><div class="lib par"><span class="ref">593c1–2</span>阿浮呵那羯磨。<mark>別住有何利</mark>？ · dbyung ba … <mark>chad pa’i yon tan gang yin pa</mark></div>
+<div class="ln">B5</div><div class="frag">/// <mark>(ki)m ānuśaṁsam</mark> | a..h. ///</div><div class="lib par"><span class="ref">593c2–3</span><mark>本日治有何利</mark>？何因緣故出阿浮呵那？ · yid mgu ba ci phyir bya ba dang / dbyung ba’i <mark>yon tan gang yin pa</mark></div>
+<div class="sec">Side A</div>
+<div class="ln">A1</div><div class="frag">/// … <mark>anāpattiḥ</mark> … ///</div><div class="lib par"><span class="ref">593c4</span>戒聚、犯聚、<mark>不犯聚</mark> · nyes pa dang / <mark>nyes pa med pa</mark></div>
+<div class="ln">A2</div><div class="frag">/// (ā)patti • <mark>aduṣṭhulāpattiḥ</mark> ///</div><div class="lib par"><span class="ref">593c4–5</span>邊罪、麁罪 · nyes pa sbom po’i nyes pa dang / <mark>nyes pa sbom po ma yin pa’i nyes pa</mark></div>
+<div class="ln">A3</div><div class="frag">/// (ā)patti <mark>pratikarma</mark> • anāpatti… ///</div><div class="lib par"><span class="ref">593c5</span>罪聚、<mark>出罪</mark> · las su bcas pa’i nyes pa dang / las med pa’i nyes pa … nyes pa dbyung ba</div>
+<div class="ln">A4</div><div class="frag">/// (smāra)<mark>ṇā | savacanīyaṁ karmā</mark>… ///</div><div class="lib par"><span class="ref">593c5</span>憶罪、鬪諍 · <mark>dran par bya ba dang / brtsad pa yod pa’i las</mark></div>
+<div class="ln">A5</div><div class="frag">/// • <mark>anovāda</mark> | vi… ///</div><div class="lib par"><span class="ref">593c6</span>遮說波羅提木叉 · <mark>lung mi bsgo ba</mark> dang / lung bsgo ba dgag pa</div>
+  </div>
+  <p class="fig">The Tibetan is from the local Dharmamitra database (D 7A, ’dul ba, pa 234a); it renders parivāsa by chad pa. Every line of the fragment is placed with it.</p>
+</article>
+<article class="ev" id="sht-1252">
+  <h3><span class="sht">SHT 1252</span> · Pieces b and c: short sūtras known from the Gilgit Ekottarāgama, in another order</h3>
+  <div class="meta">SHT VI; five pieces of one manuscript. Piece a is the Ṣaḍāyatanavibhaṅgasūtra (S. Dietz); b–e are printed as undetermined. Compared with the Gilgit Ekottarāgama fragments (ed. Tripathi, section 18). The Pāli has the first sūtra as Itivuttaka 22 and the third as Itivuttaka 26. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Ekottarāgama (Gilgit)</div>
+<div class="sec">Piece c, front</div>
+<div class="ln">c V3</div><div class="frag">/// <mark>(su)khasyaitad adhivacanaṁ iṣṭasya kāntasya priya(sya)</mark></div><div class="lib par"><span class="ref">EĀ 18.61</span>mā yūyaṃ bhikṣavaḥ puṇyebhyo bhaiṣṭa | tat kasya hetoḥ | <mark>sukhasyaitad adhivacanam iṣṭasya kāntasya priyasya</mark> manāpasya yaduta puṇyānīti</div>
+<div class="ln">c V4</div><div class="frag">/// …sya <mark>yad uta apuṇyāni</mark> || yasyān diśi bhikṣavaḥ kalahajā(tā)</div><div class="lib par"><span class="ref"></span>duḥkhasyaitad adhivacanam aniṣṭasyākāntasyāpriyasyāmanāpasya <mark>yadutāpuṇyānīti</mark></div>
+<div class="ln">c V5–R2</div><div class="frag">/// trīṁs tatra bhikṣavo dharmān prajahanti trīṁ dharmā ba(hulīkurvanti) /// … bhikṣavo viharanti kalahajātā bhaṇḍanajātā vigṛhītā</div><div class="lib par"><span class="ref"></span>(the sūtra of the quarrelling monks; not at this place at Gilgit)</div>
+<div class="sec">Piece c, back</div>
+<div class="ln">c R3</div><div class="frag">/// <mark>(śīl)avanto guṇavantaḥ peśalāḥ kalyāṇadharmāṇ(aḥ)</mark></div><div class="lib par"><span class="ref">18.41</span>evaṃ hi satvā jānīyuḥ <mark>śīlavanto guṇavantaḥ peśalāḥ kalyāṇadharmāṇaḥ</mark> ātmano gatiṃ copapattiṃ ca</div>
+<div class="ln">c R4</div><div class="frag">/// <mark>śastram api (ādhā)rayeyur viṣam api bhak(ṣayeyuḥ)</mark></div><div class="lib par"><span class="ref">18.42</span><mark>śastram apy ādhārayeyur viṣam api bhakṣayeyū</mark> rajvāvanaddhā mriyeran</div>
+<div class="ln">c R5</div><div class="frag">/// <mark>(dānasaṁ)vibhāgasya ca phalavipākaṁ yathāhaṁ jā(nāmi)</mark></div><div class="lib par"><span class="ref">18.21</span>evaṃ hi satvā jānīyur dānasya phalaṃ <mark>dānasaṃvibhāgasya ca phalavipākaṃ yathāhaṃ jānāmi</mark></div>
+<div class="sec">Piece b</div>
+<div class="ln">b A1</div><div class="frag">/// <mark>(nādattv)āsaṁvibhajya paribhuṁjīran</mark> ///</div><div class="lib par"><span class="ref">18.21</span>tato ’pi <mark>nādatvā nāsaṃvibhajya paribhuṃjīran</mark> sacel labheran dakṣiṇīyaṃ pratigrāhakaṃ</div>
+<div class="ln">b A2</div><div class="frag">/// <mark>(dā)nasaṁvibhāgasya ca phalavipā(kam)</mark> ///</div><div class="lib par"><span class="ref">18.22</span>yasmāt tarhi satvā na jānanti dānasya phalaṃ <mark>dānasaṃvibhāgasya ca phalavipākaṃ</mark></div>
+<div class="ln">b A3</div><div class="frag">/// <mark>(paryādā)ya tiṣṭhati</mark> || śrāvastyāṁ ///</div><div class="lib par"><span class="ref">18.22</span>utpannaṃ caiṣāṃ mātsaryaṃ cittaṃ <mark>paryādāya tiṣṭhati</mark></div>
+  </div>
+  <p class="fig">At Gilgit the order is giving (18.2), the virtuous (18.4), merit (18.6); here merit, the quarrelling monks, the virtuous, giving, and then a sūtra at Śrāvastī. The sūtra of the quarrelling monks speaks of three things given up and three cultivated, a sūtra of threes among sūtras of ones. The Sarvāstivāda Vinaya has the same text in its numerical section, and there too under the ones (T 1435, 353b2–c7: 隨何方有比丘鬪 … 何況往到 … 捨三法、受三法), so its place among the ones is the Sarvāstivādin arrangement. The other sūtras of the leaf are not in that section; which collection the manuscript is stays open.</p>
+</article>
+<article class="ev" id="sht-1185">
+  <h3><span class="sht">SHT 1185</span> · *Śivapathikāsūtra (Madhyamāgama 139), as kept in Tridaṇḍamālā 21.2 — plausible</h3>
+  <div class="meta">SHT V; middle of a leaf, the other side rubbed off; “sūtra or Vinaya”. The new monk who cannot yet master his mind goes to the charnel ground. Four lines in order, the last two from the verse; 23 letters in all. SHT 1420 is the same sūtra. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Tridaṇḍamālā</div>
+<div class="ln">2</div><div class="frag">/// (saṁniṣ)<mark>adya pī(ṭha)ke</mark> ///</div><div class="lib par"><span class="ref">TDM 21.2</span>mañcake saṃniṣ<mark>adya</mark> bṛsyāṃ vā <mark>pīṭhake</mark> ’tha vā</div>
+<div class="ln">3</div><div class="frag">/// <mark>(e)va sa bhikṣu(ḥ) saṁ(jñāṁ)</mark> ///</div><div class="lib par"><span class="ref"></span>tām <mark>eva sa bhikṣuḥ saṃjñāṃ</mark> bhāvayet</div>
+<div class="ln">4</div><div class="frag">/// <mark>navako bhikṣuḥ</mark> ///</div><div class="lib par"><span class="ref">verse 1</span>yo bhaven <mark>navako bhikṣuḥ</mark> śaikṣo ’saṃprāptamānasaḥ</div>
+<div class="ln">5</div><div class="frag">/// (gacche)t <mark>āsau</mark> śarīr… ///</div><div class="lib par"><span class="ref"></span>gacched <mark>asau</mark> śivapathikāṃ hantuṃ rāgaṃ yadīcchati</div>
+  </div>
+  <p class="fig"></p>
+</article>
+<article class="ev" id="sht-1380">
+  <h3><span class="sht">SHT 1380</span> · Madhyamāgama 28 (教化病經, T 26, 458b–461b)</h3>
+  <div class="meta">SHT VI; middle of a leaf, five lines a side. The editors compare the Saṅghabhedavastu (I 166) for single phrases of side B. Only the Madhyamāgama has the two halves in one sūtra. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Taishō 26</div>
+<div class="sec">Side A: Śāriputra to the householder</div>
+<div class="ln">A1</div><div class="frag">/// tasya <mark>bālaya aśruta(vataḥ)</mark> ///</div><div class="lib par"><span class="ref">T 26, 459a13</span>所以者何？若<mark>愚癡凡夫</mark>成就不信，身壞命終，趣至惡處</div>
+<div class="ln">A2</div><div class="frag">/// <mark>(gṛ)hapate</mark> imāṁ ca te ā… ///</div><div class="lib par"><span class="ref">459a14</span><mark>長者</mark>今日無有不信，唯有上信 … 或滅苦痛</div>
+<div class="ln">A3</div><div class="frag">/// <mark>(utta)raṁ phalaṁ pratikāṁkṣitavy(am)</mark> ///</div><div class="lib par"><span class="ref">459a16</span><mark>或得斯陀含果，或阿那含果</mark></div>
+<div class="sec">Side B: the householder to Śāriputra</div>
+<div class="ln">B2</div><div class="frag">/// <mark>bhadanta śāripu(tra)</mark> ///</div><div class="lib par"><span class="ref">459c9</span><mark>尊者舍梨子</mark>！我往昔時，少有所為</div>
+<div class="ln">B3</div><div class="frag">/// <mark>(gṛ)hapater niveśane rātriṁ v(āsam upagataḥ)</mark> ///</div><div class="lib par"><span class="ref">459c10</span>至王舍城<mark>寄宿一長者家</mark></div>
+<div class="ln">B4</div><div class="frag">/// <mark>(bha)ktāni pacata sūpikāni</mark> ///</div><div class="lib par"><span class="ref">459c12</span>汝等早起，當共嚴辦。彼各受教，<mark>共設廚宰，供辦餚饌</mark></div>
+<div class="ln">B5</div><div class="frag">/// (śre)ṇī vā … pariṣado vā <mark>r(ājā)</mark> ///</div><div class="lib par"><span class="ref">459c15</span>為婚姻事，為迎婦節會，<mark>為請國王</mark>，為呼大臣</div>
+  </div>
+  <p class="fig">Between the two sides the Chinese has a column and a half of repetitions: either the Sanskrit abbreviated them, or the sides were read from different leaves.</p>
+</article>
+<article class="ev" id="sht-1574">
+  <h3><span class="sht">SHT 1574</span> · Larger Prajñāpāramitā, ch. 76 (piece b)</h3>
+  <div class="meta">SHT VI; right corner; early Turkestan Brāhmī (script type corrected in SHT VIII). Compared with the Gilgit Aṣṭādaśasāhasrikā; the Pañcaviṃśati has the same passage. The fragment has Middle Indic forms throughout. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Aṣṭādaśasāhasrikā (Gilgit)</div>
+<div class="sec">Piece b, side B (comes first)</div>
+<div class="ln">B x</div><div class="frag">/// yāva sarvve <mark>saṁsārāto parimucya(nti)</mark></div><div class="lib par"><span class="ref">Conze II 93</span>yair upakaraṇair anugṛhītā sattvāḥ <mark>saṃsārāt parimucyante</mark></div>
+<div class="ln">B y</div><div class="frag">/// (pa)ripācayati <mark>etha yuṣme</mark> ku(laputrāḥ)</div><div class="lib par"><span class="ref"></span>evaṃ vācaṃ bhāṣate. <mark>eta yūyaṃ</mark> śīlaṃ rakṣata</div>
+<div class="sec">Piece b, side A</div>
+<div class="ln">A1</div><div class="frag">/// <mark>kena yuṣme kulapu(trāḥ)</mark></div><div class="lib par"><span class="ref">II 94</span><mark>kena yūyaṃ</mark> kāraṇena <mark>kulaputrā</mark> vyāpadyadhve</div>
+<div class="ln">A2</div><div class="frag">/// <mark>pariṣkārehi yena yuṣme ku(pyatha)</mark></div><div class="lib par"><span class="ref"></span>anyatarānyataraiḥ <mark>pariṣkārair, yena</mark> na <mark>kopiṣyatha</mark></div>
+<div class="ln">A3</div><div class="frag">/// <mark>(yu)ṣmākaṁ krodham utpadyati (a)bhūtaṁ saṅka(lpa)</mark></div><div class="lib par"><span class="ref"></span>yena <mark>yuṣmākaṃ krodha utpadyate, abhūtaparikalpa</mark> eṣa krodha</div>
+<div class="ln">A4</div><div class="frag">/// <mark>prahariṣyatha śa(stre)</mark></div><div class="lib par"><span class="ref"></span>daṇḍena vā prahāratha <mark>śastreṇa vā prahāratha</mark></div>
+  </div>
+  <p class="fig">Piece a (a number 9; ekonatriṃśa) is not placed.</p>
+</article>
+<article class="ev" id="sht-1622">
+  <h3><span class="sht">SHT 1622</span> · The maṅgala verses yan maṅgalaṃ … tan maṅgalaṃ bhavatu śāntikaraṃ tavādya</h3>
+  <div class="meta">SHT VII; five pieces, a from the left corner. One verse for each event of the Buddha’s life, each ending with the wish. Compared with the set recited at consecrations in Padmaśrīmitra’s Maṇḍalopāyikā (the same in Ānandagarbha’s Sarvavajrodaya). The fragment’s set has eight verses and differs in places. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · the verses in the Maṇḍalopāyikā</div>
+<div class="sec">Piece a, first side: the opening</div>
+<div class="ln">1</div><div class="frag"><mark>(sid)dham | yam maṅgal(aṁ)</mark> ///</div><div class="lib par"><span class="ref"></span><mark>yan maṅgalaṃ</mark> tuṣitadevavimānagarbhād (first verse)</div>
+<div class="ln">2</div><div class="frag">… kapilavastuni pārtthiv… ///</div><div class="lib par"><span class="ref"></span>cf. yan maṅgalaṃ puravare kapilā… ca (other wording)</div>
+<div class="sec">Piece a, other side: the end</div>
+<div class="ln">w</div><div class="frag">(bodhi)mūle māraṁ t… ///</div><div class="lib par"><span class="ref"></span>(no such verse)</div>
+<div class="ln">x</div><div class="frag"><mark>(ya)n maṅgalaṁ pravadato vara(dharmacakre)</mark> ///</div><div class="lib par"><span class="ref"></span><mark>yan maṅgalaṃ pravadato varadharmacakre</mark> vārāṇasīṃ sthitavataḥ sugatasya śāstuḥ</div>
+<div class="ln">y</div><div class="frag"><mark>(yan maṅga)laṁ hitakaraṁ paramaṁ pavitraṁ</mark> ///</div><div class="lib par"><span class="ref"></span><mark>yan maṅgalaṃ hitakaraṃ paramaṃ pavitraṃ</mark> puṇyakriyākaraṇam … (last verse)</div>
+<div class="ln">z</div><div class="frag">… 2 || 8 || maṅgal… ///</div><div class="lib par empty"></div>
+  </div>
+  <p class="fig">Pieces b–e (maṅgalam, tṛloke, guṇagaṇ…) fit the same or a like text.</p>
+</article>
+<article class="ev" id="sht-1636">
+  <h3><span class="sht">SHT 1636</span> · Verses as in Tridaṇḍamālā 23.1.6–7 — plausible</h3>
+  <div class="meta">SHT VII; E. Lüders: non-canonical verses. Piece a, one side. The two verses are a reworking of Saundarananda 7.48–49 on the monk who has fallen from his conduct. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Tridaṇḍamālā</div>
+<div class="ln">b–c</div><div class="frag">/// …te 4 | aṣṭi paṁca /// … na śrūyate 6 | aṣṭāna… ///</div><div class="lib par"><span class="ref"></span>(verses numbered 4 and 6: not in the anthology)</div>
+<div class="ln">g</div><div class="frag">/// <mark>śuṣkam ivodapānaṁ</mark> ///</div><div class="lib par"><span class="ref">TDM 23.1.6</span>nistoyam abhram iva <mark>tuccham ivodapānaṃ</mark> sasyaṃ vipannam iva bījam ivāprarohi</div>
+<div class="ln">h</div><div class="frag">/// <mark>(sa)bhujaḥ sasatvo bhaikṣ(yeṇa)</mark> ///</div><div class="lib par"><span class="ref">23.1.7</span>yaḥ sendriyaḥ sacaraṇaḥ <mark>sabhujaḥ sasattvo bhaikṣyeṇa</mark> jīvati na tiṣṭhati caiva kṛtye</div>
+  </div>
+  <p class="fig">The fragment numbers its verses; if g and h are 23.1.6–7, the numbers before them do not fit the anthology’s count, so it may be the anthology’s source.</p>
+</article>
+<article class="ev" id="sht-2094">
+  <h3><span class="sht">SHT 2094</span> · Abhidharmakośakārikā III 54–56 and 61–62</h3>
+  <div class="meta">SHT IX; from the edge of a small leaf with string hole, two lines a side, fine script. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · kārikā</div>
+<div class="ln">B1</div><div class="frag">/// …ni <mark>maṇḍalam | sārdhadve madh(yam)</mark> ///</div><div class="lib par"><span class="ref">III 54</span>godānīyaḥ sahasrāṇi sapta sārdhāni <mark>maṇḍalam | sārdhe dve madhyam</mark> asya</div>
+<div class="ln">B2</div><div class="frag">/// <mark>…rāvarā | aṣṭau</mark> ///</div><div class="lib par"><span class="ref">III 56</span>kauravāś <mark>cāmarāvarāḥ | aṣṭau</mark> tadantaradvīpāḥ</div>
+<div class="ln">A1</div><div class="frag">/// <mark>…mya(ṁ) vardhate</mark> ///</div><div class="lib par"><span class="ref">III 61</span>prāvṛṇmāse dvitīye ’ntya<mark>navamyāṃ vardhate</mark> niśā</div>
+<div class="ln">A2</div><div class="frag">/// <mark>…y(a)har vṛddhi dakṣiṇottarage</mark> ///</div><div class="lib par"><span class="ref">III 62</span>lavaśo rātr<mark>yaharvṛddhī dakṣiṇottarage</mark> ravau</div>
+  </div>
+  <p class="fig">From line to line there are about thirty akṣaras of verse text on both sides, and the four verses between the sides fill four lines: the verses alone, on a leaf of four lines a side.</p>
+</article>
+<article class="ev" id="sht-2127">
+  <h3><span class="sht">SHT 2127</span> · Mahāvadānasūtra, prologue (piece a) — plausible</h3>
+  <div class="meta">SHT IX; four small pieces, two of them known only from E. Lüders’ transcript. The three lines follow one another in the monks’ report to the Buddha of their talk. Compared with Fukita’s edition. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Mahāvadānasūtra</div>
+<div class="ln">x</div><div class="frag">/// <mark>(i)hāsmākaṁ</mark> ///</div><div class="lib par"><span class="ref">MAV pp. 32–34</span><mark>ihāsmākaṃ</mark> bhadanta saṃbahulānāṃ bhikṣūṇāṃ … ayam evaṃrūpo ’bhūd antarākathāsamudāhāraḥ</div>
+<div class="ln">y</div><div class="frag">/// <mark>yāvac ca bhaga(vataḥ)</mark> ///</div><div class="lib par"><span class="ref"></span>āścaryam āyuṣmanto <mark>yāvac ca bhagavataḥ</mark> atīteṣu samyaksaṃbuddheṣu</div>
+<div class="ln">z</div><div class="frag">/// <mark>(samya)k pratyātmam</mark> ///</div><div class="lib par"><span class="ref"></span>evaṃ <mark>samyak pratyātmaṃ</mark> jñānadarśanaṃ pravartate</div>
+<div class="ln">other side</div><div class="frag">/// (a)bhūt | śikhi… /// … bhadra… ///</div><div class="lib par"><span class="ref"></span>(the Buddhas Śikhin … of this auspicious aeon)</div>
+  </div>
+  <p class="fig"></p>
+</article>
+<article class="ev" id="sht-4501">
+  <h3><span class="sht">SHT 4501</span> · The sūtra of the cloth similes: the bad monk like bark cloth (parallel to AN 3.99)</h3>
+  <div class="meta">SHT XI; from the edge of a leaf, four lines a side. Collated with the Pāli Potthakasutta (AN 3.99; in the PTS edition 3.97–98, I 246–247; text of the local Dharmamitra database). Three clauses of the Pāli stand in the fragment nearly word for word and in its order: those who attend on him and follow his view, to their long harm; “this is his …”; those from whom he accepts robes and alms. The first clause alone is a formula found elsewhere (AN 3.91); with the other two it is this sūtra. No Chinese or Sanskrit parallel was found; the wording is that of another school’s recension. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Pāli (AN 3.99)</div>
+<div class="sec">Side B: the bad monk, like bark cloth</div>
+<div class="ln">B1</div><div class="frag">/// <mark>ya etaṁ sevaṁte bhajaṁte pa(ryupāsate)</mark> ///</div><div class="lib par"><span class="ref">AN 3.99 (I 246–247)</span><mark>ye kho panassa sevanti bhajanti payirupāsanti</mark> diṭṭhānugatiṁ āpajjanti,</div>
+<div class="ln">B2</div><div class="frag">/// <mark>(a)hitāya duḥkhāya | idam asyo…</mark> ///</div><div class="lib par"><span class="ref"></span>tesaṁ taṁ hoti dīgharattaṁ <mark>ahitāya dukkhāya. Idamassa</mark> dukkhasamphassatāya vadāmi.</div>
+<div class="ln">B3</div><div class="frag">/// … atyarthā mahā… ///</div><div class="lib par"><span class="ref"></span>(not placed; cf. mahaggha, “of great worth”, of the Benares cloth)</div>
+<div class="sec">Side A</div>
+<div class="ln">A x</div><div class="frag">/// … sucarite … ///</div><div class="lib par"><span class="ref"></span>(not in the Pāli)</div>
+<div class="ln">A y</div><div class="frag">/// <mark>(dṛṣṭyanuga)tam āpadyaṁte</mark> te tathā … ///</div><div class="lib par"><span class="ref"></span><mark>diṭṭhānugatiṁ āpajjanti</mark>, tesaṁ taṁ hoti dīgharattaṁ …</div>
+<div class="ln">A z</div><div class="frag">/// … kārāṁ kurvaṁti <mark>cīvarapiṇḍapā(ta-)</mark> ///</div><div class="lib par"><span class="ref"></span>Yesaṁ kho pana so paṭiggaṇhāti <mark>cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhāraṁ</mark>, tesaṁ taṁ na mahapphalaṁ hoti</div>
+  </div>
+  <p class="fig">Which side comes first is not known. The phrase of B1 is also in Tridaṇḍamālā 23.2, a different sūtra.</p>
+</article>
+<article class="ev" id="sht-1327">
+  <h3><span class="sht">SHT 1327</span> · Madhyamāgama 172 (心經, T 26, 709b–c); Pāli AN 4.186</h3>
+  <div class="meta">SHT VI; right corner of a leaf, six lines; printed as undetermined. The last two of the sūtra’s four questions (the learned monk of penetrating wisdom; the wise monk of wide wisdom) and the close. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Taishō 26</div>
+<div class="ln">A1</div><div class="frag">/// <mark>dṛṣṭaṁ bhavati</mark> |</div><div class="lib par"><span class="ref">709b23</span>復以慧<mark>正見</mark>苦滅道如真者</div>
+<div class="ln">A3</div><div class="frag">/// (ta)thāgata <mark>śrutavantam</mark> āryaḥ</div><div class="lib par"><span class="ref">709b25</span>如來如是施設<mark>多聞比丘</mark>明達智慧</div>
+<div class="ln">A4</div><div class="frag">/// <mark>(abhina)ndyānumodya</mark> bhavantam uttare <mark>praśnaṁ</mark></div><div class="lib par"><span class="ref">709b26</span>比丘聞佛所說，<mark>歡喜奉行</mark>。<mark>問曰</mark></div>
+<div class="ln">A5</div><div class="frag">/// <mark>prajño</mark> bhavati <mark>kiyatā tathāgataḥ</mark></div><div class="lib par"><span class="ref">709b28</span>云何聰明比丘黠慧<mark>廣慧</mark>？<mark>云何施設</mark></div>
+<div class="ln">A6</div><div class="frag">/// (mana)sikuru bhāṣiṣye iha bhikṣur vivi-</div><div class="lib par"><span class="ref">709c4</span>世尊告曰：若比丘</div>
+<div class="ln">B1</div><div class="frag">/// <mark>(na para)vyābādhāya nobhayavyābādhāya</mark></div><div class="lib par"><span class="ref">709c5</span>不念自害，<mark>不念害他，亦不念俱害</mark></div>
+<div class="ln">B2</div><div class="frag">/// <mark>sukhāya devamanuṣyāṇām</mark> iya(tā)</div><div class="lib par"><span class="ref">709c6</span><mark>為天、為人</mark>求義及饒益，<mark>求安隱快樂</mark></div>
+<div class="ln">B3</div><div class="frag">/// (paṇḍ)itaṁ <mark>pṛthuprajñaṁ prajñapayamā(naḥ)</mark></div><div class="lib par"><span class="ref">709c8</span>如是如來<mark>施設</mark>聰明比丘黠慧<mark>廣慧</mark></div>
+<div class="ln">B4</div><div class="frag">/// (a)ntikāt <mark>prakrāntaḥ</mark> atha sa</div><div class="lib par"><span class="ref">709c10</span>稽首佛足，<mark>繞三匝而還</mark>。彼時，比丘</div>
+<div class="ln">B5</div><div class="frag">/// (yā)vad <mark>ājñātavāṁ</mark> sa ā(yuṣmān)</div><div class="lib par"><span class="ref">709c18</span>彼尊者<mark>知法已</mark>，乃至得阿羅訶</div>
+  </div>
+  <p class="fig">All legible lines, in the order of the Chinese.</p>
+</article>
+<article class="ev" id="sht-3421">
+  <h3><span class="sht">SHT 3421 + 1958 + 3921; 3961</span> · Jñānaprasthāna (阿毘達磨發智論, T 1544, 945c): one leaf, and a fourth piece</h3>
+  <div class="meta">SHT X 3421 (left edge, leaf 201), SHT VIII 1958 and SHT X 3921; SHT X 3961. All four are printed as undetermined. The editors put 3421 and 1958 in one manuscript, join 3921 directly to 1958 (SHT X), and refer from 3961 to the other three for its subject. The text: how many minds arise next after each faculty, the opening of fascicle 6. Read together, the leaf runs 3421, a gap, 1958, 3921: each line continues from one piece into the next. The photographs have not been compared. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragments · Taishō 1544</div>
+<div class="sec">One side: 3421 A (left edge), 1958 B and 3921 (lines w–z), line by line</div>
+<div class="ln">1</div><div class="frag">3421: <mark>(da)rśanaprahātavyāḥ</mark> ///</div><div class="lib par"><span class="ref">945c</span>乃至無色界<mark>修所斷</mark>無明隨眠，於三界十五部心中，一一等無間生幾心耶</div>
+<div class="ln">2</div><div class="frag">3421: (cittā)ny utpadyaṁte | tam <mark>upe(kṣendriyāt)</mark> /// 1958: /// (… e)ndriyāt <mark>prajñendriyāt sukhendriyā(t)</mark> /// 3921: /// (sa)mananta(raṁ) ///</div><div class="lib par"><span class="ref"></span><mark>捨</mark>及信等五根——亦爾。<mark>樂根</mark>——等無間——生十一心</div>
+<div class="ln">3</div><div class="frag">3421: … <mark>duḥkhe(ndr)iy(āt)</mark> /// 1958: /// <mark>saumanasyendriyāt samanantaraṁ daśa ci(ttāny)</mark> /// 3921: /// (ci)ttāny utpadya(nt)e ///</div><div class="lib par"><span class="ref"></span><mark>苦根</mark>——等無間——生五心。憂根——亦爾。<mark>喜根——等無間——生十心</mark></div>
+<div class="ln">4</div><div class="frag">3421: (…)t sama(nantaraṁ) /// 1958: /// <mark>(sa)manantaraṁ trīṇi cittāny utpa(dyaṁte)</mark> /// 3921: /// (utpa)dyante | <mark>cakṣu(ḥ-)</mark> ///</div><div class="lib par"><span class="ref"></span>已知具知根——<mark>等無間——生三心</mark>。<mark>眼</mark>、耳、身識界等無間——生十心</div>
+<div class="ln">5</div><div class="frag">3421: samana(ntaraṁ) /// 1958: /// <mark>manodhātur dharmadhātur</mark> /// 3921: /// <mark>(m)anovijñān(adhātur)</mark> ///</div><div class="lib par"><span class="ref"></span><mark>意、法、意識界</mark>等無間——生十五心</div>
+<div class="sec">Other side: 1958 A, 3921 (lines 1–4) and 3421 R</div>
+<div class="ln"></div><div class="frag">1958: /// cittāny utpadyaṁte : <mark>anā(sravebhyaḥ)</mark> /// … <mark>samanantaraṁ na kiñ cittam utpadya(te)</mark> /// 3421: (da)śa citt(āni) /// … tebhyo dharmebhyaḥ s(amanantaraṁ) /// 3921: /// (anā)sravebhyo dharm(ebhyaḥ) /// … samanantaraṁ ///</div><div class="lib par"><span class="ref">945c</span><mark>無漏法</mark>——等無間——生三心 … 未來法——<mark>不生心</mark></div>
+<div class="sec">SHT 3961, the same passage (another piece; same or a parallel manuscript)</div>
+<div class="ln">b</div><div class="frag">/// <mark>anājñāsyā(mīndriy-)</mark> ///</div><div class="lib par"><span class="ref">945c</span><mark>未知當知根</mark>——等無間——不生心</div>
+<div class="ln">c</div><div class="frag">/// <mark>kāyavijñāna-</mark> ///</div><div class="lib par"><span class="ref"></span>眼、耳、<mark>身識界</mark>等無間——生十心</div>
+<div class="ln">b–c</div><div class="frag">/// <mark>samanantaraṁ</mark> … (na) <mark>kiñ cittam utpadya(te)</mark> ///</div><div class="lib par"><span class="ref"></span>——<mark>等無間——不生心</mark></div>
+  </div>
+  <p class="fig"></p>
+</article>
+<article class="ev" id="sht-4474">
+  <h3><span class="sht">SHT 4474</span> · Explanation of Prātimokṣa NP 14 (the rug to be kept six years), of the Vibhaṅga kind</h3>
+  <div class="meta">SHT XI; right edge of a leaf, with Tocharian glosses; “probably Vinaya”. The rule, then the grounds for the community’s leave. The Sarvāstivāda Vinaya has the same matter at this rule, in less detail; the wording is not the same. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · 十誦律 (T 1435)</div>
+<div class="ln">A1</div><div class="frag">/// <mark>ṣaḍ varṣāṇi kṛtvā dhārayitavyaṁ</mark> ||</div><div class="lib par"><span class="ref">T 1435, 48c11</span>若比丘欲作新敷具，故敷具<mark>必令滿六年畜</mark></div>
+<div class="ln">A3</div><div class="frag">/// … <mark>aparipūrṇānām</mark></div><div class="lib par"><span class="ref">48c12</span>若比丘<mark>減六年</mark>，若捨故敷具、若不捨，更作敷具</div>
+<div class="ln">A4</div><div class="frag">/// (kāra)yakam <mark>anyatra saṁghasaṁvṛtyā</mark></div><div class="lib par"><span class="ref">48c13</span><mark>除僧羯磨</mark>者，尼薩耆波夜提</div>
+<div class="ln">A5</div><div class="frag">/// <mark>mahad atyalpaṁ</mark></div><div class="lib par"><span class="ref">48c15</span>若<mark>太大</mark>、若<mark>太小</mark></div>
+<div class="ln">B w–x</div><div class="frag">/// tac ca <mark>nātitanu</mark> /// <mark>śītapratīghātaṁ notthāpaya(ti)</mark></div><div class="lib par"><span class="ref">48c14</span>若<mark>太薄</mark> (too thin: “it does not keep off the cold” is the fragment’s own explanation)</div>
+<div class="ln">B y</div><div class="frag">/// (a)tyalpaṁ bhavati tri paṁca vā</div><div class="lib par empty"></div>
+  </div>
+  <p class="fig">Not the Prātimokṣasūtra itself: lines A2 (buddhena buddhajñānena) and B have no counterpart in the rule.</p>
+</article>
+<article class="ev" id="sht-1505">
+  <h3><span class="sht">SHT 1505</span> · Saṃyuktāgama 968 (T 99, 248c–249a; AN 10.93), Anāthapiṇḍada among the wanderers — plausible</h3>
+  <div class="meta">SHT VI; three lines a side, 64 legible letters. Compared with the Sanskrit of the discourse (a Turfan manuscript, as in the library file). SHT VII (Ergänzungen) compares SHT I 773 b, an Abhidharma piece with the same phrase; the narrative line B y speaks for the sūtra. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · the discourse in Sanskrit</div>
+<div class="ln">A1</div><div class="frag">/// <mark>(saṁ)skṛtaṁ cetayitaṁ pratīya(samutpannaṁ)</mark> ///</div><div class="lib par"><span class="ref">§ 7</span>mama bhavanto dṛṣṭir bhūtaṃ <mark>saṃskṛtaṃ cetayitaṃ pratītyasamutpannaṃ</mark></div>
+<div class="ln">B y</div><div class="frag">/// <mark>athānyataraḥ any(atīrthikaparivrājakaḥ)</mark> ///</div><div class="lib par"><span class="ref">§ 10</span><mark>athānyataro ’nyatīrthikaparivrājako</mark> ’nāthapiṇḍadaṃ gṛhapatim idam avocat</div>
+<div class="ln">B z</div><div class="frag">/// (sam)utpannaṁ <mark>tad anityaṁ tad du(ḥkhaṁ)</mark> ///</div><div class="lib par"><span class="ref">§ 10</span>pratītyasamutpannaṃ <mark>tad anityaṃ</mark> yad anityaṃ <mark>tad duḥkhaṃ</mark></div>
+  </div>
+  <p class="fig"></p>
+</article>
+<article class="ev" id="sht-1855">
+  <h3><span class="sht">SHT 1855</span> · Madhyamāgama 177 (說經, T 26, 716b–718b)</h3>
+  <div class="meta">SHT VIII; corner piece, five lines. What the meditator should know of an attainment that leads to decline, to stability, to progress or to penetration; the same four for each attainment, here at the formless ones. The Chinese is quoted from the first round (first dhyāna). No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Taishō 26</div>
+<div class="ln">A1</div><div class="frag"><mark>(sa)mādhir hānāya saṁvartate</mark> ///</div><div class="lib par"><span class="ref">T 26, 716b26</span>我生此法<mark>而令我退</mark>，然我此定不得久住</div>
+<div class="ln">A2</div><div class="frag"><mark>dhyāyinā</mark> | <mark>punar aparaṁ</mark> dhyāyi(nā) ///</div><div class="lib par"><span class="ref">716b27</span>彼<mark>比丘</mark>應如是知。「<mark>復次</mark>，比丘所行、所相、所標</div>
+<div class="ln">A3</div><div class="frag">… <mark>nirvedhabhāgīyāḥ ved(itavyāḥ)</mark> ///</div><div class="lib par"><span class="ref">716c13</span>我生此法能令我<mark>厭</mark></div>
+<div class="ln">A4</div><div class="frag">/// me <mark>āśravakṣa(yāya)</mark> ///</div><div class="lib par"><span class="ref">716c14</span>如是不久當得<mark>漏盡</mark></div>
+<div class="ln">A5</div><div class="frag">/// viharati vijñānā(nantyāyatanam) ///</div><div class="lib par"><span class="ref"></span>(the same refrain, at the sphere of infinite consciousness)</div>
+<div class="ln">B3–4</div><div class="frag">/// <mark>(veditav)yaṁ dhyāyinā</mark> · na me dharmā /// … (pa)śyati <mark>vedayitavyaṁ dhyāyi(nā)</mark> ///</div><div class="lib par"><span class="ref"></span>彼比丘<mark>應當知</mark>，『我生此法，不住、不進，亦復不厭』</div>
+<div class="ln">B5</div><div class="frag">/// <mark>tāni nimittāni mana(sikaroti)</mark> ///</div><div class="lib par"><span class="ref">716b29</span>彼受此行，<mark>念此相、標</mark></div>
+  </div>
+  <p class="fig">The Yogācārabhūmi quotes this sūtra, which is why the Sanskrit search pointed there.</p>
+</article>
+<article class="ev" id="sht-1916">
+  <h3><span class="sht">SHT 1916</span> · The closing cases of the Cīvaravastu, in a wording of its own — plausible</h3>
+  <div class="meta">SHT VIII; middle of a leaf, five lines, with a Tocharian A gloss. Robes sent by one monk through another: used on trust, sender or receiver dead, taking over. The fragment gives the cases as questions with reasons (kasmāt); whether it is the Sarvāstivāda Vinaya’s wording or a commentary is open. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Cīvaravastu (Gilgit)</div>
+<div class="ln">A1</div><div class="frag">/// (bhi)kṣor dūtena sthavira(ṁ) <mark>preṣ(itaṁ)</mark> ///</div><div class="lib par"><span class="ref">Cīvaravastu, end</span>bhikṣur bhikṣor haste bhikṣoś cīvarakāṇi <mark>preṣayati</mark></div>
+<div class="ln">A2</div><div class="frag">/// (adhi)ṣṭhite <mark>duradhiṣṭhitam</mark> || kasmā(t) ///</div><div class="lib par empty"></div>
+<div class="ln">A4</div><div class="frag">/// | <mark>tasya viśvāsena p(aribhuṅkte)</mark> ///</div><div class="lib par"><span class="ref"></span>yasya preṣitāni <mark>tasya viśvāsena paribhuṃkte</mark> / suparibhuktāni</div>
+<div class="ln">A5</div><div class="frag">/// || <mark>yena preṣita(ṁ)</mark> ///</div><div class="lib par"><span class="ref"></span><mark>yena preṣitāni</mark> tasya viśvāsena paribhuṃkte / duṣparibhuktāni</div>
+<div class="ln">B1</div><div class="frag">/// (adhi)tiṣṭhate <mark>svādhiṣṭhitam</mark> | ///</div><div class="lib par"><span class="ref"></span>(the cases where the sender or the receiver has died)</div>
+<div class="ln">B4</div><div class="frag">/// | <mark>samāptañ ca</mark> ///</div><div class="lib par"><span class="ref"></span>// cīvaravastu <mark>samāptam</mark> //</div>
+  </div>
+  <p class="fig"></p>
+</article>
+<article class="ev" id="sht-2070">
+  <h3><span class="sht">SHT 2070</span> · Prakaraṇapāda, ch. 7 (阿毘達磨品類足論, T 1542, 733c ff.); place not fixed — plausible</h3>
+  <div class="meta">SHT IX; a small piece. The questions of the chapter, which are asked of every topic in turn. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Taishō 1542</div>
+<div class="ln">A a, c</div><div class="frag">/// <mark>(dṛṣṭi)sthānaṁ na dṛṣṭ(iḥ)</mark> ///</div><div class="lib par"><span class="ref">T 1542, 733c6</span>幾見非見處、<mark>幾見處非見</mark>、幾見亦見處、幾非見非見處</div>
+<div class="ln">B c</div><div class="frag">/// <mark>dṛṣṭihetukaṁ</mark> ///</div><div class="lib par"><span class="ref">733c7</span>幾<mark>有身見為因</mark>非有身見因</div>
+<div class="ln">B b</div><div class="frag">/// (sā)sravaṁ taṁ dṛṣṭisthān(am) ///</div><div class="lib par"><span class="ref"></span>(the answer for one topic: what is with outflows is a ground of views)</div>
+  </div>
+  <p class="fig"></p>
+</article>
+<article class="ev" id="sht-3030">
+  <h3><span class="sht">SHT 3030</span> · Prakaraṇapāda, ch. 5, the latent defilements (T 1542, 709b20–c2)</h3>
+  <div class="meta">SHT IX. The chapter of SHT 2028. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Taishō 1542</div>
+<div class="ln">x</div><div class="frag">/// <mark>(vici)kitse nirodhad(arśanaprahātavye)</mark> ///</div><div class="lib par"><span class="ref">T 1542, 709b24</span>於<mark>見滅所斷邪見疑</mark>相應無明，幾隨眠隨增</div>
+<div class="ln">y</div><div class="frag">/// <mark>(prahāta)vyāḥ sāsravā(lambanāḥ)</mark> ///</div><div class="lib par"><span class="ref">709b25</span>及<mark>見滅所斷有漏緣</mark></div>
+<div class="ln">w</div><div class="frag">/// <mark>(sa)rvatragāś ca</mark> || ///</div><div class="lib par"><span class="ref">709b25</span>并<mark>遍行隨眠</mark>。</div>
+<div class="ln">3</div><div class="frag">/// <mark>mithyādṛṣṭi</mark> ///</div><div class="lib par"><span class="ref">709b29</span>除見滅所斷<mark>邪見</mark>及彼相應無明</div>
+<div class="ln">4</div><div class="frag">/// <mark>(sthāpa)yitvā ye tato ’nye</mark> ///</div><div class="lib par"><span class="ref">709c1</span><mark>除</mark>見滅所斷邪見及彼相應無明，<mark>諸餘</mark>見滅所斷一切</div>
+  </div>
+  <p class="fig"></p>
+</article>
+<article class="ev" id="sht-3316">
+  <h3><span class="sht">SHT 3316</span> · Prakaraṇapāda, ch. 7, on the five aggregates (T 1542, 762b)</h3>
+  <div class="meta">SHT X; “probably Abhidharma”. The catalogue’s side B comes first. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Taishō 1542</div>
+<div class="ln">B2, B4</div><div class="frag">/// <mark>(sthāpa)yitvā yas tato</mark> /// … <mark>(satkā)yadṛṣṭy antagrāhadṛṣṭi-</mark> ///</div><div class="lib par"><span class="ref">T 1542, 762b4</span>及<mark>除</mark>欲界繫<mark>有身見邊執見</mark>并彼相應彼等起行蘊，<mark>諸餘</mark>無記及善行蘊</div>
+<div class="ln">A2</div><div class="frag">/// <mark>(a)vyākṛtahetukāḥ</mark> ///</div><div class="lib par"><span class="ref">762b5</span>幾無記非<mark>無記為因</mark>等者</div>
+<div class="ln">A3</div><div class="frag">/// <mark>(kuśa)lāḥ paṁca skandhā</mark> || ///</div><div class="lib par"><span class="ref">762b7</span>或非無記非無記為因，謂<mark>善五蘊</mark>。</div>
+<div class="ln">A4</div><div class="frag">/// <mark>(sama)nantaro na samana(ntarapratyayaḥ)</mark> ///</div><div class="lib par"><span class="ref">762b8</span>幾<mark>等無間非等無間緣</mark>等者</div>
+  </div>
+  <p class="fig"></p>
+</article>
+<article class="ev" id="sht-3633">
+  <h3><span class="sht">SHT 3633</span> · Jñānaprasthāna (T 1544, 925c27–926a5)</h3>
+  <div class="meta">SHT X. The end of the section on shamelessness (unshared ignorance, unshared restlessness) and the opening of the section on the marks. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Taishō 1544</div>
+<div class="ln">A1–2</div><div class="frag">/// <mark>auddha(tya-)</mark> /// <mark>(avi)dyā … āveṇika-</mark> ///</div><div class="lib par"><span class="ref">T 1544, 925c27</span>云何<mark>不共無明</mark>隨眠 … 云何<mark>不共掉舉</mark>纏</div>
+<div class="ln">A3</div><div class="frag">/// <mark>rūpiṇāṁ dharmāṇāṁ</mark> ///</div><div class="lib par"><span class="ref">926a4</span><mark>色法</mark>生、住、老、無常，當言色耶？非色耶</div>
+<div class="ln">B x–y</div><div class="frag">/// (arūpi)ṇāṁ <mark>dharmāṇāṁ jāti(ḥ)</mark> /// … <mark>vaktavyā</mark> ///</div><div class="lib par"><span class="ref">926a5</span><mark>非色法生</mark>、住、老、無常，<mark>當言</mark>非色耶</div>
+  </div>
+  <p class="fig"></p>
+</article>
+<article class="ev" id="sht-4243">
+  <h3><span class="sht">SHT 4243</span> · Saṅgītiparyāya on the four purifications of gifts (阿毘達磨集異門足論, T 1536, 402a–b)</h3>
+  <div class="meta">SHT X; the entry compares Saṅgītisūtra IV.27, the item explained. The lines on what giver and receiver should gather are the Paryāya’s own explanation. No addendum in SHT VII–XI; none in SHT XII or XIII (checked by K. Kano).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Taishō 1536</div>
+<div class="ln">A1</div><div class="frag">/// <mark>(e)vaṁvādī nāstīdaṁ dānaṁ nā(sti)</mark> ///</div><div class="lib par"><span class="ref">T 1536, 402a25</span>依如是見說如是言：「<mark>決定無施、無</mark>果異熟。」</div>
+<div class="ln">A2</div><div class="frag">/// <mark>(e)vaṁvādī astīdaṁ dānaṁ</mark> ///</div><div class="lib par"><span class="ref">402a23</span>說如是言：「<mark>決定有施</mark>、有果異熟。」</div>
+<div class="ln">A3, B z</div><div class="frag">/// <mark>viśuddhyate na dāy(akataḥ)</mark> ///</div><div class="lib par"><span class="ref">402b2</span>有施，<mark>受者清淨、施者不清淨</mark></div>
+<div class="ln">B x–y</div><div class="frag">/// <mark>(sa)mudānayitavyāni</mark> /// … <mark>tair aṁgaiḥ tai(ḥ)</mark> ///</div><div class="lib par"><span class="ref">402a28</span>諸支分、諸資糧，施者<mark>應修集</mark>。<mark>彼支分、彼資糧</mark>，施者成就</div>
+<div class="ln">A4</div><div class="frag">/// <mark>(sa)manvāgato</mark> ///</div><div class="lib par"><span class="ref">402a29</span>施者<mark>成就</mark></div>
+  </div>
+  <p class="fig"></p>
+</article>
+<article class="ev" id="sht-23">
+  <h3><span class="sht">SHT 23</span> · Leaf b: the three verses in praise of buttermilk are kept in the medical nighaṇṭus</h3>
+  <div class="meta">SHT I and IV; three palm leaves in Indian Gupta script from Qizil, pieces of donation formulae with verses on the adorning of a caitya. On leaf b a second hand has added three verses on buttermilk (takra); the editors describe them and name no parallel. All three stand in Narahari’s Rājanighaṇṭu (15.56–57), where the first two are joined into one; the Bhāvaprakāśa has the first as a verse of its own. The fragment’s wording is the older form of a floating verse: “as nectar is the chief thing among the gods, so, they say, is buttermilk among men on earth”. No addendum in SHT VII–XI; SHT XII and XIII checked by K. Kano.</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · later texts</div>
+<div class="sec">Leaf b, back, lines 2–4 (second hand)</div>
+<div class="ln">b R2</div><div class="frag">— — nnikvathitaṁ sa dātum | <mark>na</mark> rogam āpnoti naraḥ <mark>kadācit</mark> | <mark>yathā sureṣu amṛtaṁ</mark> pradhānaṁ <mark>tathā narāṇām bhuvi takram āhuḥ</mark></div><div class="lib par"><span class="ref">Bhāvaprakāśa, takravarga 7</span><mark>na</mark> takrasevī vyathate <mark>kadācin</mark> na takradagdhāḥ prabhavanti rogāḥ / <mark>yathā surāṇām amṛtaṃ</mark> sukhāya <mark>tathā narāṇāṃ bhuvi takram āhuḥ</mark> (the second half also Rājanighaṇṭu 15.56cd, with hitāya and iha)</div>
+<div class="ln">b R3</div><div class="frag">— — re <mark>pāṇḍuṣu kāmalyāṁ</mark> | <mark>āmātisāre</mark> grahaṇīvikāre | <mark>pram[e]hagulmodaravātasūle</mark> | <mark>takram piven nityam arocakeṣu</mark></div><div class="lib par"><span class="ref">Rājanighaṇṭu 15.57</span><mark>āmātisāre</mark> ca viṣūcikāyāṃ vātajvare <mark>pāṇḍuṣu kāmaleṣu</mark> / <mark>pramehagulmodaravātaśūle</mark> <mark>nityaṃ pibet takram arocake</mark> ca</div>
+<div class="ln">b R4</div><div class="frag">— — <mark>vāyum madhureṇa pittaṁ kaphaṁ kaṣāyena</mark> hareta takram | … āhuḥ pravadanti vaidyā | tasmād dhi takram bhiṣajapraśastam ||</div><div class="lib par"><span class="ref">Rājanighaṇṭu 15.56ab</span>amlena <mark>vātaṃ madhureṇa pittaṃ kaphaṃ kaṣāyeṇa</mark> nihanti sadyaḥ /</div>
+  </div>
+  <p class="fig">The fragment is quoted from the print of SHT I (pāda marks left out); pram[e]ha is read for the scan’s pramcha. The Rājanighaṇṭu and the Bhāvaprakāśa are from the e-texts held; their editions were not seen.</p>
+</article>
+<article class="ev" id="sht-1630">
+  <h3><span class="sht">SHT 1630</span> · A verse text on rebirth and impermanence; its verse 12 is Subhāṣitāvalī 3320</h3>
+  <div class="meta">SHT VII; right half of a leaf and five small pieces, north Turkestan Brāhmī, from Qizil; first transcribed by E. Lüders. Numbered verses in kāvya metres; a piece from another leaf has the number 55. The verse after no. 11 is in Vallabhadeva’s anthology, in its section on impermanence (anityatāpaddhati): from hell to the ghosts, from there to the gods, from the gods, when the merit is spent, to an animal birth; so the world wanders helpless, driven by its acts, like a chariot wheel. The anthology marks the verse sārāśītyām. Which work the fragment is from is open. SHT VIII (Ergänzungen) has only a reading; SHT XII and XIII checked by K. Kano.</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Subhāṣitāvalī</div>
+<div class="sec">Piece a, back: the verse after no. 11 (hariṇī)</div>
+<div class="ln">a R5</div><div class="frag">/// <mark>(narakanila)yāt pretavāsam tatas tṛdaśāla(yaṁ)</mark> ///</div><div class="lib par"><span class="ref">Subhāṣitāvalī 3320</span><mark>narakanilayāt pretāvāsaṃ tatas tridaśālayaṃ</mark></div>
+<div class="ln">a R, next line</div><div class="frag">/// <mark>(tirya)gyonim paraiti śubhakṣayāt</mark></div><div class="lib par"><span class="ref"></span>tridaśabhavanāt <mark>tiryagyoniṃ paraiti śubhakṣayāt</mark> |</div>
+<div class="ln"></div><div class="frag">(lost)</div><div class="lib par"><span class="ref"></span>punar uparataṃ tiryagyoner manuṣyagatāv api / bhramati vivaśaṃ karmāviddhaṃ jagad rathacakravat ||</div>
+<div class="sec">Piece a: verses 10 and 11 (śārdūlavikrīḍita), not found</div>
+<div class="ln">a V2–4</div><div class="frag">kṛtvā candramasaṃ prabhāvira… / madhyāhne saritāṃ jalam … dīptaiḥ karaiḥ / sāyāhne ravi… anityaṃ bhavet 10</div><div class="lib par"><span class="ref"></span>(no parallel found)</div>
+<div class="ln">a V5–R4</div><div class="frag">tīryakpre… narakeṣv ākṛṣyamānātmanām / satvānām … caratāṃ svapnopamaḥ saṃgamaḥ / … parajano naivāsti kaścit kvacic / … raṅgasamaye lokasya … (11)</div><div class="lib par"><span class="ref"></span>(no parallel found)</div>
+  </div>
+  <p class="fig">The fragment has pretavāsam (the editors: read pretā° for the metre) and tṛdaśāla(yaṁ). The anthology is quoted from the e-text among the Dharmamitra files; its edition was not seen.</p>
+</article>
+<article class="ev" id="sht-1665">
+  <h3><span class="sht">SHT 1665</span> · A grammatical commentary on the patronymic suffixes — type of text only</h3>
+  <div class="meta">SHT VII; left corner of leaf 85, eight lines a side, early Turkestan Brāhmī, from Šorčuq; first transcribed by E. Lüders. Forms and rules of the section on descendants and related derivatives. The wording is not that of the Kāśikā or the Mahābhāṣya, and nothing in the Kātantra with its commentary or the Cāndra sūtras, as held, agrees. Which grammar it explains is open. No addendum in SHT VII–XI; SHT XII and XIII checked by K. Kano.</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · note</div>
+<div class="sec">Front (leaf 85)</div>
+<div class="ln">V1</div><div class="frag">…rdaś cānyato ’pi ca</div><div class="lib par empty"></div>
+<div class="ln">V2</div><div class="frag">kāpyo vā tāṇḍyo vā</div><div class="lib par"><span class="ref"></span>kāpya: Pāṇini 4.1.107</div>
+<div class="ln">V3</div><div class="frag">…tye … pratyayau bhava(taḥ)</div><div class="lib par"><span class="ref"></span>“the two suffixes come”</div>
+<div class="ln">V4</div><div class="frag">…hito … śaḥ straiṇam</div><div class="lib par"><span class="ref"></span>straiṇa: Pāṇini 4.1.87 (nañ and snañ after strī and puṃs)</div>
+<div class="ln">V8</div><div class="frag">…tyaḥ prātipa(dik-)</div><div class="lib par empty"></div>
+<div class="sec">Back</div>
+<div class="ln">R2</div><div class="frag">patyur apaty(a-)</div><div class="lib par empty"></div>
+<div class="ln">R4</div><div class="frag">…m(ā)dibhyaś ca prāti(padik-)</div><div class="lib par empty"></div>
+<div class="ln">R5</div><div class="frag">…n mahākulāt | a…</div><div class="lib par"><span class="ref"></span>Pāṇini 4.1.141 (mahākulād añkhañau)</div>
+<div class="ln">R6–7</div><div class="frag">…o bhavati vibha(ṣ-) … (a)patyaṁ kulīno vā ||</div><div class="lib par"><span class="ref"></span>kulīna: Pāṇini 4.1.139</div>
+<div class="ln">R8</div><div class="frag">vimārakā iti</div><div class="lib par empty"></div>
+  </div>
+  <p class="fig"></p>
+</article>
+<article class="ev" id="sht-1641">
+  <h3><span class="sht">SHT 1620 and 1641</span> · Ślokas on a preparation against old age — type of text only</h3>
+  <div class="meta">SHT VII; two manuscripts of one text from Qizil (J.-U. Hartmann, in the entry of 1641). Who eats the preparation lives a hundred years, goes a hundred yojanas without tiring, and gains sweetness, wit and strength. No match in the medical or other texts held. No addendum in SHT VII–XI; SHT XII and XIII checked by K. Kano.</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragments · note</div>
+<div class="sec">SHT 1641, piece a</div>
+<div class="ln">a A1</div><div class="frag">… jarāpanaya…</div><div class="lib par"><span class="ref"></span>the removal of old age</div>
+<div class="ln">a A6</div><div class="frag">… tena sarvataḥ prabhakṣaṇīyaṁ</div><div class="lib par"><span class="ref"></span>it is to be eaten</div>
+<div class="ln">a B1</div><div class="frag">… yojanānāṁ śataṁ viṁśa(ṁ) saptabhir divase vrajet</div><div class="lib par"><span class="ref"></span>he would go a hundred and twenty yojanas in seven days</div>
+<div class="ln">a B2–3</div><div class="frag">… samāhitaḥ bhakṣayitvā … jīvite nātra saṁśaya(ḥ) ||</div><div class="lib par empty"></div>
+<div class="ln">a B4–5</div><div class="frag">… (yojanā)nāṁ śataṁ gatvā … mādhuryaṁ jāyate cāsya</div><div class="lib par empty"></div>
+<div class="ln">c</div><div class="frag">siddhi medhā vapus tejau śauryaṁ dhairy(aṁ)</div><div class="lib par"><span class="ref"></span>success, wit, beauty, vigour, courage, firmness</div>
+<div class="sec">SHT 1620</div>
+<div class="ln">a B2–3</div><div class="frag">… kaścid uddhareta sa … jīvate nātra saṁśa(yaḥ)</div><div class="lib par"><span class="ref"></span>as 1641 a B2–3</div>
+<div class="ln">b</div><div class="frag">… jived varṣaśata(ṁ) … yojanānāṁ śataṁ … (mādh)uryaṁ jāyate cā(sya)</div><div class="lib par"><span class="ref"></span>as 1641 a B4–5</div>
+<div class="ln">c, d</div><div class="frag">buddhimedhā… · śataṁ sahasrikaṁ · prabhāvenātha vī(ry-)</div><div class="lib par empty"></div>
+  </div>
+  <p class="fig"></p>
+</article>
+<footer><span>Transliterations from <i>Sanskrithandschriften aus den Turfanfunden</i> (VOHD X), quoted for study. Manuscripts: Berlin Turfan collection; the images are in the IDP database.</span></footer>
+</main></body></html>

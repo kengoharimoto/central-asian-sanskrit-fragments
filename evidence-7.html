@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>St Petersburg Fragments</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>html{color-scheme:light} body{margin:0} 
+/* One catalogue table, ordered by number; catalogue numbers in mono like shelfmarks. */
+:root{
+  --bg:#eef0ee; --sheet:#fafbf9; --ink:#1b2321; --muted:#57615d; --rule:#d3d8d4;
+  --lapis:#1f4e8c; --ochre:#9a6a17; --birch:#c9cfc9; --hatch:#b9c0ba; --red:#9b3b2a;
+  --display:"Gentium Book Plus","Noto Serif",Georgia,serif;
+  --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#141917; --sheet:#1b2220; --ink:#e3e8e5; --muted:#9aa5a0; --rule:#2f3835;
+  --lapis:#8fb2e8; --ochre:#e0b060; --birch:#3a4441; --hatch:#4a5550; --red:#e08a76; color-scheme:dark }}
+:root[data-theme="dark"]{
+  --bg:#141917; --sheet:#1b2220; --ink:#e3e8e5; --muted:#9aa5a0; --rule:#2f3835;
+  --lapis:#8fb2e8; --ochre:#e0b060; --birch:#3a4441; --hatch:#4a5550; --red:#e08a76; color-scheme:dark }
+body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);margin:0;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:1180px;margin:0 auto;padding-block:44px 64px;display:flex;flex-direction:column;gap:32px}
+header{display:flex;flex-direction:column;gap:12px;max-width:800px}
+.eyebrow{font:500 12.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+h1{font:700 clamp(32px,5.6vw,46px)/1.08 var(--display);margin:0;text-wrap:balance}
+h2{font:700 25px/1.2 var(--display);margin:0;text-wrap:balance}
+p{margin:0;max-width:72ch} .lede{font:400 20px/1.5 var(--display)}
+section{display:flex;flex-direction:column;gap:14px}
+i,em{font-family:var(--display);font-style:italic}
+.sht{font:500 .95em var(--mono);white-space:nowrap}
+a{color:var(--lapis)} a.sht{text-underline-offset:2px} a:focus-visible,button:focus-visible{outline:2px solid var(--ochre);outline-offset:2px}
+.small{font-size:14px;color:var(--muted)}
+.stats{display:flex;flex-wrap:wrap;gap:10px}
+.stats button{font:inherit;background:var(--sheet);border:1px solid var(--rule);color:var(--ink);padding:8px 14px;cursor:pointer;display:flex;align-items:baseline;gap:8px;border-radius:2px}
+.stats button b{font:700 22px var(--display);font-variant-numeric:tabular-nums;color:var(--lapis)}
+.stats button span{font-size:13.5px;color:var(--muted)}
+.stats button[aria-pressed="true"]{border-color:var(--lapis);box-shadow:inset 0 -3px 0 var(--lapis)}
+.tablewrap{overflow-x:auto;border:1px solid var(--rule);background:var(--sheet)}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:8px 10px;overflow-wrap:break-word;border-bottom:1px solid var(--rule);vertical-align:top}
+thead th{font:600 11.5px var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);background:var(--bg);position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+td.k{white-space:nowrap} a.img{font-size:12px;color:var(--muted)} td.vol{white-space:nowrap;color:var(--muted);font-size:13.5px}
+td.lab{color:var(--muted);font-size:13.5px} td.xl{font-size:13.5px}
+td.basis{color:var(--muted);font-size:13.5px}
+table.main{table-layout:fixed}
+table.main th:nth-child(1){width:11%} table.main th:nth-child(2){width:6%} table.main th:nth-child(3){width:11%} table.main th:nth-child(4){width:36%} table.main th:nth-child(5){width:14%} table.main th:nth-child(6){width:22%}
+@media (max-width:760px){ table{font-size:13px} th,td{padding:6px 6px} td.lab,td.basis,td.xl{font-size:12px} table.main td.k,table.main td.vol{white-space:normal} thead th{letter-spacing:0;font-size:10.5px} }
+@media (max-width:600px){ table.main th:nth-child(3),table.main td:nth-child(3){display:none} table.main th:nth-child(1){width:19%} table.main th:nth-child(2){width:9%} table.main th:nth-child(4){width:34%} table.main th:nth-child(5){width:16%} table.main th:nth-child(6){width:22%} }
+tr[hidden]{display:none}
+.tag{display:inline-block;font:600 10.5px var(--body);letter-spacing:.04em;text-transform:uppercase;padding:0 5px;border:1px solid currentColor;border-radius:2px;color:var(--ochre);margin-left:2px;white-space:nowrap}
+.tag.q{color:var(--muted)}
+.lost{display:inline-block;font:600 10.5px var(--body);letter-spacing:.04em;text-transform:uppercase;padding:0 5px;border-radius:2px;background:var(--red);color:var(--sheet);margin-left:2px;white-space:nowrap}
+footer{font-size:13.5px;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;display:flex;flex-direction:column;gap:6px;max-width:900px}
+ 
+.ev{background:var(--sheet);border:1px solid var(--rule);padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0;scroll-margin-top:16px}
+.ev h3{font:700 20px/1.25 var(--display);margin:0;text-wrap:balance}
+.ev .meta{font-size:13.5px;color:var(--muted)}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media (max-width:760px){.pair{grid-template-columns:1fr}}
+.col{display:flex;flex-direction:column;gap:6px;min-width:0}
+.col h4{font:600 11.5px var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:0}
+.frag{font:13.5px/1.7 var(--mono);overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;margin:0}
+.lib{font:16px/1.65 var(--display);margin:0;overflow-wrap:anywhere}
+code{overflow-wrap:anywhere}
+mark{background:color-mix(in srgb,var(--ochre) 28%,transparent);color:inherit;border-radius:2px;padding:0 1px}
+.cut{color:var(--muted)}
+nav.top{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
+.toc{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:13.5px}
+.toc a{font-family:var(--mono)}
+.fig{margin:4px 0 0;font-size:13px;color:var(--muted)}
+ 
+.cmp{display:grid;grid-template-columns:auto minmax(0,5fr) minmax(0,7fr);gap:0 14px;align-items:baseline}
+.cmp>div{padding:5px 0;border-top:1px solid var(--rule);min-width:0}
+.cmp .sec{grid-column:1/-1;border-top:0;padding-top:14px;font:600 11.5px var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.cmp .ln{font:12.5px var(--mono);color:var(--muted);white-space:nowrap}
+.cmp .ref{font:12.5px var(--mono);color:var(--muted);white-space:nowrap;margin-right:8px}
+.cmp .none{color:var(--muted);font-size:13.5px}
+@media (max-width:760px){.cmp{grid-template-columns:auto minmax(0,1fr)} .cmp .par{grid-column:2;border-top:0;padding-top:0} .cmp .par.empty{display:none}}
+</style></head><body>
+<main>
+<nav class="top"><a href="index.html">← Findings</a> <a href="evidence-1.html">Undetermined fragments</a> <a href="evidence-2.html">Genre-labelled fragments</a> <a href="evidence-3.html">Other hits</a> <a href="evidence-4.html">SHT VIII and XI</a> <a href="evidence-5.html">British Library</a> <a href="evidence-6.html">Through Chinese</a> <b>St Petersburg</b> <a href="evidence-8.html">Read by hand</a></nav>
+<header><div class="eyebrow">Central Asian Sanskrit fragments · evidence</div><h1>St Petersburg Fragments</h1><p>Pieces of the Serindia collection of the Institute of Oriental Manuscripts, printed without an identification.</p>
+<p class="small">Highlighted: the wording shared by the fragment line and the parallel, or, beside Chinese, the wording that corresponds. Mahābhārata references are to the critical edition (book, chapter, verse); Taishō references give page, column and line.</p></header>
+<div class="toc"><a href="#si-b-24-14">SI B/24,14</a><a href="#si-p-16-2">SI P/16 no. 2</a><a href="#si-p-16-3">SI P/16 no. 3</a></div>
+<article class="ev" id="si-b-24-14">
+  <h3><span class="sht">SI B/24,14</span> · Verses of Mahābhārata, Udyogaparvan 70, with others</h3>
+  <div class="meta">Institute of Oriental Manuscripts, St Petersburg, Serindia collection; from On Bash Minuj near Kucha (M. M. Berezovsky, 1907); two fragments of one paper manuscript. Printed by E. Tyomkin, “Unknown Sanskrit Fragments from Central Asia”, <i>Manuscripta Orientalia</i> 2/4 (1996), pp. 3–4 (Russian: <i>Peterburgskoe vostokovedenie</i> 5, 1994), in transliteration only: a didactic verse text against gambling and greed that names Nala, Yudhiṣṭhira, Purūravas and Duryodhana, forming “no recognizable context”. Dated by him to the fourth century from the script. No photograph online; the article has plates (figs. 1–4).</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment (Tyomkin’s transliteration) · Mahābhārata</div>
+<div class="sec">First fragment, the side printed as “verso (?)”: it comes first</div>
+<div class="ln">1</div><div class="frag">] × × jitā doṣāni hatā ssa [</div><div class="lib par empty"></div>
+<div class="ln">2</div><div class="frag">] × ⊕ puruṣo na sukhaṃ vindate kvacit tal [</div><div class="lib par empty"></div>
+<div class="ln">3</div><div class="frag">] prajñayāpyāyitaṃ budhaḥ śrutena teja [</div><div class="lib par empty"></div>
+<div class="ln">4</div><div class="frag">] putram atrajño vicakṣaṇaḥ aśakyaṃ [</div><div class="lib par empty"></div>
+<div class="ln">5</div><div class="frag">] lobhād aiḍa ⊕ purūravāḥ brahmasva [</div><div class="lib par empty"></div>
+<div class="ln">6</div><div class="frag">] sya vaśago bhavat so bhinad bhāratī [</div><div class="lib par empty"></div>
+<div class="ln">7</div><div class="frag">] × śriyam anuttamām vadhaṃ duryodhana [</div><div class="lib par empty"></div>
+<div class="ln">8</div><div class="frag">] × × dyūtaḥ <mark>lobha ⊕ prajñāma</mark>[ma?] [</div><div class="lib par"><span class="ref">5.70.18</span>kule jātasya vṛddhasya paravitteṣu gṛdhyataḥ | <mark>lobhaḥ prajñānam</mark> āhanti prajñā hanti hatā hriyam</div>
+<div class="sec">First fragment, the side printed as “recto (?)”</div>
+<div class="ln">1</div><div class="frag">] śr[ ]paṃ. <mark>śrīr hatā</mark> ha × [</div><div class="lib par"><span class="ref">5.70.19</span>hrīr hatā bādhate dharmaṃ dharmo hanti hataḥ śriyam | <mark>śrīr hatā</mark> puruṣaṃ hanti puruṣasyāsvatā vadhaḥ</div>
+<div class="ln">2</div><div class="frag">] <mark>sya ca vinigrahaḥ etat pavitraṃ</mark> × [</div><div class="lib par"><span class="ref">3.203.39 (= 12.182.9ab)</span>sarvopāyais tu lobhasya krodha<mark>sya ca vinigrahaḥ | etat pavitraṃ</mark> yajñānāṃ tapo vai saṃkramo mataḥ</div>
+<div class="ln">3</div><div class="frag">] dāṃ laṅghayanti ca. pānaṃ prasaktā × [</div><div class="lib par empty"></div>
+<div class="ln">4</div><div class="frag">] svargāc ca vañcanāṃ strīprasaktā [ ]i [</div><div class="lib par empty"></div>
+<div class="ln">5</div><div class="frag">] tṛbhyaś ca bharatarṣabha. anyabhyā[ṃ] [</div><div class="lib par empty"></div>
+<div class="ln">6</div><div class="frag">] ṣyān naḍo naiṣadhapuṅgavaḥ yudhiṣṭhira [</div><div class="lib par empty"></div>
+<div class="ln">7</div><div class="frag">] satām arati vardhanam asatām atra jā [</div><div class="lib par empty"></div>
+<div class="ln">8</div><div class="frag">] × × varātake vyasanādhi × × [</div><div class="lib par empty"></div>
+<div class="sec">Second fragment (right edge of another leaf), recto: one numbered verse-end to a line</div>
+<div class="ln">2 · v. [11]</div><div class="frag">] <mark>bhūya evābhivardhate</mark>.</div><div class="lib par"><span class="ref">5.70.63</span>na cāpi vairaṃ vaireṇa keśava vyupaśāmyati | haviṣāgnir yathā kṛṣṇa <mark>bhūya evābhivardhate</mark></div>
+<div class="ln">3 · v. [12]</div><div class="frag">] -[ni?]<mark>tvā jayaparājayau</mark></div><div class="lib par"><span class="ref">cf. 5.70.59</span>jayo vairaṃ prasṛjati duḥkham āste parājitaḥ | sukhaṃ praśāntaḥ svapiti hi<mark>tvā jayaparājayau</mark></div>
+<div class="ln">4 · v. [13]</div><div class="frag">] ya <mark>paṇḍitair</mark> ap[r]atya<mark>kṣitam</mark></div><div class="lib par"><span class="ref">5.70.70</span>pratighātena sāntvasya dāruṇaṃ saṃpravartate | tac chunām iva gopāde <mark>paṇḍitair</mark> upala<mark>kṣitam</mark></div>
+<div class="ln">5 · v. 14</div><div class="frag">] p<mark>tato yuddhaṃ pravartate</mark>.</div><div class="lib par"><span class="ref">5.70.71</span>lāṅgūlacālanaṃ kṣveḍaḥ pratirāvo vivartanam | dantadarśanam ārāvas <mark>tato yuddhaṃ pravartate</mark></div>
+<div class="ln">6 · v. 15</div><div class="frag">] <mark>ṣo</mark> ×-<mark>i kaścana</mark>ḥ</div><div class="lib par"><span class="ref">5.70.72</span>tatra yo balavān kṛṣṇa jitvā so ’tti tad āmiṣam | evam eva manuṣyeṣu viśe<mark>ṣo</mark> nāst<mark>i kaś cana</mark></div>
+<div class="ln">7 · v. [16]</div><div class="frag">] <mark>līyasām</mark>.</div><div class="lib par"><span class="ref">5.70.73</span>sarvathā tv etad ucitaṃ durbaleṣu ba<mark>līyasām</mark> | anādaro virodhaś ca praṇipātī hi durbalaḥ</div>
+<div class="sec">Second fragment, verso</div>
+<div class="ln">4 · v. 21</div><div class="frag">] × diśo gacchanti tadgatāḥ</div><div class="lib par empty"></div>
+<div class="ln">5 · v. 22</div><div class="frag">] yuddham abhikāṃkṣase.</div><div class="lib par empty"></div>
+<div class="ln">6 · v. 23</div><div class="frag">] yaṃ prāpya naśyati.</div><div class="lib par empty"></div>
+<div class="ln">7 · v. 24</div><div class="frag">] [catu]rviṃśatimaḥ 24 ⊕ 24</div><div class="lib par empty"></div>
+  </div>
+  <p class="fig">What the text is stays open. It is not the plain chapter: its verses 11 to 16 run 63, (59?), 70, 71, 72, 73ab, so 64–69 are absent and its verse 16 ends in the middle of 5.70.73; the verse after 5.70.19 is one found in the Āraṇyaka- and Śāntiparvan; and the lines on Purūravas, Duryodhana, drink, women and Nala were not found in the critical text or the apparatus of the e-text. Either another form of Yudhiṣṭhira’s speech or a collection of verses built on it. The numbered section ends with verse 24. On the first fragment 5.70.18 stands on the last line of the side printed as verso and 5.70.19 on the first line of the side printed as recto, so the sides are to be exchanged. The verso of the second fragment is not placed. Read from the printed transliteration (word division and evident diacritics restored; × is the print’s sign for an illegible akṣara, ⊕ marks the string hole, which the plate shows; lines with a letter or two left out); the readings were not checked against the plate. Later literature was searched only briefly: no identification after Tyomkin was found.</p>
+</article>
+<article class="ev" id="si-p-16-2">
+  <h3><span class="sht">SI P/16 no. 2</span> · A commentary on the Jñānaprasthāna: who possesses past emptiness and present wishlessness</h3>
+  <div class="meta">Institute of Oriental Manuscripts, St Petersburg, Petrovsky collection; from Kucha; birch bark, “Indian Brāhmī, type II, early Gupta”. One of four fragments joined from the 32 pieces of SI P/16 by M. I. Vorobyova-Desyatovskaya and E. N. Tyomkin, “Fragments of Sanskrit Manuscripts on Birch-Bark from Kucha”, <i>Manuscripta Orientalia</i> 4/4 (1998), pp. 21–26. No photograph online. The editors: an explanation of the term <i>śūnyatāsamādhi</i>; “an analogous text” in Berlin, SHT I 15.</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Mahāvibhāṣā (T 1545, fasc. 184)</div>
+<div class="ln">1</div><div class="frag">] × m avakrāmati <mark>darśanamārge paṃcadaśasu cittakṣaṇeṣu</mark> <mark>srotaāpa</mark>[nna] [</div><div class="lib par"><span class="ref">921a29–b3</span>… 若依無願三摩地入正性離生<mark>苦集滅現觀各四心頃。道現觀三心頃</mark>。及得<mark>預流果</mark>乃至阿羅漢果。若信勝解練根作見至。時解脫練根作不動。空三摩地未已起滅先已起滅者。由得果轉根故<mark>失</mark>。</div>
+<div class="ln">2</div><div class="frag">] vat <mark>parityaktā</mark>. <mark>yo tītayā śūnyata[yā] samanvāgataḥ pratyutpannenāpi</mark> [</div><div class="lib par"><span class="ref">921b3</span><mark>若成就過去空彼現在無願耶</mark>。答若現在前。謂若不起空或無相或有漏心亦非無心故言若現在前。</div>
+<div class="ln">3</div><div class="frag">] <mark>[a]vasthāsya</mark> <mark>śūnyatāṃ samādhiṃ niśritya niyāmam avakrāmati</mark>. <mark>samudayābhi</mark> [</div><div class="lib par"><span class="ref">921b8</span><mark>問此說在何位</mark>。答此說<mark>依空三摩地入正性離生</mark><mark>集現觀</mark>四心頃。道現觀三心頃。及得預流果乃至阿羅漢果。若信勝解練根作見至。時解脫練根作不動。</div>
+<div class="ln">4</div><div class="frag">] <mark>nyātotpādita nirodhitā</mark> kṛtā <mark>praṇidhitaṃ ca saṃmukhībhūtaṃ</mark> <mark>yo vā pra[tyutpa]</mark> [</div><div class="lib par"><span class="ref">921b10; the question as in T 1544, 1020a22</span><mark>空三摩地已起滅</mark>不失<mark>無願現在前</mark>。<mark>設成就現在無願</mark>，彼過去空耶？答：若已滅不失，則成就。</div>
+<div class="ln">5</div><div class="frag">] × <mark>nirodhitā vā parityaktā na samanvāgataḥ</mark> <mark>kāsyavasthāsya</mark> <mark>praṇihi</mark>[ta</div><div class="lib par"><span class="ref">921b14</span>若未已滅<mark>設已滅而失則不成就</mark>。<mark>問此說在何位</mark>。答若已滅不失則成就者。此說即前所說諸位。若未已滅設已滅而失則不成就者。此說依<mark>無願</mark>三摩地入正性離生苦集現觀各四心頃。道現觀三心頃。</div>
+<div class="ln">6</div><div class="frag">] pati <mark>phalaṃ prāpya</mark> pūrvavad <mark>yāvad akopyatāṃ prati</mark> [</div><div class="lib par"><span class="ref">921b17</span>及<mark>得</mark>預流<mark>果</mark><mark>乃至</mark>阿羅漢果。若信勝解練根作見至。時解脫練根<mark>作不動</mark> …</div>
+<div class="ln">7</div><div class="frag">] × <mark>[śū]nyatayā samanvāgato tīta</mark> [</div><div class="lib par"><span class="ref">921b21</span><mark>若成就過去空</mark>彼過去現在無願耶。答有成就過去空非過去現在無願。有及過去非現在。有及現在非過去。有及過去現在。</div>
+  </div>
+  <p class="fig">The questions are those of the Jñānaprasthāna’s chapter on concentration, on the possession of the three samādhis in the three times (T 1544, 1020a; T 1543, 901c–902a). The explanations between them, absent from the Jñānaprasthāna, are those of the Mahāvibhāṣā: “in which state?” (<i>kasyām avasthāyām</i>, printed <i>kāsyavasthāsya</i>) = 問此說在何位; “he enters the certainty relying on the samādhi of emptiness” = 依空三摩地入正性離生; “having obtained the fruit, as before, as far as the unshakable” = 及得預流果乃至…作不動. All seven lines follow the Chinese in order. The wording is not Xuanzang’s throughout: where he counts the moments of each comprehension (four, four, four and three), the fragment has “in the fifteen thought-moments of the path of seeing”. Whether it is the Mahāvibhāṣā that Xuanzang translated or another commentary of the same kind is open. The fragment has seven lines of one side, broken at both ends. Read from the text layer of the scanned article, whose diacritics are garbled: they are restored here, and the plate (fig. 3) was not read. Later literature was searched only briefly: no identification was found. The Chinese is quoted segment by segment as retrieved; … marks text not retrieved.</p>
+</article>
+<article class="ev" id="si-p-16-3">
+  <h3><span class="sht">SI P/16 no. 3</span> · The story of King Nanda and the coin in the dead man’s mouth, in a short telling</h3>
+  <div class="meta">Institute of Oriental Manuscripts, St Petersburg, Petrovsky collection; from Kucha; birch bark, “Indian Brāhmī, type II, early Gupta”. One of four fragments joined from the 32 pieces of SI P/16 by M. I. Vorobyova-Desyatovskaya and E. N. Tyomkin, “Fragments of Sanskrit Manuscripts on Birch-Bark from Kucha”, <i>Manuscripta Orientalia</i> 4/4 (1998), pp. 21–26. No photograph online. The editors: parables like those of no. 1 (“a summary of excerpts from a Vinaya”); one ends with the number 10, the next is headed Māndhātā.</div>
+  <div class="cmp">
+<div class="sec" style="padding-top:0">Line · fragment · Kalpanāmaṇḍitikā in Chinese (T 201, fasc. 3)</div>
+<div class="ln">1</div><div class="frag">] : 10 : mam [</div><div class="lib par empty"></div>
+<div class="ln">2</div><div class="frag">× × × × × vyāvadanāgatas samayas tāva … suhṛdbhir vṛtaḥ āpṛcchanti va bāndha[vajanāḥ] [</div><div class="lib par empty"></div>
+<div class="ln">3</div><div class="frag">… × <mark>ndena kila rājñā cintitam</mark>a … denonmukhamukhaṃ nārījanaṃ prasthi [</div><div class="lib par"><span class="ref">272c18</span>我昔曾聞，有一國王名曰<mark>難陀</mark>，是時此王聚積珍寶規至後世，<mark>嘿自思惟</mark>：「我今當集一國珍寶使外無餘。」</div>
+<div class="ln">4</div><div class="frag">pi <mark>veśe sthāpita</mark> <mark>vānyadi kaścid dhanam ādāyā</mark> … pya mā[yā]yuṣo dīpasyeva nāśa[vijana]sama[ye] [</div><div class="lib par"><span class="ref">272c20</span>貪聚財故，以自己女<mark>置婬女樓上</mark>，勅侍人言：「<mark>若有人齎寶來</mark>求女者，其人并寶將至我邊。」</div>
+<div class="ln">5</div><div class="frag">duhitarā pravṛddhasneh[ā]śruśoṣa × × × … lokāntarasaṃkramaṇe rthasya pradānam ṛtenānyonyuhā [</div><div class="lib par"><span class="ref">cf. 272c18</span>(the thesis of the story:) 若懼後世得貧窮者，應修惠施。</div>
+<div class="ln">6</div><div class="frag"><mark>mukhe prakṣiptaṃ</mark> tad idānīṃ ma × … [</div><div class="lib par"><span class="ref">272c29</span>母語子言：「國內所有一切錢寶盡無遺餘，何處得寶？」復更思惟：「汝父死時，<mark>口中有一金錢</mark>，汝若發塜可得彼錢，以用自通。」</div>
+<div class="ln">7</div><div class="frag"><mark>nidhir labdho</mark> na hi nirdhana [</div><div class="lib par"><span class="ref">273a7</span>「國內金寶一切蕩盡，除我庫中，汝於何處得是錢來？汝於今者<mark>必得伏藏</mark>。」</div>
+<div class="ln">8</div><div class="frag">pto <mark>na tu nidhir labdha</mark> ity athā [</div><div class="lib par"><span class="ref">273a9</span>此人白王：「<mark>我實不得地中伏藏</mark>。我母示我，亡父死時置錢口中，我發塜取故得是錢。」</div>
+<div class="ln">9</div><div class="frag">bhaviṣyati dhānaṃ paratra ne [</div><div class="lib par empty"></div>
+<div class="ln">10</div><div class="frag">[ ]e × m = māndhātā ×</div><div class="lib par empty"></div>
+  </div>
+  <p class="fig">King Nanda gathers all the wealth of his kingdom to take it to the next world and sets his daughter in a brothel to draw out what is left; a young man takes the coin from his dead father’s mouth; the king suspects a treasure trove and learns the truth. The fragment has the king’s thought, the daughter placed in the brothel, “put in the mouth”, “a treasure has been found” and “no treasure was found”, in the order of the Chinese. The telling is much shorter than Kumāralāta’s, and what follows is headed Māndhātā, which is not the next story of T 201: a collection of short parables that shares this story, not the Kalpanāmaṇḍitikā itself. Which collection, open; no. 1 of the same call number (parables opening <i>śrūyate</i>) is of the same kind and not placed. Read from the text layer of the scanned article, diacritics restored; the plate (fig. 4) was not read. The Chinese is quoted segment by segment as retrieved from 272c18–273a9.</p>
+</article>
+<footer><span>Transliterations from E. Tyomkin, <i>Manuscripta Orientalia</i> 2/4 (1996), and M. I. Vorobyova-Desyatovskaya and E. N. Tyomkin, <i>Manuscripta Orientalia</i> 4/4 (1998), quoted for private study. Manuscripts: Institute of Oriental Manuscripts, Russian Academy of Sciences, St Petersburg.</span></footer>
+</main></body></html>

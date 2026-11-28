@@ -1,0 +1,1012 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Undetermined Fragments</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>html{color-scheme:light} body{margin:0} 
+/* One catalogue table, ordered by number; catalogue numbers in mono like shelfmarks. */
+:root{
+  --bg:#eef0ee; --sheet:#fafbf9; --ink:#1b2321; --muted:#57615d; --rule:#d3d8d4;
+  --lapis:#1f4e8c; --ochre:#9a6a17; --birch:#c9cfc9; --hatch:#b9c0ba; --red:#9b3b2a;
+  --display:"Gentium Book Plus","Noto Serif",Georgia,serif;
+  --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#141917; --sheet:#1b2220; --ink:#e3e8e5; --muted:#9aa5a0; --rule:#2f3835;
+  --lapis:#8fb2e8; --ochre:#e0b060; --birch:#3a4441; --hatch:#4a5550; --red:#e08a76; color-scheme:dark }}
+:root[data-theme="dark"]{
+  --bg:#141917; --sheet:#1b2220; --ink:#e3e8e5; --muted:#9aa5a0; --rule:#2f3835;
+  --lapis:#8fb2e8; --ochre:#e0b060; --birch:#3a4441; --hatch:#4a5550; --red:#e08a76; color-scheme:dark }
+body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);margin:0;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:1180px;margin:0 auto;padding-block:44px 64px;display:flex;flex-direction:column;gap:32px}
+header{display:flex;flex-direction:column;gap:12px;max-width:800px}
+.eyebrow{font:500 12.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+h1{font:700 clamp(32px,5.6vw,46px)/1.08 var(--display);margin:0;text-wrap:balance}
+h2{font:700 25px/1.2 var(--display);margin:0;text-wrap:balance}
+p{margin:0;max-width:72ch} .lede{font:400 20px/1.5 var(--display)}
+section{display:flex;flex-direction:column;gap:14px}
+i,em{font-family:var(--display);font-style:italic}
+.sht{font:500 .95em var(--mono);white-space:nowrap}
+a{color:var(--lapis)} a.sht{text-underline-offset:2px} a:focus-visible,button:focus-visible{outline:2px solid var(--ochre);outline-offset:2px}
+.small{font-size:14px;color:var(--muted)}
+.stats{display:flex;flex-wrap:wrap;gap:10px}
+.stats button{font:inherit;background:var(--sheet);border:1px solid var(--rule);color:var(--ink);padding:8px 14px;cursor:pointer;display:flex;align-items:baseline;gap:8px;border-radius:2px}
+.stats button b{font:700 22px var(--display);font-variant-numeric:tabular-nums;color:var(--lapis)}
+.stats button span{font-size:13.5px;color:var(--muted)}
+.stats button[aria-pressed="true"]{border-color:var(--lapis);box-shadow:inset 0 -3px 0 var(--lapis)}
+.tablewrap{overflow-x:auto;border:1px solid var(--rule);background:var(--sheet)}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:8px 10px;overflow-wrap:break-word;border-bottom:1px solid var(--rule);vertical-align:top}
+thead th{font:600 11.5px var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);background:var(--bg);position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+td.k{white-space:nowrap} a.img{font-size:12px;color:var(--muted)} td.vol{white-space:nowrap;color:var(--muted);font-size:13.5px}
+td.lab{color:var(--muted);font-size:13.5px} td.xl{font-size:13.5px}
+td.basis{color:var(--muted);font-size:13.5px}
+table.main{table-layout:fixed}
+table.main th:nth-child(1){width:11%} table.main th:nth-child(2){width:6%} table.main th:nth-child(3){width:11%} table.main th:nth-child(4){width:36%} table.main th:nth-child(5){width:14%} table.main th:nth-child(6){width:22%}
+@media (max-width:760px){ table{font-size:13px} th,td{padding:6px 6px} td.lab,td.basis,td.xl{font-size:12px} table.main td.k,table.main td.vol{white-space:normal} thead th{letter-spacing:0;font-size:10.5px} }
+@media (max-width:600px){ table.main th:nth-child(3),table.main td:nth-child(3){display:none} table.main th:nth-child(1){width:19%} table.main th:nth-child(2){width:9%} table.main th:nth-child(4){width:34%} table.main th:nth-child(5){width:16%} table.main th:nth-child(6){width:22%} }
+tr[hidden]{display:none}
+.tag{display:inline-block;font:600 10.5px var(--body);letter-spacing:.04em;text-transform:uppercase;padding:0 5px;border:1px solid currentColor;border-radius:2px;color:var(--ochre);margin-left:2px;white-space:nowrap}
+.tag.q{color:var(--muted)}
+.lost{display:inline-block;font:600 10.5px var(--body);letter-spacing:.04em;text-transform:uppercase;padding:0 5px;border-radius:2px;background:var(--red);color:var(--sheet);margin-left:2px;white-space:nowrap}
+footer{font-size:13.5px;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;display:flex;flex-direction:column;gap:6px;max-width:900px}
+ 
+.ev{background:var(--sheet);border:1px solid var(--rule);padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0;scroll-margin-top:16px}
+.ev h3{font:700 20px/1.25 var(--display);margin:0;text-wrap:balance}
+.ev .meta{font-size:13.5px;color:var(--muted)}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media (max-width:760px){.pair{grid-template-columns:1fr}}
+.col{display:flex;flex-direction:column;gap:6px;min-width:0}
+.col h4{font:600 11.5px var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:0}
+.frag{font:13.5px/1.7 var(--mono);overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;margin:0}
+.lib{font:16px/1.65 var(--display);margin:0;overflow-wrap:anywhere}
+code{overflow-wrap:anywhere}
+mark{background:color-mix(in srgb,var(--ochre) 28%,transparent);color:inherit;border-radius:2px;padding:0 1px}
+.cut{color:var(--muted)}
+nav.top{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
+.toc{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:13.5px}
+.toc a{font-family:var(--mono)}
+.fig{margin:4px 0 0;font-size:13px;color:var(--muted)}
+</style></head><body>
+<main>
+<nav class="top"><a href="index.html">← Findings</a> <b>Undetermined fragments</b> <a href="evidence-2.html">Genre-labelled fragments</a> <a href="evidence-3.html">Other hits</a> <a href="evidence-4.html">SHT VIII and XI</a> <a href="evidence-5.html">British Library</a> <a href="evidence-6.html">Through Chinese</a> <a href="evidence-7.html">St Petersburg</a> <a href="evidence-8.html">Read by hand</a></nav>
+<header><div class="eyebrow">Central Asian Sanskrit fragments · evidence</div><h1>Undetermined Fragments</h1><p>Fragments the IDP catalogue still lists as <i>noch nicht bestimmt</i>: the eight identifications, then the plausible proposals.</p>
+<p class="small">Highlighted: every stretch of eight or more letters shared by the fragment line and the passage, compared without diacritics. Fragment lines without any shared stretch are left out; long unshared stretches of the passage are cut to …. Line markers and editorial signs are the edition's.</p></header>
+<div class="toc"><a href="#sht-1632">SHT 1632</a><a href="#sht-1676">SHT 1676</a><a href="#sht-1667">SHT 1667</a><a href="#sht-1623">SHT 1623</a><a href="#sht-1610">SHT 1610</a><a href="#sht-1714">SHT 1714</a><a href="#sht-2025-f-2022">SHT 2025 f + 2022</a><a href="#sht-2021">SHT 2021</a><a href="#sht-2020">SHT 2020</a><a href="#sht-3313-3314">SHT 3313+3314</a><a href="#sht-1514">SHT 1514</a><a href="#sht-1219">SHT 1219</a><a href="#sht-2005">SHT 2005</a><a href="#sht-4309">SHT 4309</a><a href="#sht-1342">SHT 1342</a><a href="#sht-2369">SHT 2369</a><a href="#sht-3424">SHT 3424</a><a href="#sht-1725">SHT 1725</a><a href="#sht-1009">SHT 1009</a><a href="#sht-1281">SHT 1281</a><a href="#sht-1338">SHT 1338</a><a href="#sht-1366">SHT 1366</a><a href="#sht-1426">SHT 1426</a><a href="#sht-1634">SHT 1634</a><a href="#sht-1711">SHT 1711</a><a href="#sht-1881">SHT 1881</a><a href="#sht-1970">SHT 1970</a><a href="#sht-2098">SHT 2098</a><a href="#sht-3292">SHT 3292</a><a href="#sht-3310">SHT 3310</a><a href="#sht-3319">SHT 3319</a><a href="#sht-3442-4251">SHT 3442+4251</a><a href="#sht-3535">SHT 3535</a><a href="#sht-4223">SHT 4223</a><a href="#sht-4240">SHT 4240</a><a href="#sht-4241">SHT 4241</a><a href="#sht-4256">SHT 4256</a><a href="#sht-4270">SHT 4270</a><a href="#sht-4442">SHT 4442</a><a href="#sht-4475">SHT 4475</a><a href="#sht-4554">SHT 4554</a><a href="#sht-4610">SHT 4610</a><a href="#sht-1116">SHT 1116</a><a href="#sht-1144">SHT 1144</a><a href="#sht-1149">SHT 1149</a><a href="#sht-1159">SHT 1159</a><a href="#sht-1165">SHT 1165</a><a href="#sht-1317">SHT 1317</a><a href="#sht-1325">SHT 1325</a><a href="#sht-1624">SHT 1624</a><a href="#sht-1643-1652">SHT 1643+1652</a><a href="#sht-1723">SHT 1723</a><a href="#sht-1851">SHT 1851</a><a href="#sht-3487">SHT 3487</a><a href="#sht-1935">SHT 1935</a></div>
+<article class="ev" id="sht-1632">
+  <h3><span class="sht">SHT 1632</span> · Bhadracarīpraṇidhāna vv. 2–3</h3>
+  <div class="meta">SHT VII. <a href="https://idp.bl.uk/collection/?term=SHT+1632">Images (IDP)</a>.  Library match: 88 of 104 legible letters in 3 runs; Bhadracarīpraṇidhāna (Samantabhadra), file <code>samantabhadra_pranidhana.txt</code>, lines 16–30.<br><b>Chinese / Tibetan</b> (Bhadracarī: Chinese T 296/297, Tibetan): <a href="https://dharmamitra.org/nexus/db/bo/BO_K12_D1095/text?active_segment=BO_K12_D1095:262b-3">འཕགས་པ་བཟང་པོ་སྤྱོད་པའི་སྨོན་ལམ་གྱི་རྒྱལ་པོ། (ārya-bhadracar</a> <code>BO_K12_D1095:262b-3</code> · <a href="https://dharmamitra.org/nexus/db/zh/ZH_T10_0297_001/text?active_segment=ZH_T10_0297_001:0880a09_0">普賢菩薩行願讚</a> <code>ZH_T10_0297_001:0880a09_0</code> · <a href="https://dharmamitra.org/nexus/db//zh/ZH_T85_2907/text?active_segment=ZH_T85_2907_001:1452c03_0">普賢菩薩行願王經</a> <code>ZH_T85_2907_001:1452c03_0</code></div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration), 2 of 4 lines</h4><pre class="frag">2 /// + + + <mark>manena</mark> ^2  <mark>prasannā</mark> · <mark>kṣetrarajopamakāya</mark>
+3 /// + + .. <mark>mi</mark> ^2  <mark>praṇāmam</mark>\* <mark>sarvajinābhimukhena ma</mark>4 /// + .. <mark>balena</mark> · <mark>ekarajāgrarajopamabud[dh]ā</mark> · .. [d].</pre></div>
+    <div class="col"><h4>Bhadracarīpraṇidhāna (Samantabhadra)</h4><p class="lib">yāvata keci daśaddiśi loke sarva-triyadhvagatā narasiṁhāḥ|<br>tān ahu vandami sarvi aśeṣān kāyatu vāca-<mark>manena prasanna</mark>ḥ||1||<br>［東晉佛陀跋陀羅］身口意清淨，除滅諸垢穢，一心恭敬禮，十方三世佛。<br>［唐般若］所有十方世界中，三世一切人師子，我以清淨身語意，一切遍禮盡無<br>餘。<br>［唐不空］所有十方世界中，一切三世人師子，我今禮彼盡無餘，皆以清淨身口<br>意。<br><mark>kṣetra-rajopamakāya</mark>-pramāṇaiḥ <mark>sarvajinā</mark>na karo<mark>mi praṇāmam|</mark><br><mark>sarvajinābhimukhena ma</mark>nena bhadracarī praṇidhān<mark>a-balena</mark>||2||<br>［東晉］普賢願力故，悉覩見諸佛，一一如來所，一切剎塵禮。<br>［般若］普賢行願威神力，普現一切如來前，一身復現剎塵身，一一遍禮剎塵佛。<br>［不空］身如剎土微塵數，一切如來我悉禮，皆以心意對諸佛，以此普賢行願力。大專學生佛學論文集（西元 2010 年）<br>《華嚴經．菩薩行願品》中迴向思想之考察<br>- 52 -<br>【二頌稱讚如來】－二偈<br><mark>ekarajāgri</mark> <mark>rajopamabuddhā</mark> buddhasutāna niṣaṇṇaku madhye|<br>evam aśeṣata dharmatadhātuṁ sarvādhimucyami pūrṇa jinebhiḥ||3||</p></div>
+  </div>
+  
+</article>
+<article class="ev" id="sht-1676">
+  <h3><span class="sht">SHT 1676</span> · The gifts at the Bodhisattva&#x27;s birth</h3>
+  <div class="meta">SHT VII. <a href="https://idp.bl.uk/collection/?term=SHT+1676a">Images (IDP)</a>. Dharmamitra finds the Mahāvastu parallel; recension open. Library match: 74 of 140 legible letters in 4 runs; Lalitavistara, ch. 7, file <code>unknown_lalitavistara_all.txt</code>, lines 967–973.<br><b>Chinese / Tibetan</b> (Lalitavistara: T 187, T 186, Tibetan): <a href="https://dharmamitra.org/nexus/db/zh/ZH_T03_0186_002/text?active_segment=ZH_T03_0186_002:0494b10_7">普曜經</a> <code>ZH_T03_0186_002:0494b10_7</code> · <a href="https://dharmamitra.org/nexus/db/bo/BO_K10_D0095/text?active_segment=BO_K10_D0095:51b-2">འཕགས་པ་རྒྱ་ཆེར་རོལ་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ། (ārya-lali</a> <code>BO_K10_D0095:51b-2</code> · <a href="https://dharmamitra.org/nexus/db/zh/ZH_T03_0187_003/text?active_segment=ZH_T03_0187_003:0555a14_0">方廣大莊嚴經</a> <code>ZH_T03_0187_003:0555a14_0</code></div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration), 6 of 18 lines</h4><pre class="frag">1 /// <mark>mukhāni</mark> · <mark>paṃca kareṇuśa</mark>tāni · [pa]m[c]. ///
+2 /// .. <mark>caturṇāṁ ca dvīpakotī[s]atā</mark>nām .. ///
+3 /// [<mark>bo]dhisatvasya pari[bho]gārtham</mark>\* <mark>b[odhi</mark>] + ///
+x /// grhītāḥ [<mark>bo]dhi[s]a]tv.</mark> <mark>mātara[m=u</mark>] + ///
+y /// .y. <mark>dārakābharanaparigrhī</mark> .. ///
+z /// rah <mark>śatasahasrā[ni]</mark> <mark>dii</mark>v<mark>yasaṁgīti</mark> .. ///</pre></div>
+    <div class="col"><h4>Lalitavistara, ch. 7</h4><p class="lib"><br>iti hi bhikṣavo jāte <mark>bodhisat</mark>tve tatkṣaṇaṃ dānanisargaḥ punaruttari pravartate sma / pañca ca kulikāśatāni prasūyante sma, daśa ca kany<mark>āsahasrāṇi</mark> yaśovatīpramukhāni / aṣṭau dāsīśatāni aṣṭau dāsaśatāni chandakapramukhāni / daśa vaḍav<mark>āsahasrāṇi d</mark>aśa kiśor<mark>asahasrāṇi</mark> kaṇṭhakapra<mark>mukhāni</mark> / <mark>pañca kareṇusahasrāṇi</mark> pañca piṅg<mark>asahasrāṇi</mark> prasūyante sma / tāni sarvāṇi rājñā śuddhodanena pustavaropitāni kumārasya krīḍārthaṃ dattānyabhūvan //<br><br><mark>caturṇāṃ ca dvīpakoṭīśatasahasrāṇ</mark>āṃ madhye pṛthivīpradeśe aśvatthayaṣṭiḥ prādurabhūdantardvīpe ca candanavanaṃ prādurbabhūva <mark>bodhisattvasya paribhogārthaṃ bodhisat</mark>tvasyaivānubhāvena / pañca codyānaśatāni samantānnagarasya prādurbabhūvur<mark>bodhisattvasya paribhogā</mark>ya / pañca ca nidhān<mark>asahasrāṇi d</mark>haraṇītalādutplutya mukhaṃ darśayanti sma / iti hi ye kecidrājñaḥ śuddhodanasyārthābhipretā abhūvan, te sarve samṛddhābhipretā abhūvan saṃsiddhāḥ //<br><br>tato rājñ <span class="cut">…</span> ārasya nāmadheyaṃ kariṣyāmīti / tato &#x27;syaitadabhūt - asya hi jātamātreṇa mama sarvārthāḥ saṃsiddhāḥ / yannvahamasya sarvārthasiddha iti nāma kuryām / tato rājā <mark>bodhisat</mark>tvaṃ mahatā satkāreṇa satkṛtya sarvārthasiddho &#x27;yaṃ kumāro nāmnā bhavatu iti nāmāsyākārṣīt //<br><br>iti hi bhikṣavo jāte <mark>bodhisat</mark>tve mātuḥ kukṣipārśvamakṣatamanupahatamabhavadyathā pūrvaṃ tathā paścāt / tritaviṣyandāmbukūpāḥ prādurabhūvan api ca sugandhatailapuṣkariṇyaḥ / pañcāpsaraḥ - <mark>sahasrāṇi di</mark>vyagandhaparivāsitatail<mark>aparigṛhī</mark>tāni <mark>bodhisat</mark>tva<mark>mātaramu</mark>pasaṃkramya sujātajāte tāmaklāntakāyatāṃ ca paripṛcchanti sma / pañcāpsaraḥ<mark>sahasrāṇi di</mark>vyānulep<mark>anaparigṛhī</mark>tāni <mark>bodhisat</mark>tva<mark>mātaramu</mark>pasaṃkramya sujātajāte tāmaklāntakāyatāṃ ca paripṛcchanti sma / pañcāpsaraḥ<mark>sahasrāṇi di</mark>vyagandhodakaparipūrṇaghaṭ<mark>āparigṛhī</mark>tāni <mark>bodhisat</mark>tva<mark>mātaramu</mark>pasaṃkramya sujātajāte tāmaklāntakāyatāṃ ca paripṛcchanti sma / paccāpsaraḥ<mark>sahasrāṇi di</mark>vyānulep<mark>anaparigṛhī</mark>tani <mark>bodhisat</mark>tva<mark>mātaramu</mark>pasaṃkramya sujātajāte tāmaklāntakāyatāṃ ca paripṛcchanti sma / pañcāpsaraḥ<mark>sahasrāṇi di</mark>vyadārakācīvar<mark>aparigṛhī</mark>tāni <mark>bodhisatvamātaramu</mark>pasaṃkramya sujārajāte tāmaklāntakāyatāṃ ca paripṛcchanti sma / pañcāpsaraḥ - <mark>sahasrāṇi di</mark>vya<mark>dārakābharaṇaparigṛhī</mark>tāni <mark>bodhisat</mark>tva<mark>mātaramu</mark>pasaṃkramya sujātajāte tāmaklāntakāyatāṃ ca paripṛcchanti sma / pañcāpsaraḥ<mark>sahasrāṇi di</mark>vyatūr<mark>yasaṃgīti</mark>saṃprabhaṇitena <mark>bodhisat</mark>tva<mark>mātaramu</mark>pasaṃkramya sujātajāte tāmaklāntakāyatāṃ ca paripṛcchanti sma / yāvantaśceha jambudvīpe bāhyāḥ pañcabhijñā ṛṣayaste sarve gaganatalenāgatya rājñaḥ śuddhodanasy …</p></div>
+  </div>
+  
+</article>
+<article class="ev" id="sht-1667">
+  <h3><span class="sht">SHT 1667</span> · Saundarananda 16.4–6</h3>
+  <div class="meta">SHT VII. <a href="https://idp.bl.uk/collection/?term=SHT+1667">Images (IDP)</a>.  Library match: 36 of 236 legible letters in 3 runs; Aśvaghoṣa, Saundarananda, file <code>asvaghosa_saundarananda.txt</code>, lines 2799–2805.</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration), 3 of 10 lines</h4><pre class="frag">3 /// .. <mark>tmako yaṁtraṇā</mark> .. ko .. ○ <mark>praśa[mā]ya mā[rgaḥ</mark>] .. + ///
+4 /// .. .. vām bhāvana .. .. .[āda ○ y]. <mark>na jāyate</mark> .. + ///
+5 /// catuṣṭay<mark>as[ya</mark> :] <mark>bhavād=bhavaṁ y(ā)</mark>n<mark>ti na</mark> .. [<mark>śā]nti</mark> .. .. + + ///</pre></div>
+    <div class="col"><h4>Aśvaghoṣa, Saundarananda</h4><p class="lib">bādhātmakaṃ duḥkhamidaṃ prasaktaṃ duḥkhasya hetuḥ prabhavā<mark>tmako&#x27;yam</mark>|<br>duḥkhakṣayo niḥsaraṇā<mark>tmako&#x27;yaṃ trāṇātmako&#x27;yaṃ praśamāya mārgaḥ</mark>||4||<br> <br>ityāryasatyānyavabudhya buddhyā catvāri samyak pratividhya caiva|<br>sarvāsravān bhāvanayābhibhūya <mark>na jāyate</mark> śāntimavāpya bhūyaḥ||5||<br> <br>abodhato hyaprativedhataśca tattvātmakasyāsya catuṣṭ<mark>asya|</mark><br><mark>bhavād bhavaṃ yāti na śanti</mark>meti saṃsāradolāmadhiruhya lokaḥ||6||<br> </p></div>
+  </div>
+  
+</article>
+<article class="ev" id="sht-1623">
+  <h3><span class="sht">SHT 1623</span> · Saundarananda 16.92–94</h3>
+  <div class="meta">SHT VII. <a href="https://idp.bl.uk/collection/?term=SHT+1623%2F1">Images (IDP)</a>. The rest of this large manuscript does not match. Library match: 63 of 2346 legible letters in 4 runs; Aśvaghoṣa, Saundarananda, file <code>asvaghosa_saundarananda.txt</code>, lines 3062–3069.</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration), 6 of 100 lines</h4><pre class="frag">R 1   tato &#x27;ttra dānaṁ dāt<mark>avyaṁ</mark>    [<mark>yathā]ś</mark>akti yathābalam\*
+2 yaṁn=vik<mark>kramaṁ </mark>[<mark>y]ogavidhā</mark> ca kurvvāms=
+5 <mark>tac=c=opa[yuktam]</mark> <mark>madhuro vipāk</mark>e :
+R 1 <mark>tasy=ā[rthta]siddhyā </mark>[<mark>madhuro]</mark> <mark>vipākaḥ</mark> 8 ^69
+2 vi[r]y. k=r[te k].ñ<mark>cana n=āsti siddhiḥ</mark>
+3 nivir[ryāt]. ci<mark>t=sakalaś=ca</mark> ○ <mark>p[ā</mark>]ham\* 9 ^70  [||] ||</pre></div>
+    <div class="col"><h4>Aśvaghoṣa, Saundarananda</h4><p class="lib"> <br>yaṃ vi<mark>kramaṃ yogavidhā</mark>vakurvaṃstameva śīghraṃ vidhivat kuruṣva|<br>tataḥ padaṃ prāpsyasi tairavāptaṃ sukhāvṛtaistvaṃ niyataṃ yaśaśca||92||<br> <br>dr<mark>avyaṃ yathā s</mark>yat kaṭukaṃ rasena <mark>taccopayuktaṃ madhur</mark>aṃ vipāke|<br>tathaiva vīryaṃ kaṭukaṃ śrameṇa <mark>tasyārtha siddhyai</mark> <mark>madhuro vipākaḥ</mark>||93||<br> <br>vīryaṃ paraṃ kāryakṛtau hi mūlaṃ vīryādṛte kā<mark>cana nāsti siddhiḥ</mark>|<br>udeti vīryādiha sarvasaṃpannirvīryatā ce<mark>t sakalaśca pā</mark>pmā||94||<br> </p></div>
+  </div>
+  
+</article>
+<article class="ev" id="sht-1610">
+  <h3><span class="sht">SHT 1610</span> · Subhāṣitaratnakaraṇḍakakathā 162–163</h3>
+  <div class="meta">SHT VII. <a href="https://idp.bl.uk/collection/?term=SHT+1610">Images (IDP)</a>. The editors cite this text for SHT 1621. Library match: 66 of 189 legible letters in 3 runs; Subhāṣitaratnakaraṇḍakakathā, file <code>unknown_subhasitaratnakarandakatha.txt</code>, lines 583–589.<br><b>Chinese / Tibetan</b> (SRKK: Tibetan): <a href="https://dharmamitra.org/nexus/db/bo/BO_T10_D4168/text?active_segment=BO_T10_D4168:188a-18">ལེགས་པར་བཤད་པ་རིན་པོ་ཆེ་ཟ་མ་ཏོག་ལྟ་བུའི་གཏམ། (subhāṣitaratna</a> <code>BO_T10_D4168:188a-18</code></div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration), 3 of 8 lines</h4><pre class="frag">b /// - <mark>sabhayam savairam</mark> ^2  <mark>dharmmatmanah</mark> ^3  .r ///
+c /// ∪ <mark>vinayasya vināśakāle</mark> ^2  <mark>t</mark>trāsa ///
+c /// - ppr<mark>aharaṇā varanā[</mark>n<mark>i]</mark> <mark>raksa</mark> ^2  <mark>śīlaṁ</mark> ///</pre></div>
+    <div class="col"><h4>Subhāṣitaratnakaraṇḍakakathā</h4><p class="lib">tasmān naro narapater api yaḥ sakāśāt saṃmānam icchati sa rakṣatu śīlam eva // SRKK_161 //<br>loke sukhaṃ viṣayajaṃ <mark>sabhayaṃ savairaṃ dharmātmanaḥ</mark> kṛtamateḥ sukham uttamaṃ tu /<br>tasmān naraḥ sukham udāram ahāryam āryaṃ yaḥ prāptum icchati sa rakṣatu śīlam eva // SRKK_162 //<br>yo bhraṣṭaśīla<mark>vinayasya vināśakāle t</mark>rāsaḥ samāviśati śīlavato na so &#x27;sti /<br>tasmāt prahṛṣṭavinayaḥ paralokam ante yo gantum icchati sa rakṣatu śīlam eva // SRKK_163 //<br>śīlena niścayadṛḍhena divaṃ prayāti nātmaklamena na kudṛṣṭikṛtair vimārgaiḥ /<br>tasmād ṛte &#x27;pi vanavāsam ṛte &#x27;pi liṅgaṃ yaḥ svargam icchati sa rakṣatu śīlam eva // SRKK_164 //<br>śīlaṃ vināś<mark>aharaṇāvaraṇādirakṣā śīlaṃ</mark> dhanaṃ paramam āryam ahāryam anyaiḥ /<br>śīlaṃ sthiraṃ vyupaśame &#x27;py anugāmi mitraṃ śīlaṃ vibhūṣaṇam ṛte &#x27;pi vibhūṣaṇebhyaḥ // SRKK_165 //</p></div>
+  </div>
+  
+</article>
+<article class="ev" id="sht-1714">
+  <h3><span class="sht">SHT 1714</span> · The Upaka verses (Udānavarga 21.1–4)</h3>
+  <div class="meta">SHT V. <a href="https://idp.bl.uk/collection/?term=SHT+1714">Images (IDP)</a>. Also in the Catuṣpariṣatsūtra and Saṅghabhedavastu. Library match: 63 of 231 legible letters in 4 runs; Udānavarga, file <code>unknown_udanavarga.txt</code>, lines 1092–1097.<br><b>Chinese / Tibetan</b> (Udānavarga (T 213, Tibetan); Abhiniṣkramaṇasūtra (T 190)): <a href="https://dharmamitra.org/nexus/db//zh/ZH_T03_0190_033/text?active_segment=ZH_T03_0190_033:0808a22_0">佛本行集經</a> <code>ZH_T03_0190_033:0808a22_0</code> · <a href="https://dharmamitra.org/nexus/db//zh/ZH_T04_0213/text?active_segment=ZH_T04_0213_002:0787b25_17">法集要頌經</a> <code>ZH_T04_0213_002:0787b25_17</code> · <a href="https://dharmamitra.org/nexus/db//bo/BO_K10_D0326/text?active_segment=BO_K10_D0326:227b-14">ཆེད་དུ་བརྗོད་པའི་ཚོམས། (udānavarga)</a> <code>BO_K10_D0326:227b-14</code></div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration), 4 of 8 lines</h4><pre class="frag">1 /// (n=opali)[p<mark>t]a sarvaj</mark>ahan=<mark>sarvabhayā(d</mark>)= ^3  ///
+2 /// (<mark>sva)</mark>[<mark>ya]m pravaktā hy=adhigamya </mark>(<mark>bodhim</mark>). ^4  ///
+3 /// (loke)[su] arhā<mark>n=aham lokeśv=a(nuttarah</mark>) ^5  ///
+4 /// (<mark>na vidya)t[e</mark>] | eko=smim <mark>loke </mark>[<mark>saṃ]</mark>(<mark>buddhaḥ</mark>) ^6  ///</pre></div>
+    <div class="col"><h4>Udānavarga</h4><p class="lib">Uv_21.1ab:   sarva.abhibhūḥ.sarvavid.eva.ca.asmi.sarvaiś.ca.dharmaiḥ.satatam.na.liptaḥ  /<br>Uv_21.1cd:   sarvam.jahaḥ.<mark>sarva.bhayād</mark>.vimuktaḥ.svayam.hy.abhijñāya.kam.uddiśeyam  //<br>Uv_21.2ab:   kam.uddiśeyam.tv.asamo.hy.atulyaḥ.<mark>svayam.pravaktā.hy.adhigamya.bodhim</mark>  /<br>Uv_21.2cd:   tathāgato.deva.manuṣya.śās<mark>tā.sarvaj</mark>ñatām.prāpya.balair.upetaḥ  //<br>Uv_21.3ab:   aham.hi.lokeṣv.arahan<mark>n.aham.lokeṣv.anuttaraḥ</mark>.sadevakeṣu.lokeṣu.ca.aham.māra.abhibhūr.jinaḥ  //<br>Uv_21.4ab:   ācāryo.me.na.vai.kaścit.sadṛśas.ca.<mark>na.vidyate</mark>  /<br>Uv_21.4cd:   eko.asmin.<mark>loke.sambuddhaḥ</mark>.prāptaḥ.sambodhim.uttamām  //<br>Uv_21.5ab:   jinā.hi.mādṛśā.jñeyā.ye.prāptā.hy.āsrava.kṣayam  /</p></div>
+  </div>
+  
+</article>
+<article class="ev" id="sht-2025-f-2022">
+  <h3><span class="sht">SHT 2025 f + 2022</span> · Praṇāmastava, verses x and x+2: two pieces of one leaf</h3>
+  <div class="meta">SHT IX (2025 f: X, Ergänzungen). <a href="https://idp.bl.uk/collection/?term=SHT+2025f">Images 2025 f</a> · <a href="https://idp.bl.uk/collection/?term=SHT+2022">2022</a> (IDP). SHT X Erg. (K. Wille) names the Praṇāmastava for 2025 f; 2022 is the piece to its right: the break splits the akṣara <i>dhnā</i> in line b and <i>di</i> in line c, and both pieces keep the lower margin under line c. Same packing (M 171 / M 167, O. Rui, small room on the south side). SHT XIII (Ergänzungen) already puts 2022 and 2025 f on one leaf with 2020, 2021 and others (G. Melzer 2024). Too short for the automatic search (‖ = the break between the two pieces); compared by hand with Praṇāmastava (Gilgit finds; Hartmann 1997), file <code>unknown_buddhist_stotras.txt</code>.</div>
+  <div class="pair">
+    <div class="col"><h4>Fragments (SHT transliteration), joined</h4><pre class="frag">a /// + + + [t]. .. ‖ + [tv]. .r. + + + ///
+b /// .. [<mark>c]</mark>(<mark>a)kre mū(r)</mark>[<mark>dhn</mark>]‖[<mark>ā]</mark> <mark>taṁ </mark>[<mark>ji]na</mark> [cū] ///
+c /// + [<mark>m]ū(r)dhn[ā vā</mark>] .‖<mark>di variṣthaṁ</mark> .. ///</pre></div>
+    <div class="col"><h4>Praṇāmastava (Gilgit finds; Hartmann 1997)</h4><p class="lib">x      x x x x x x x x x x x x x<br>       x x x x x x x x x x x x x |<br>       x x x x x (viciki)tsātimiraghnaṃ<br>       <mark>cakre mūrdhnā taṃ jina</mark>sūryaṃ praṇamāmi ||<br><br>x+1    gambhīratvād apy upati x x x x ḥ<br>       x myāgrāṇāṃ saṃkalitāni skhalitāni |<br>       svākhyātatvād apy upateruś ca yuva ḥ<br>       x x x x x mitam atyadbhutabuddhim ||<br><br>x+2    kas taṃ <mark>mūrdhnā vādivariṣṭhaṃ</mark> na namasyet<br>       svākhyātatvāt sā[garaga]mbhīratarārtham |<br>       adyājñātaṃ yasya mataṃ dvyaṅguladhībhiḥ<br>       kleśāveśakṣipra x x x pramadābhiḥ ||</p></div>
+  </div>
+  <p class="fig">At the same scale 2025 f and 2022 both keep the lower margin under line c. Photographs (IDP): <a href="https://idp.bl.uk/collection/?term=SHT+2025">2025</a>, <a href="https://idp.bl.uk/collection/?term=SHT+2022">2022</a>.</p>
+</article>
+<article class="ev" id="sht-2021">
+  <h3><span class="sht">SHT 2021</span> · Praṇāmastava, verses x+3–x+4</h3>
+  <div class="meta">SHT IX. <a href="https://idp.bl.uk/collection/?term=SHT+2021">Images (IDP)</a>. Top of a page (upper margin, lines numbered 1–2): the page after 2025 f + 2022, whose last line holds v. x+2. Library match: 32 of 46 legible letters in 2 runs; Praṇāmastava (Gilgit finds; Hartmann 1997), file <code>unknown_buddhist_stotras.txt</code>, lines 244–250.</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration), 2 of 2 lines</h4><pre class="frag">1 /// + [<mark>m]ṛtyuskandhakleśasura</mark> .. ni .. .. ///
+2 /// .. [v]. [k]. <mark>ve[gai]ḥ śānti</mark>[cak]radharmmaśi .. ///</pre></div>
+    <div class="col"><h4>Praṇāmastava (Gilgit finds; Hartmann 1997)</h4><p class="lib"><br>x+3    <mark>mṛtyuskandhakleśasurā</mark>khyān iha mārān<br>       kṣāntijñānātyantanirodhāstra x x ḥ |<br>       jigye sākṣād yaḥ sa tathājījapad anyān<br>       nābhyarcet taṃ ko &#x27;vasitātmārthaparārtham ||<br><br>x+4    ādīptānāṃ santa x x x x yakṛdbhir<br>       yaḥ sattvānāṃ kleśamahāpāvaka<mark>vegaiḥ</mark> |<br>       <mark>śānti</mark>ṃ cakre dharmaśivāmbuvyatisargais</p></div>
+  </div>
+  
+</article>
+<article class="ev" id="sht-2020">
+  <h3><span class="sht">SHT 2020</span> · Praṇāmastava, verses x+6–x+10</h3>
+  <div class="meta">SHT IX. <a href="https://idp.bl.uk/collection/?term=SHT+2020">Images (IDP)</a>. Foot of a page (lines t–z, z = the last line), one verse a line; line u does not match the Gilgit text (the editors call the reading uncertain). Probably the same page as 2021. Library match: 75 of 125 legible letters in 5 runs; Praṇāmastava (Gilgit finds; Hartmann 1997), file <code>unknown_buddhist_stotras.txt</code>, lines 259–279.</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration), 5 of 7 lines</h4><pre class="frag">v /// + + nāya • || mithyā da<mark>śā v[e]śavaśāt=krodha </mark>[<mark>hu]t</mark>. ///
+w /// .. had. || <mark>cakre ga[tv]ā</mark> ^3  <mark>śāntava</mark>śāt=tām. [bha]vi .. ///
+x /// .. · r<mark>ḍhyā kāmścit=kāmścid=amo</mark> .e + + + + + ///
+y /// + .. <mark>d[y]āṁ dośarayacchin</mark>ataṭā .. + + + + ///
+z /// + .. <mark>veśavaśānām=ava</mark>gā .. + + + + ///</pre></div>
+    <div class="col"><h4>Praṇāmastava (Gilgit finds; Hartmann 1997)</h4><p class="lib"><br>x+6    deśāde<mark>śāveśavaśāt krodhahut</mark>āśa-<br>       jvālāmālāmadhyagato yo &#x27;ṅgulimālam |<br>       kṣe x x x x x x x cchliṣṭanipātaṃ<br>       taṃ kāntārottāraṇadhuryaṃ praṇato &#x27;ham ||<br><br>x+7    <mark>cakre gatvā śāntava</mark>nāntām urubilvāṃ<br>       keśakleśāpoddharaṇaṃ yo jatilānām |<br>       tasmai siddhāyottamavidyādhararājñe<br>       nānādṛṣṭikleśaviṣaghnāya namo &#x27;stu ||<br><br>x+8    ṛd<mark>dhyā kāṃś cit kāṃś cid amo</mark>ghair upadeśaiś<br>       cittādeśaiḥ kāṃś cid upāyair aparaiś ca |<br>       nānārūpair yaḥ sa vininye naradamyāṃs<br>       taṃ vande &#x27;haṃ lokamahāsārathim ekam ||<br><br>x+9    tṛṣṇāna<mark>dyāṃ doṣarayacchin</mark>nataṭāyāṃ<br>       dṛṣṭigrāhānekabhayāyāṃ patitānām |<br>       prajñāhastaṃ yaṃ sa kṛpādīrgham ayacchat<br>       taṃ trātāraṃ tārayitāraṃ praṇato &#x27;ham ||<br><br>x+10   mithyājñān<mark>āveśavaśānām avaśānāṃ</mark><br>       janmāvartāviddhagatīnām agatīnām |</p></div>
+  </div>
+  
+</article>
+<article class="ev" id="sht-3313-3314">
+  <h3><span class="sht">SHT 3313+3314</span> · Kevaddhasūtra of the Dīrghāgama, both sides</h3>
+  <div class="meta">SHT X. Compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+3313%2B3314">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + <mark>[dhy]ante aparīṣe</mark> + + + + + + + + + + [r]yā[d]āna[m] (ga)cchanti tadya .. ///
+2 /// .. . <mark>[pratya]sthād=atha</mark> .. + + + + + + + + + + <mark>(ida)[m]=(a)vocat=kutr=emā-[n]i</mark> + ///
+3 /// + [g](a)[ccha]ṁti tadyath[ā] .. + + + + + + + + + + <mark>(ca)turmahā[r](āj)i</mark> + + ///
+4 /// .. ri ma[h]ā + + + + + + + + + + + + + + + + + + + + + + ///
+w /// + <mark>[samp](a)[n]n(a)</mark> + + + + + + + + + + + + + + + + + + + + + + ///
+x /// + .. .ṁ <mark>kevalaṁ pa[r](i)</mark> + + + + + + + + + + + + + + + + + + + + + + [p]rakāśa[yat](i) + + ///y /// + [nveš](a)te <mark>lobhadharme</mark> .. + + + + + + + + + + + + + + + <mark>[štānta]kaḥ śi[l]</mark>. .. ///
+z /// <mark>(pa)[r](i)ṣaḍi sa bhikṣuḥ saṃ[ni]</mark> + + + + + + + + + + .ā .. [no r](a)[h](a)si</pre></div>
+    <div class="col"><h4>Kevaddhasūtra: Dīrghāgama, ed. Cousins &amp; Vasudeva (transcript of the Schøyen manuscript), fol. 387v6–388r1; Pāli Kevaddhasutta, DN 11 (I 215–216); T 1, 102a–c (堅固經). Lines w–z come first in the sūtra (387v6–7), lines 1–3 follow (387v8–388r1). Only lobhadharme (line y) is not in the Dīrghāgama text at this point; its Lohityasūtra has pāpakalobhadharmaṃ shortly before the same formula (fol. 385r).</h4><p class="lib"><i>(vidyācaraṇa)saṃpanna</i> = DĀ 387v6: tathāgato ’rhan samyaksaṃbuddho vidyācaraṇasaṃpanna (the stock list)<br><i>kevalaṃ pari(pūrṇaṃ …) prakāśayati</i> = the stock list written out; DĀ 387v6 abridges it (vistareṇa)<br><i>(sadṛ)ṣṭāntakaḥ śīl(askandhaḥ)</i> = DĀ 387v6: samanveṣate sadṛṣṭāntake Śīlaskandhaḥ<br><i>lobhadharme</i> = not in DĀ 387v6; cf. the Lohitya, DĀ 385r: pāpakalobhadharmaṃ vadāmi (DN 12, I 228 pāpakaṃ lobhadhammaṃ)<br><i>(asyām eva pa)riṣadi sa bhikṣuḥ saṃni(ṣaṇṇaḥ)</i> = DĀ 387v7: asyām eva parṣadi sanniṣaṇṇa; DN 11: imasmiṃ yeva bhikkhusaṅghe aññatarassa bhikkhuno<br><i>(niru)dhyante aparīśe(ṣam)</i> = DĀ 387v8–9: nirudhyante apariśeṣam astaṃ parikṣayaṃ paryādānaṃ gacchanti; DN 11: aparisesā nirujjhanti<br><i>(deveṣu) pratyasthād atha</i> = DĀ 387v9: Caturmahārājikeṣu deveṣu pratyaṣṭhād, atha sa bhikṣuś<br><i>(ida)m avocat: kutremān(i)</i> = DĀ 388r1: idam avocat: Kutremāni mārṣāś catvāri mahābhūtāni; DN 11: etad avoca: kattha nu kho … ime<br><i>(ca)turmahārāji(keṣu)</i> = DĀ 388r1: Caturmahārājikeṣu deveṣu; DN 11: cātummahārājikā devā<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1514">
+  <h3><span class="sht">SHT 1514</span> · Vāsiṣṭhasūtra of the Dīrghāgama (the way to Brahmā&#x27;s world)</h3>
+  <div class="meta">SHT VI. Identified by L. Olalde (2022; SHT XIII, Ergänzungen). Compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1514">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">a /// + + + . . . . . ba v. + . . ///
+b /// [bh]. iti hi [mā] . . <mark>[bra]hmā a[pra]mānavi</mark> + + + + ///
+c /// + . . yi[s]ya[ti] . . . . . [nitya] . . [i]ti hi [mā] + + + ///
+d /// + + . : [māpya] . . . . . + + + + + + ///
+a /// + + <mark>[jñ](ā)pa[yiṣyati]</mark> . . . + + + + + + + + + ///
+b /// + + .y.[te] | asmi . . [i] . . <mark>[r]maparyā</mark> . . . [sy] . + + + ///
+c /// [dharmā]ṇau <mark>pṛāpta(dhar)[mā]ṇau vidita[dharmā]ṇau</mark> pa . . . + + + ///
+d /// + + . . . + . . . . . m [k] . . ā ye . . bha . . + . [t] . ///</pre></div>
+    <div class="col"><h4>Vāsiṣṭhasūtra: Dīrghāgama, ed. Cousins &amp; Vasudeva (transcript of the Schøyen manuscript), fol. 450v3–7, the end of the sūtra; Pāli Tevijjasutta, DN 13; T 1, 104c ff. (三明經). Identified by L. Olalde (2022).</h4><p class="lib"><i>(Vra)hmā apramāṇa(citto)</i> = DĀ 450v4: Iti hi māṇava Vrahmā … apramāṇacitto (not in DN 13)<br><i>(mārgaṃ pra)jñāpayiṣyati</i> = DĀ 450v5: tasya vā sabhāgatāyāṃ mārgaṃ prajñāpayiṣyati<br><i>asmi(n khalu dha)rmaparyā(ye bhāṣ)y(amāṇe)</i> = DĀ 450v6: asmin khalu dharma(paryāye bhā)ṣyamāṇe<br><i>(dṛṣṭadharmāṇau) prāptadharmāṇau viditadharmāṇau pa(ryavagāḍha-)</i> = DĀ 450v7: Vāsiṣṭabharadvājau māṇavau dṛṣṭadharmāṇau prāptadharmāṇau viditadharmāṇau paryavagāḍhadharmāṇau; Pāli diṭṭhadhammo pattadhammo viditadhammo pariyogāḷhadhammo<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1219">
+  <h3><span class="sht">SHT 1219</span> · A verse also in the Cāṇakyanīti (plausible)</h3>
+  <div class="meta">SHT VI. <a href="https://idp.bl.uk/collection/?term=SHT+1219">Images (IDP)</a>.  Library match: 40 of 214 legible letters in 1 runs; Cāṇakyanītidarpaṇa 4.18, file <code>canakya_niti-darpanam.txt</code>, lines 251–251.</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration), 1 of 9 lines</h4><pre class="frag">4 <mark>kah kālah kāni mīrāni ko deśah ko</mark> <mark>vyayāgamau kaś=cā</mark> ..m + ///</pre></div>
+    <div class="col"><h4>Cāṇakyanītidarpaṇa 4.18</h4><p class="lib"><br><mark>kaḥ kālaḥ kāni mitrāṇi ko deśaḥ k</mark>au <mark>vyayāgamau</mark> |<br><mark>kaś cā</mark>haṃ kā ca me śaktir iti cintyaṃ muhur muhuḥ ||18||</p></div>
+  </div>
+  
+</article>
+<article class="ev" id="sht-2005">
+  <h3><span class="sht">SHT 2005</span> · A verse in the Mahābhārata 13 appendix (plausible)</h3>
+  <div class="meta">SHT IX. <a href="https://idp.bl.uk/collection/?term=SHT+2005">Images (IDP)</a>.  Library match: 42 of 511 legible letters in 1 runs; Mahābhārata, Anuśāsanaparvan (appendix @015), file <code>vyasa_mahabharata_parvan-13-anusasanaparvan.txt</code>, lines 24028–24029.</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration), 1 of 9 lines</h4><pre class="frag">c /// nirguṇo <mark>nirdhano </mark>&#x27;<mark>pi vā</mark> ^3  <mark>evaṁbhūto </mark>&#x27;<mark>pi</mark> yo bhartā ^3  <mark>strīṇām bhūṣaṇam=uttamam</mark> | 31-33 ^5</pre></div>
+    <div class="col"><h4>Mahābhārata, Anuśāsanaparvan (appendix @015)</h4><p class="lib">13,134.057d@015_4594	patinā ca samaṃ gacchet puṇyalokān svakarmaṇā<br>13,134.057d@015_4595	vṛddho virūpo bībhatsur dhanavān <mark>nirdhano </mark>&#x27;<mark>pi vā</mark><br>13,134.057d@015_4596	<mark>evaṃbhūto </mark>&#x27;<mark>pi</mark> bhartā vai <mark>strīṇāṃ bhūṣaṇam uttamam</mark><br>13,134.057d@015_4597	āḍhyaṃ vā rūpayuktaṃ vā virūpaṃ dhanavarjitam</p></div>
+  </div>
+  
+</article>
+<article class="ev" id="sht-4309">
+  <h3><span class="sht">SHT 4309</span> · The subhāṣita kiṃ kariṣyati jano bahujalpaḥ (plausible)</h3>
+  <div class="meta">SHT X. <a href="https://idp.bl.uk/collection/?term=SHT+4309">Images (IDP)</a>.  Library match: 48 of 117 legible letters in 1 runs; Śatagāthā 28, file <code>matrceta_satagatha.txt</code>, lines 120–122.</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration), 1 of 2 lines</h4><pre class="frag">a /// .. sya <mark>kiṁ kariṣyati jano bahujalpa</mark>m\* <mark>vidyate hi na sa kaścid=u[p]āyaḥ sarvaloka</mark>-</pre></div>
+    <div class="col"><h4>Śatagāthā 28</h4><p class="lib">sarvathā svahitamācaraṇīyaṃ <br><mark>kiṃ kariṣyati jano bahujalpa</mark>ḥ|<br><mark>bidyate hi na sa </mark><br><mark>kaścidupāyaḥ sarvaloka</mark>paritoṣakaro yaḥ ||28||<br>prasaṅgasyānukūlo yaḥprajña </p></div>
+  </div>
+  
+</article>
+<article class="ev" id="sht-1342">
+  <h3><span class="sht">SHT 1342</span> · An avadāna of the Avadānaśataka type (plausible)</h3>
+  <div class="meta">SHT VI. Closing formulae only; the type of text, not the text. Compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1342">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// .. sā kathā(yati) baddhādvaṛaṁ dāsyāmi | tayā [t] ///
+2 /// .. <mark>nīyena bh[oj]a[nīyena svahastam saṁtarpaya[ti]</mark> ///
+3 /// + .. [ta]m=aniruddha <mark>bhuktavaṁtaṁ viditvā dhautahasta</mark> + ///
+4 /// + [nyatame]na puruṣ[e]ṇa sārḍhaṁ kaliṁ k[ur] + + + + ///
+5 /// .. divase śramaṇa śākyaputrīya[h] + + + + ///
+6 /// .. tau niṣkoṣa[m]=asim krītvā yena ta + + + + ///
+1 /// <mark>[ku]śalamulais=saṁcodyamānā</mark> ni + + + + ///
+2 /// <mark>[la]natapanavarṣaṇavidyotana[prā]</mark> + + + + ///
+3 /// [l] avatar=āvara mahādaṣini [y] .. + + + + ///
+4 /// [k]āṁte niṣaṁnau āyuṣmat=āniruddhena tasyāḥ + ///
+5 /// + <mark>mudgaṭaṁ sat[k]āyadrṣ[ti]sailaṁ jñānavajreṇa [bhi]</mark> ///
+6 /// .. [taṁ] kaiṣci[=chr](āva)[ka]<mark>bodhau cittāny=utpādītāni</mark> kai + ///</pre></div>
+    <div class="col"><h4>Stock formulae of the Avadānaśataka and Divyāvadāna. The story (Aniruddha, a woman, two men who buy a sword) is not placed.</h4><p class="lib"><i>(khāda)nīyena bhojanīyena svahastaṃ saṃtarpayati</i> = the meal formula<br><i>bhuktavantaṃ viditvā dhautahasta(m apanītapātram)</i> = the same, continued<br><i>kuśalamūlaiḥ saṃcodyamānā</i><br><i>(jva)lanatapanavarṣaṇavidyotanaprā(tihāryāṇi)</i> = the miracles shown in the air<br><i>(viṃśatiśikharasa)mudgataṃ satkāyadṛṣṭiśailaṃ jñānavajreṇa bhi(ttvā)</i> = the formula of stream-entry<br><i>kaiścic chrāvakabodhau cittāny utpāditāni</i> = the close of the sermon<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-2369">
+  <h3><span class="sht">SHT 2369</span> · Abhidharmāvatāra (Skandila): the names of cessation, the Mānuṣyakasūtra, the names of nirvāṇa explained</h3>
+  <div class="meta">SHT IX: two pieces (a, b) from the middle of one leaf, seven lines a side, Gilgit/Bamiyan type II, Toyoq; “noch nicht bestimmt”. Shown here in the order of the text: the catalogue’s side B first, piece a to the left of piece b in each line. No Sanskrit text of this part of the work is known; the comparison is with the Tibetan and the Chinese. Compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+2369">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">B1  a /// + + .. [a] + ///   b /// .. <mark>janmani dha</mark> .. + ///
+B2  a /// + .. <mark>n[i]rodho</mark> ///   b /// <mark>[m=i]ty=evamādi</mark> .. ///
+B3  a /// .. v.ḥ ca o .. ///   b /// <mark>ṇaḥ skandhāḥ ca[kṣ].</mark> ///
+B4  a /// + + j(ñ)a | o .. ///   b /// + <mark>[m](a)nujo māna</mark> .. ///
+B5  a /// + + <mark>[ś]yāmi |</mark> + ///   b /// + <mark>[h]āra ity=a[t]i</mark> + ///
+B6  a /// + .. <mark>kṣavaḥ saṁ</mark> .. ///   b /// + <mark>daṁ vyava</mark> .. + ///
+B7  a /// <mark>.ā anityā[m].</mark> e ///   b /// .. <mark>tya samu</mark> .. + ///
+A1  a /// .. | <mark>tad=duḥkha ta[sy].</mark> + ///   b /// + <mark>sy=[o]tpā[d]e</mark> + ///
+A2  a /// .. . <mark>[ya]t=khalv=a</mark> .. + ///   b /// + + <mark>ṣa prahā</mark> + ///
+A3  a /// + + + .āvo + ///   b /// + .yatṛā prati .. ///
+A4  a /// + + .. o [ṇ]. ///   b /// .. <mark>sarvopadhi[pr].</mark> ///
+A5  a /// .. <mark>nirvāṇam=i</mark> + ///   b /// <mark>rvā upadhayo &#x27;ṣ(t)i</mark> ///
+A6  a /// + + + [dra]ḥ trṣṇā + ///   b /// <mark>[pr]āpte cakṣīya</mark> .. ///
+A7  a /// + + + + . . . + + ///   b /// <mark>[s]yat=sākṣāt[k]ṛ .e</mark> + ///</pre></div>
+    <div class="col"><h4>Skandila, Abhidharmāvatāra: D 4098, 322b1–323a2 (Tibetan); T 1554, 988c17–989a3 (Xuanzang). The sūtra quoted is Saṃyuktāgama 306–307 (T 99, 87c–88b).</h4><p class="lib"><i>(apratisaṃdhi)janmani(ro)dha-</i> = mtshams sbyor ba med pa skye ba ’gog par rnam par gzhag pas na gcig go; 約生死斷總立為一<br><i>(kṣayo virāgo) nirodho</i> = de’i rnam grangs ni zad pa dang ’dod chags dang bral ba dang ’gog pa dang<br><i>(nirvāṇa)m ity evamādi</i> = mya ngan las ’das pa zhes bya ba la sogs pa’o; 謂名盡、離、滅、涅槃等. Then: de skad du mi’i mdo las kyang; 如人經說<br><i>(bhikṣa)vaḥ ca(tvāro ’rūpi)ṇaḥ skandhāḥ cakṣ(ur)</i> = phung po gzugs can ma yin pa bzhi po ’di dag dang mig gi dbang po; 四無色蘊及眼色等<br><i>(saṃ)jñā … manujo māna(vaḥ)</i> = shed las skyes te shed bu zhes bya ba ’di ni ming ngo; 亦名意生…摩納婆等<br><i>(rūpāṇi pa)śyāmi</i> = bdag gis gzugs rnams mthong ngo snyam pa ’di ni dam ’cha’ ba’o; 我眼等見色等<br><i>(vyava)hāra ity api</i> = ’di ni tha snyad do zhes rgya cher brjod cing; 世俗言論…乃至廣說<br><i>(bhi)kṣavaḥ saṃ(jñāmātrakam)</i> = dge slong dag de ltar na ’di ni ming tsam mo; 此唯有想<br><i>(i)daṃ vyava(hāramātrakam)</i> = ’di ni tha snyad tsam mo; 唯有言說<br><i>(dharm)ā anityā(ḥ)</i> = chos ’di dag thams cad ni mi rtag pa; 如是諸法皆是無常<br><i>(pratī)tyasamu(tpannāḥ)</i> = rten cing ’brel par ’byung ba dag ste; 有為緣生<br><i>tad duḥkhaṃ tasy(a)</i> = gang yin pa de ni sdug bsngal lo; 由此故苦<br><i>(duḥkha)syotpād-</i> = sdug bsngal de skye ba yang sdug bsngal lo; 謂生時苦<br><i>yat khalv a(sya)</i> = sdug bsngal ’di<br><i>(aśe)ṣaprahā(ṇam)</i> = ma lus par spangs pa; 於此眾苦永斷無餘<br><i>sarvopadhipr(atiniḥsargaḥ)</i> = phung po thams cad nges par spangs pa; 一切依除棄 (the end of the sūtra)<br><i>nirvāṇam i(ti)</i> = mya ngan las ’das pa’o zhes gsungs so; 涅槃<br><i>(sa)rvā upadhayo ’smi(n) (the edition: ’ṣ(t)i)</i> = de la ’dis phung po thams cad rab tu ’dor bas; 所言一切依除棄者，謂此滅中永捨<br><i>(dṛṣṭe) prāpte ca kṣīya(te)</i> = ’di mthong ngam thob na sred pa zad par ’gyur bas sred pa zad pa’o (D: thos); 言愛盡者，謂此滅中現盡諸愛<br><i>… sākṣātkṛ(t)e</i> = ’di mngon sum du byas na sdug bsngal ’gag pas ’gog pa’o; 獲此滅已眾苦皆息，故名為滅<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-3424">
+  <h3><span class="sht">SHT 3424</span> · Vibhāṣāprabhāvṛtti on Abhidharmadīpa 143–145; joins SHT VII 1705 f</h3>
+  <div class="meta">SHT X. The piece that stood directly to the right of 1705 f: each line of f runs on into the same line of 3424. To be treated in Kano 2027 (forthcoming). Compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+3424">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + .. | kasmiṃ .. + ///
+2 /// + .. <mark>saṃbaddho &#x27;sti sa</mark> ///
+3 /// + + <mark>t=[ī]ti [ta]</mark> ○ ///
+4 /// <mark>smṛtiḥ pra[t]yā</mark> ○ ///
+5 /// + .. <mark>[ta]re te [t].</mark> ///
+6 /// + + <mark>[th]ā (j)ā</mark> + + ///
+u /// + + .. + + + ///
+v /// + + .. <mark>mā bhi</mark> ///
+w /// <mark>.y(a)rthaḥ śa[bda]vā</mark> ○ ///
+x /// + + .. <mark>sthāna</mark> ○ ///
+y /// + + <mark>tyāyatānu[mā]</mark> ///
+z /// + + <mark>[t]o budhyopa[gr]</mark> + ///</pre></div>
+    <div class="col"><h4>Vibhāṣāprabhāvṛtti on Abhidharmadīpa 143–145 (Jaini pp. 110–112). Before the bar: the end of the same line in SHT VII 1705 f.</h4><p class="lib"><i>nāpi saṃyogākhy(aḥ) | saṃbaddho ’sti sa</i> = nāpi saṃyogākhyaḥ saṃbandho ’sti sadasatos<br><i>na śabdo ’rthaṃ pratyāyaya(t)i | t=īti ta</i> = na śabdo ’rthaṃ pratyāyayatīti tat samyag<br><i>prativarṇaviṣayā + + | smṛtiḥ pratyā</i> = prativarṇaviṣayā smṛtiḥ pratyāyayatīti cet<br><i>doṣaprasaṅgāc ceti + + + | (pu)nar ete n.</i> = -doṣaprasaṃgāc ceti | kiṃ punar ete nāmakāyādayo<br><i>kathaṃ jñā(navat) + | (tadya)thā jñā</i> = katham? jñānavat | tadyathā jñānaṃ<br><i>vāṅ nāmni pra | (… nā)mābhi</i> = vāṅ nāmni pravartate nāmābhilapati<br><i>apadeśyate na tv=. | .y arthaḥ śabdavā</i> = apadiśyate | na tv arthaḥ śabdavācyo (the akṣara tva is split between the pieces)<br><i>anavayavasya viśliṣṭ. | sthāna</i> = viśliṣṭasthānadvaye<br><i>madhyasthair apra | tyāyatānumā</i> = madhyasthair apratyāyanānumānād<br><i>antyavarṇāpekṣo m. + | to budhyopagṛ</i> = antyavarṇāpekṣo manobuddhyopagṛhītasvarūpaḥ<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1725">
+  <h3><span class="sht">SHT 1725</span> · Vibhāṣāprabhāvṛtti on Abhidharmadīpa 145–149; the leaf after SHT VII 1705 f + X 3424</h3>
+  <div class="meta">SHT VII. Identified by K. Kano (16 Nov 2026); the lines were placed here in Jaini's text. To be treated in Kano 2027 (forthcoming). Compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1725">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">a /// + + [pr]. [t]. . . . + + + + + ///
+b /// + <mark>lagrāhe[bhyah]</mark> .. + + + + ///
+c /// <mark>[ddh]ena jalpava</mark> .. [si] + + + + ///
+d /// + + .[ā] <mark>dh[u] ni</mark> .. [ś]t. [sph]. + + ///
+e /// + + + yā [k]. .. <mark>naḥ śabdo bu[ddh].</mark> ///
+f /// + + + + + .. ci .. + ///
+a /// + + + + + + + .. .. + ///
+b /// + + + .. + + <mark>bhi [sve] hy=ati</mark> ///
+c /// + + + <mark>t. [k]. yā tā</mark> .. .. + + ///
+d /// .. <mark>bhagavāṁ sarvvajñā</mark> .. + + + ///
+e /// <mark>[ta]janmatvān=nai[ś].</mark> + + + + ///
+f /// + + .. [av]i .i + + + + /// Erste Abschrift: E. LÜDERS.</pre></div>
+    <div class="col"><h4>Vibhāṣāprabhāvṛtti on Abhidharmadīpa 145–149 (Jaini pp. 112–114)</h4><p class="lib"><i>(ā)lā(ṅ)galagrāhebhyaḥ</i> = ālāṅgalagrāhebhyaḥ siddham etad (after 145cd)<br><i>(si)ddhena jalpava… (a)si(ddhasya)</i> = tasmāt siddhena jālmajenāsiddhasya sādhanam (the print: jālmajena)<br><i>(tasm)ād dhvani(ḥ) ś(abdaḥ) sph(oṭa)</i> = tasmād dhvaniḥ śabdaḥ sphoṭa ity anarthāntaram (after 146ab)<br><i>(vai)yāk(ara)ṇaiḥ śabdo buddh(inirgrāhya)</i> = yad apy ucyate vaiyākaraṇaiḥ śabdo buddhinirgrāhya<br><i>(nāmakāyādi)bhis te hy ani(yatā)</i> = nāmakāyādibhis te hy aniyatā yadṛcchikā (the edition of the fragment reads sve, ati)<br><i>(vyañja)nakāyānā(m)</i> = nāmapadavyañjanakāyānām utpādo bhavati (tentative)<br><i>bhagavān sarvajña</i> = tadavabodhāc ca bhagavān sarvajña ity abhidhīyate (after 148)<br><i>(vākchabdādhī)najanmatvān naiṣ(yandikā)</i> = vākchabdādhīnajanmatvāt | naiṣyandikā anivṛtāvyākṛtāś caiva<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1009">
+  <h3><span class="sht">SHT 1009</span> · the dhāraṇī taught to Śakra against the asuras’ magic</h3>
+  <div class="meta">SHT III. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1009">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// [y]aḥ evaṁ ma śrutam-ekasmi samaye .. ///
+2 /// [ti] sma | guñjakāvasa(th)e + <mark>vajrapā[ni]</mark> ///
+3 /// + <mark>atha śakro devendro.</mark> + + .. ntam -i[dam-a] ///
+4 /// [k]. <mark>māyā-vidyā-mandr-aupadhais</mark> -c-(ā)yu .. + ///
+5 /// <mark>[s]ādhv bhagavān-asmaḥaṁ ma</mark> .. + + ///
+6 /// + .. yātv-āhatāṁ man[dr]āṁ nudā .. + + ///
+1 /// + + .. rmi tat-kau(sī)ka māyā + + + ///
+2 /// + <mark>traṁ dāni kauśika vidyāṁ</mark> pra[th]. .. + + ///
+3 /// <mark>(sa)rvamāyā-stambhani</mark> sarvavidyā-nivā + ///
+4 /// + śamani sarvamandra- .. .. ni yā ma[yā] ///
+5 /// .. vidviṣṭair-antarāya[k]r + + [a]trāntare[ṇa] ///
+6 /// [pu]reta saṭpāramata paripūrayitvā .. ///</pre></div>
+    <div class="col"><h4>the Sanskrit of 金有陀羅尼經, T 2910 (T 85, 1455c).</h4><p class="lib"><i>Vajrapā(ṇi)</i> = 金剛手<br><i>atha Śakro devendro</i> = 天帝百施<br><i>māyā-vidyā-mantr-auṣadhaiḥ</i> = 幻惑呪術藥力<br><i>sādhu bhagavān asmākaṃ ma(ntraṃ)</i> = 唯然願世尊…善說最勝大密之呪<br><i>(i)dāni Kauśika vidyāṃ</i> = 憍尸迦…今說明呪<br><i>sarvamāyāstambhanī</i> = 欲令幻惑…退散<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1281">
+  <h3><span class="sht">SHT 1281</span> · the Gāravasūtra</h3>
+  <div class="meta">SHT VI. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1281">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + + + [l]okānuka[mp]. + + ///
+2 /// + + + + ten=āsti sa ka.[i] ///
+3 /// + + + + vā <mark>prajñāsaṁpaṁ</mark> .. ///
+4 /// + + + + <mark>[sa]tkuryāṁ [gu]ru(kuryāṁ)</mark> ///
+5 /// + + + .. <mark>iti ma[tv]ā</mark> + + ///
+6 /// <mark>(upasa)ṁkrāṁtaḥ bha[ga](va)ṁ</mark> + + ///
+1 /// + [grahaya pra] + ///
+2 /// + + .. satvā .. m. saṁghā ///
+3 /// + + .. kālo .. + ///
+4 /// + + + padeśako=[grya] ///
+5 /// (bahuja)nahitāya | ///
+6 /// + .ārthaṁ bhaga[va] .. . + ///</pre></div>
+    <div class="col"><h4>Gāravasūtra, Saṃyuktāgama 1188, T 99, 321c–322a; cf. AN 4.21. Plausible.</h4><p class="lib"><i>prajñāsaṃpa(nna-)</i> = 智慧勝<br><i>satkuryāṃ guru(kuryāṃ)</i> = 令我恭敬宗重，奉事供養<br><i>iti matvā</i> = 作是念<br><i>(upasa)ṃkrāntaḥ bhaga(vantam)</i> = （梵天王）住於佛前<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1338">
+  <h3><span class="sht">SHT 1338</span> · Kṣudrakavastu (Mūlasarvāstivāda)</h3>
+  <div class="meta">SHT VI. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1338">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + + [nā] tiṣṭhati | ta + + sa .. ša[k]. + + + ///
+2 /// + .y. ba dehina <mark>kasyacit=prayacchāmi</mark> + + ///
+3 /// + <mark>mā ādinavo bhaviṣyat=iti</mark> | sa kathā(yati) ///
+4 /// [i]yam ca te <mark>viñā kena datt=eti</mark> | sa ka[th](ayati) ///
+5 /// [ka]thayati jānāmi āśrāvaya [paṣ]yā[m]. + + ///
+1 /// <mark>[ma]nac=chocāmi</mark> | may=niva s[ār]g[apra]ṣatvi + ///
+2 /// [s]=[c] <mark>viñā dattā ukā ca | bhaginī</mark> satva + ///
+3 /// nām=ādāya prakrāntā tena mānave[na] ///
+4 /// + [ca]ritam=etan=mānavakānām yadā .. ///
+5 /// + + raṁ praviṣaṁ ta .. <mark>mātr[sakhyā]</mark> .. + ///</pre></div>
+    <div class="col"><h4>Kṣudrakavastu (Mūlasarvāstivāda Vinaya), T 1451, 348c.</h4><p class="lib"><i>(na) kasyacit prayacchāmi</i> = 不得與他…答言不與<br><i>mā ādīnavo bhaviṣyati</i> = 若觸著者必有損害<br><i>vīṇā kena datteti</i> = 見我母友授此箜篌<br><i>(…)manāc chocāmi</i> = 我不憂此<br><i>vīṇā dattā uktā ca: bhaginī</i> = 其母即以箜篌授之，報言：姊妹<br><i>mātṛsakhyā</i> = 母友<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1366">
+  <h3><span class="sht">SHT 1366</span> · Devadatta wins over Ajātaśatru by magic (Mūlasarvāstivāda Vinaya) plausible</h3>
+  <div class="meta">SHT VI. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1366">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + ..yati <mark>paṁcamātrair=a</mark>
+2 /// <mark>[s]kṛtaḥ parivṛtaḥ ajā</mark>
+3 /// ..[ya] prāviśat* aśrau
+1 /// + <mark>[s]ya mukhe prakṣipa[t].</mark>
+2 /// [da]ttaḥ iti | tataḥ sa
+3 /// .ā .. <mark>ubhābhyāṁ pāṇi</mark>
+4 /// [ñca]mātrāṇi v=āsyā sthā
+5 /// + [d](v)[ābhyāṁ] trbhīḥ ca[t](u)
+4 /// + <mark>[r]y[o]=yaṁ devadatta iti</mark> |
+5 /// + .i <mark>prasannaḥ prasannādhi</mark></pre></div>
+    <div class="col"><h4>Devadatta and Ajātaśatru, Mūlasarvāstivāda Vinayavibhaṅga, T 1442, 701a; the Saṅghabhedavastu (Gnoli II) words it otherwise. Plausible.</h4><p class="lib"><i>(pura)skṛtaḥ parivṛtaḥ Ajā(taśatruḥ)</i> = 未生怨太子<br><i>(…)sya mukhe prakṣipat(i)</i> = 以洟唾內其口中<br><i>ubhābhyāṃ pāṇi(bhyām)</i> = 抱持<br><i>(āśca)ryo ’yaṃ Devadatta iti</i> = 奇哉提婆達多<br><i>prasannaḥ prasannādhi(kāram)</i> = 轉深信敬欲申供養<br><i>pañcamātrair a(…)</i> = 五百（車）<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1426">
+  <h3><span class="sht">SHT 1426</span> · Janavṛṣabhasūtra (Dīrghāgama)</h3>
+  <div class="meta">SHT VI. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1426">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 śr[o]tūm [j] . . . . bha . . + [ta sa bh.] . . ///
+1 se <mark>yena srotāpa[n]n(e)[na]</mark> k. + + ///
+2 <mark>khalv=āyuṣmat=ānandasya</mark> . . + ///
+2 <mark>hārājñā kubereṇa yaśa[svi]</mark> + ///
+3 haṁ bhadaṁpta bhagavataḥ pu + + ///
+3 nasikṛtvā ekāgracitta [a] + ///
+4 lagato=haṁ bha[d]aṁpta [m] . . . + + ///
+4 <mark>kā māgadha[k]ā</mark> . . . . ārakāḥ . . ///</pre></div>
+    <div class="col"><h4>Janavṛṣabhasūtra, T 1 (闍尼沙經), 34b–35b; Pāli Janavasabhasutta, DN 18.</h4><p class="lib"><i>(…) khalv āyuṣmata Ānandasya</i> = 阿難<br><i>yena srotāpannena</i> = 得須陀洹<br><i>(ma)hārājñā Kubereṇa yaśasvi(nā)</i> = 毘沙門天王<br><i>(…)kā Māgadhakā (pari)cārakāḥ</i> = Pāli māgadhakā paricārakā; 摩竭國人<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1634">
+  <h3><span class="sht">SHT 1634</span> · the Karmavibhaṅga verses of 分別業報略經 (attributed to *Mahāvīra)</h3>
+  <div class="meta">SHT VII. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1634">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + + + + + y. bh. nvā[g]=i .. hitaṁ pa .. + + +
+2 /// + + + s. s. 38 <mark>udāharaty=arthava[t]iṁ</mark> + + + +
+3 /// .. [sa]mya nityaṁ so <mark>bhavaty=ā[d]eyavān=naraḥ</mark> [39] .. .. +
+4 /// .=ābhikāṁkṣati · <mark>mānasam sukham=āpnoti</mark> sa divyam cā
+5 /// .ārthanāsebhyo yo mocayati de[h]i + [sa]rvasatvahi
+1 /// <mark>[m]=āśnute 41</mark> <mark>samyagdarśanasaṁpanno</mark> [yath]. kaḥ sādhuśaṁsa
+2 /// [pt]ā <mark>bhāti sūrya iv=ām[ba]re</mark> : 42 karmebhyah ebhyah
+3 /// + .e <mark>vicitrāni phalāni loke</mark> · tai .ai + .. .ai .i
+4 /// + + .. ni phalāni vinda .ī .i : 43 || + + + +
+5 /// + + + + + .. .e .. [j]ā[m]. .. sthās. .. + + +</pre></div>
+    <div class="col"><h4>分別業報略經, T 723, 449b12–22.</h4><p class="lib"><i>udāharaty arthavatīṃ</i> = 遠離無義語…知量饒益說<br><i>(so) bhavaty ādeyavān naraḥ 39</i> = 聞者樂信行<br><i>mānasaṃ sukham āpnoti sa divyaṃ ca</i> = 所生心安樂，常得天勝財<br><i>(…)m aśnute 41</i> = 後生昇梵天<br><i>samyagdarśanasaṃpanno</i> = 深信具正見<br><i>bhāti sūrya ivāmbare 42</i> = 慧光踰日月<br><i>vicitrāṇi phalāni loke</i> = 世間種種報<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1711">
+  <h3><span class="sht">SHT 1711</span> · the Brāhmaṇadhārmika verses</h3>
+  <div class="meta">SHT VII. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1711">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + + su dharmešu krtyākrtyešu sots[u] + ///
+2 /// ○ .[ā]ri=ca <mark>samalaṁkr tā 19 ra[th].</mark> ///
+3 /// ○ .. sma brāhmanā · <mark>te grānthaṁ gra[nth].</mark> ///
+4 /// ○ pa 22 a[n]ekāni sahasrā[ni] ///
+5 /// <mark>[mā]nuṣyakāṁ kāmāṁ</mark> brāh[m]a[n]ebhyo ca taṁ ///
+1 /// .ā <mark>ikṣvākum samupāga[m].</mark> yajñaṁ ya .. ///
+2 /// ○ rā bhuvi smr tā 27 upāya + ///
+3 /// ○ <mark>[n]=āpi hiṁsanti kenacit</mark> gāva .. ///
+4 /// ○ .=eva mānuṣā 30 <mark>adharmā i[t]i</mark> + ///
+5 /// + [pa]ścād=vivīsur=govadhe prajā 32 + ///</pre></div>
+    <div class="col"><h4>Brāhmaṇadhārmikasūtra, Madhyamāgama 156, T 26, 678c–679a; Pāli Sn 284–315.</h4><p class="lib"><i>(nā)rīś ca samalaṃkṛtāḥ 19 rath(ān)</i> = nariyo ca samalaṅkatā … rathe (Sn 299–300, 304)<br><i>te granthaṃ granth(ayitvā)</i> = 彼造作此縛; mante ganthetvā<br><i>mānuṣyakāṃ kāmāṃ</i> = 人間…欲<br><i>Ikṣvākuṃ samupāgam(an)</i> = Okkākaṃ tad upāgamuṃ (Sn 302); 我等從彼來<br><i>nāpi hiṃsanti kenacit (gāvaḥ)</i> = nāssu hiṃsanti kenaci gāvo (Sn 309)<br><i>adharmā iti</i> = adhammo iti (Sn 310)<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1881">
+  <h3><span class="sht">SHT 1881</span> · Saṃyuktāgama 255</h3>
+  <div class="meta">SHT VIII. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1881">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// .. [ś]. brā[hmaṇ]. etad=e[v](a) . . . + + + + ///
+2 /// + + + .ālo brāhmaṇa[m=a]śru + + + ///
+3 /// + + + + .i[pa] .. + [c]etanām [ca] .. + ///
+4 /// + + + + + [ś]. <mark>nirudhyamte</mark> aṛaṇi ///
+5 /// + + + + + + + <mark>k[ś]er=apā[ri]pūryā</mark> ///
+1 /// + + + + + [d]. [t]. [v]. dān=anu[dh]v. ///
+2 /// + + + + (m=a)[vo]cat* <mark>dvārāṇi dvārā</mark> .. ///
+3 /// + + + + .. + .[ā]ṇ dvārāṇi [p]. .. ///
+4 /// + + <mark>[nā]ya śrotraṇ śabdānām</mark> .. + + ///
+5 /// [n]yā [ya] .[e] .. dvārāṇi .. + + + + ///</pre></div>
+    <div class="col"><h4>Saṃyuktāgama 255, T 99, 64a; Pāli SN 35.132.</h4><p class="lib"><i>(a)vocat: dvārāṇi dvārā(ṇi)</i> = 仁者所說『門』。何等為『門』<br><i>(darśa)nāya, śrotraṃ śabdānām</i> = 眼是門，以見色故。耳…<br><i>(apariśeṣaṃ) nirudhyante</i> = 不得無餘滅盡<br><i>(vimu)kter apāripūryā</i> = 心解脫、慧解脫…不得滿足<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1970">
+  <h3><span class="sht">SHT 1970</span> · the Jñānaprasthāna question on what is left when the dharmas joined with ear-contact are s</h3>
+  <div class="meta">SHT VIII. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1970">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">2 /// + + + [a] .. ○ + .. + + + + ///
+3 /// . . . . . prayuktā ○ <mark>śrotrasaṁs[pa](rś).</mark> ///
+4 /// <mark>[nā]saṁjñayā</mark> ○ bhi .n. na ca [v]i .[r]. ///
+5 /// . . . . . <mark>ava[śi]ṣṭā</mark> | śro[trasaṁsp]arśa .. [pa] + ///B
+1 /// ... <mark>[saṁ]pra[y](u)[ktā dharmāḥ] sthā[p]itā</mark> ... ///
+2 /// .. [k]. lā .. ○ [sya] <mark>jā[ti]ja[r](ā)</mark> ///
+3 /// + ... [tthi] .. ○ [yasya] .n. ... ///
+4 /// + + .. ā ○ ..... + ///</pre></div>
+    <div class="col"><h4>Jñānaprasthāna, T 1544, 1026a, and its explanation in the Mahāvibhāṣā, T 1545, 979c. Plausible.</h4><p class="lib"><i>śrotrasaṃspa(rśa-)</i> = 耳觸<br><i>(…)nā saṃjñayā</i> = 想…不相應<br><i>avaśiṣṭā</i> = 餘法<br><i>saṃprayuktā dharmāḥ sthāpitā</i> = 除…相應法<br><i>jātijarā</i> = 生老<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-2098">
+  <h3><span class="sht">SHT 2098</span> · the Rāṣṭrapālasūtra (Madhyamāgama)</h3>
+  <div class="meta">SHT IX. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+2098">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">a /// .. <mark>[s]thū[l](a)k[o](ṣ)ṭh.</mark> + + ///
+b /// (p)[r](a)vrajitaṇ kata .. + ///
+c /// .. <mark>mabhogāś=ta</mark> .. + + + ///
+d /// <mark>(keśa)ś[m]aśru[n]y=a[v](atārya)</mark> ///
+e /// + + .. ca .. + + + ///
+a /// + + .. [a] .. + + ///
+b /// + .. yā[t*] a .. + ///
+c /// (pra)vraj[i]taṇ ka .. + ///
+d /// .. <mark>cch[i]dya kālaga[t].</mark> ///
+e /// .. c[y]a te j[n]ā .[i] .. + ///</pre></div>
+    <div class="col"><h4>Rāṣṭrapālasūtra, Madhyamāgama 132, T 26, 626a–b; Pāli MN 82. Plausible.</h4><p class="lib"><i>Sthūlakoṣṭh(aka)</i> = Pāli Thullakoṭṭhita<br><i>keśaśmaśrūṇy avatārya</i> = 剃除鬚髮<br><i>(…)mabhogāḥ</i> = 財衰<br><i>(u)cchidya kālagat(āḥ)</i> = 親里斷種，死亡沒盡<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-3292">
+  <h3><span class="sht">SHT 3292</span> · the simile of the robber struck with three hundred spears (SĀ 347 Susīma, or SĀ 373; SN 12</h3>
+  <div class="meta">SHT X. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+3292">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 <mark>bhyāṁ [śa]ktiśa[tā]bhyā[ṁ]</mark> ta + + ///
+2 <mark>pra[t]iśrutya tasya pu[ru](śasya)</mark> ///
+3 + k[t]iśataḥ kā .. + .. + ///
+x .. <mark>[vidhhyey]uḥ</mark> .. . . . ///
+y [t]āṁ <mark>rājā eva(ṁ) vaded=gac[ch](a)</mark>[ṁ] ///
+z puruśasya dviṭīye[na] ///</pre></div>
+    <div class="col"><h4>The robber and the spears, Saṃyuktāgama 347 (T 99, 97c–98a) or 373 (102c). Plausible.</h4><p class="lib"><i>(dvā)bhyāṃ śaktiśatābhyāṃ</i> = 復劖百矛<br><i>pratiśrutya tasya puru(ṣasya)</i> = 彼典刑者受王教令<br><i>vidhyeyuḥ</i> = 劖<br><i>rājā evaṃ vaded gaccha(ta)</i> = 王言：將罪人去<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-3310">
+  <h3><span class="sht">SHT 3310</span> · Saṃyuktāgama 804 and the abridged sūtras after it</h3>
+  <div class="meta">SHT X. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+3310">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// <mark>[pāna]s[mṛ]tir=āsevitā bh[ā]v.</mark> + ///
+2 /// <mark>(u)paniṣṭya viharati pūrvava[d]=.</mark> ///
+3 /// + [s]tyāṁ ānāpānas[m]r[ti]m [bh]i + + ///
+4 /// + + + .au [ā]ni .[i] + + + + ///
+w /// + + .. [r]. . . . + + + + + ///
+x /// .. <mark>[evam]=amṛtopa[g].</mark> . . + + ///
+y /// .[ā]yā bahulikṛṭāyā dvayo ///
+z /// d[v](a)yoh <mark>[ph](a)[la]yor=anyatarā</mark> .r. ///</pre></div>
+    <div class="col"><h4>Saṃyuktāgama 804 with the abridged sūtras that follow, T 99, 206b14–24.</h4><p class="lib"><i>(ānā)pānasmṛtir āsevitā bhāvi(tā)</i> = 安那般那念修習多修習<br><i>(u)paniśritya viharati pūrvavad</i> = 依止聚落、城邑住……如上廣說<br><i>evam amṛtopag(a-)</i> = 得甘露、究竟甘露<br><i>(dva)yoḥ phalayor anyatarā(t)</i> = 得二果<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-3319">
+  <h3><span class="sht">SHT 3319</span> · the physician Jīvaka gives the Buddha a purge to smell plausible</h3>
+  <div class="meta">SHT X. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+3319">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// <mark>(jī)[v](a)k. kumārabhṛta</mark> ///
+x /// + + + .. nulo[m]i ///
+2 /// .. .. kumārabhṛta ///
+y /// <mark>[v](a)[rṇ](a)vaṁtaḥ bala[v].</mark> ///
+3 /// + + + <mark>[p]ajighra</mark> .. ///
+z /// + <mark>tpādaṁ śīrasā va</mark> ///
+4 /// + + + + .ā .. .. ///</pre></div>
+    <div class="col"><h4>Jīvaka’s purge for the Buddha, as in the Shisonglü, T 1435, 194b–c (and the other Vinayas). Plausible; the school open.</h4><p class="lib"><i>(Jī)vakaḥ Kumārabhṛta</i> = 耆婆<br><i>(u)pajighra(ti)</i> = 嗅<br><i>varṇavantaḥ balav(antaḥ)</i> = 佛得瞻力，還復本色<br><i>(bhagava)tpādaṃ śirasā va(nditvā)</i> = 頭面禮足<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-3442-4251">
+  <h3><span class="sht">SHT 3442+4251</span> · Saṃyuktāgama 234</h3>
+  <div class="meta">SHT X. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+3442%2B4251">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 .. . . saṇ[l]. + + + + [a]tha + + + ///
+2 [vista]reṇ=<mark>[ot]th(ā)yā[s](a)[n]āḍ=vi[h]ā</mark> (○) ///
+3 yatāyaḥ [na] <mark>ca puna[r=va]ya[m].</mark> ○ ///
+4 [bhag](a)[va]taḥ <mark>saṇkṣi[pt]e</mark> .. [bh]āṣi ○ ///
+5 n[d]aḥ pūrvava + + + .. masūtre yāva[d=vi] ///
+1 bhavati [lo] + + + lokaniru[ktam] l]. ///
+2 lo[k](a)niruktaṁ <mark>l[ok](a)[v]yavahā</mark> ○ ///
+3 <mark>kam=a(ṁ)taṁ</mark> lokaniruktaṁ lo[ka] ○ ///
+4 <mark>stagamaṁ v=ā[sth]āḍ=aṁ</mark> .. dīna[v]. (○) ///
+5 .=<mark>[ot]tīrṇo [lok].</mark> + .. + + [n]ām* + + + ///</pre></div>
+    <div class="col"><h4>Saṃyuktāgama 234, T 99, 56c–57a; Pāli SN 35.116.</h4><p class="lib"><i>(u)tthāyāsanād vihā(raṃ)</i> = 入室坐禪<br><i>na ca punar vayam</i> = 我等今…未解其義<br><i>(bhagavataḥ) saṃkṣipte(na)</i> = 世尊略說法<br><i>lokaniruktaṃ lokavyavahā(raḥ)</i> = 世間名…世間言辭、世間語說<br><i>(lo)kam antaṃ</i> = 世界邊<br><i>(a)staṃgamaṃ vāsvādam (ādīnavam)</i> = 集、滅、味、患<br><i>(u)ttīrṇo lok(āt)</i> = 度世間<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-3535">
+  <h3><span class="sht">SHT 3535</span> · Āśīviṣopamasūtra (Saṃyuktāgama 1172)</h3>
+  <div class="meta">SHT X. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+3535">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + .. <mark>[mahaugha i]</mark> + ///
+2 /// + .. <mark>[maṁ k]āmatṛ</mark> .. ///
+3 /// <mark>[ya]s[y]=ādhiv[acanam]</mark> .. ///
+4 /// . . . . . [s]y=ādhi[vaca] + ///
+w /// <mark>(u)p[ā]dā[n](a)[s]ka[n dh]ānā</mark> + ///
+x /// + nān[ām]=(a)dhivacana + + ///
+y /// + .. š. ni[r]ikta[m]=e[v]. + + ///
+z /// .. nānām=adhi[v]a(can). ///</pre></div>
+    <div class="col"><h4>Āśīviṣopamasūtra, Saṃyuktāgama 1172, T 99, 313c. Identified by J.-U. Hartmann (SHT XIII).</h4><p class="lib"><i>upādānaskandhānā(m)</i> = 五受陰<br><i>mahaugha i(ti)</i> = 浚流<br><i>(…)m kāmatṛ(ṣṇā)</i> = 河者，譬三愛——欲愛…<br><i>(satkā)yasyādhivacanam</i> = 此岸多恐怖者，譬有身<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-4223">
+  <h3><span class="sht">SHT 4223</span> · Saṃyuktāgama 1173</h3>
+  <div class="meta">SHT X. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+4223">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + + <mark>[m]ā drṣṭā bhavaṃ[t]i</mark> ya + ///
+2 /// + + sya vā <mark>n=ātīdūram</mark> [m]. ///
+3 /// [j]ñ. jā[tī]yaḥ sukha .[o] .. ///
+4 /// <mark>[vīga]tadhūmānām</mark> a .. + ///
+5 /// <mark>ārāt=prañidhiḥ</mark> .. + ///
+1 /// taḥ pū[rva]vad=yāva(d)=. + ///
+2 /// ... [sya] vā [n]igama .. + ///
+3 /// ... pi <mark>kaṇ[t]akaḥ s[y]ā</mark> .. ///
+4 /// + <mark>tatra smr̥taḥ</mark> ... [k]r. ///
+5 /// + <mark>[m]. me syāt=ka[ṇṭa]ka</mark> .. ///</pre></div>
+    <div class="col"><h4>Saṃyuktāgama 1173, T 99, 314a; Pāli SN 35.244.</h4><p class="lib"><i>(…)mā dṛṣṭā bhavanti</i> = 見五欲如火坑<br><i>(grāma)sya vā nātidūram</i> = 近一聚落<br><i>vigatadhūmānām a(ṅgārāṇām)</i> = 無有烟焰<br><i>ārāt praṇidhiḥ</i> = 生遠、思遠、欲遠<br><i>(…)kaṇṭakaḥ syā(t)</i> = 多諸棘刺<br><i>tatra smṛtaḥ</i> = 正念而行<br><i>mā me syāt kaṇṭaka(ḥ)</i> = 莫令利刺傷壞身<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-4240">
+  <h3><span class="sht">SHT 4240</span> · the three fires to be honoured, the āhavanīya being parents (SĀ 93) plausible</h3>
+  <div class="meta">SHT X. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+4240">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// <mark>[ā]hvayanī[y](o)</mark> &#x27;gn[i] .. ///
+1 /// + + + + [r]=(i)ty=ucyate e .. ///
+2 /// <mark>[a]taḥ sa kulaputra[ḥ]</mark> + ///
+2 /// + + + <mark>[ś]=c(a) [u]tpanno</mark> + + + ///
+3 /// [s]vāmino putra v. .[ī d]. + ///
+3 /// + [ṇ]. dātur=dāna + + [śru] + ///
+4 /// + + [l](a)[v]aiḥ put[r](a) + + ///
+4 /// <mark>(ku)laputreṇa dakṣiṇā</mark> + ///
+5 /// + + + [t]. <mark>gārhapa[ty]o</mark> ///
+5 /// (vi)stareṇa y[āv](a)d=[dh](a)[rm]. ///</pre></div>
+    <div class="col"><h4>The three fires, Saṃyuktāgama 93, T 99, 24c–25a; cf. Saṅgītiparyāya, T 1536, 385b. Plausible.</h4><p class="lib"><i>āhavanīyo (’gniḥ)</i> = 根本火<br><i>ataḥ sa kulaputraḥ</i> = 若善男子<br><i>(…)ś ca utpanno</i> = 從彼而生<br><i>gārhapatyo</i> = 居家<br><i>kulaputreṇa dakṣiṇā(gniḥ)</i> = 福田<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-4241">
+  <h3><span class="sht">SHT 4241</span> · Saṃyuktāgama 785</h3>
+  <div class="meta">SHT X. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+4241">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// .. ṇa <mark>anadhy. vāraḥ</mark> anaddh. + ///
+x /// <mark>(sās)[r](a)vaḥ sopādānīyaḥ su[g].</mark> ///
+2 /// <mark>[l]okottaraḥ anāsra[vaḥ]</mark> .. + ///
+y /// <mark>[d]uḥkhasy=āntakriyāyai</mark> saṁ[var]t(a) ///
+3 /// + + .. sāsra[vaḥ] s[oj]pā[dānīya] .. ///
+z /// <mark>[m](i)thyājīvagaṁ trividhaṁ kā</mark> .. ///</pre></div>
+    <div class="col"><h4>Saṃyuktāgama 785, T 99, 203b–c.</h4><p class="lib"><i>anadhyācāraḥ</i> = 不越限防<br><i>lokottaraḥ anāsravaḥ</i> = 出世間，無漏<br><i>sāsravaḥ sopādānīyaḥ sug(atigāmī)</i> = 有漏、有取，向於善趣<br><i>duḥkhasyāntakriyāyai saṃvartate</i> = 正盡苦，轉向苦邊<br><i>mithyājīvagaṃ trividhaṃ kā(yaduścaritam)</i> = 除邪命，念身三惡行<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-4256">
+  <h3><span class="sht">SHT 4256</span> · Sarvāstivāda Vinaya, Upāli section, cases under the second pārājika</h3>
+  <div class="meta">SHT X. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+4256">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// .. <mark>kaṁ kṣetraṁ</mark> punaḥ pu + ///
+2 /// + <mark>[ta]sya yugas[y](a)</mark> + ///
+3 /// + .yaṁ jānaṁ mā[n]. + ///
+4 /// + ṇa bhikṣuṇā [o] ///
+5 /// + .. [n]i [vastu p]. ///
+v /// + + .[ś]. . . . [o] ///
+w /// + .. <mark>śiraḥkapā</mark> [o] (l). ///
+x /// + [m](a)ndāni a[bh]. ///
+y /// + sya bhikṣoḥ [k]. ///
+z /// .. vrkṣaṁ adattam=ā ///</pre></div>
+    <div class="col"><h4>Sarvāstivāda Vinaya, T 1435, 430a–b. Plausible.</h4><p class="lib"><i>(…)kaṃ kṣetraṃ</i> = 眾僧田…居士田<br><i>tasya yugasya</i> = 捨犁牛去<br><i>śiraḥkapā(la-)</i> = 死人脚骨頭骨<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-4270">
+  <h3><span class="sht">SHT 4270</span> · the Jñānaprasthāna on wanting little, contentment and being hard to satisfy plausible lost</h3>
+  <div class="meta">SHT X. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+4270">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + . . saṁtuṣte . . + + ///
+1 /// . . <mark>bahvāhāra[t]ā</mark> bahu[bhi] ///
+2 /// parituṣtiḥ pa ○ ///
+2 /// . . patā soṣu ○ ///
+3 /// + <mark>[ga]ndharasaspra</mark> ○ (ṣavy). ///
+3 /// + . . m=āha eta ○ ///
+4 /// + + [tu]ṣtiḥ punaḥ ○ ///
+4 /// [j]. tanā alpake ○ ///
+5 /// tā <mark>na bhūyaś=chandika</mark> . . ///
+5 /// + [k]. [k](r)tā na svā + + + ///</pre></div>
+    <div class="col"><h4>Jñānaprasthāna, T 1544, 927a–b. Plausible.</h4><p class="lib"><i>gandharasaspra(ṣṭavya-)</i> = 香、味、觸<br><i>na bhūyaś chandika(-)</i> = 不復欲<br><i>bahvāhāratā</i> = 多食<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-4442">
+  <h3><span class="sht">SHT 4442</span> · a Saṃyuktāgama blockprint</h3>
+  <div class="meta">SHT XI. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+4442">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 || <mark>āyuṣ[m]āṁ [ś]āripu</mark> + + + + ||
+1 /// + <mark>r[v]e srotas=samāpam</mark> .. ///
+2 tra <mark>cīvara(m)=[ā]dā[y].</mark> + + + + ||
+2 /// <mark>[m=u]ttānaśāyinam</mark>* | ///
+3 tvā <mark>nirgaccha[ti]</mark> | a + + + + ||
+3 /// .. <mark>devate</mark> | satkṛtya vo ///
+4 <mark>medinī sa[tr]ṇakāṣṭha[p].</mark> + + + ||
+4 /// [k]ām* | bhavaty=amoghā ///
+5 d=durākhyāta .. .iṇo gāthā prati[bh]. ///
+5 /// + pajya dāyikāḥ || ///
+x /// + + + + [nd]. + ///
+1 /// <mark>[t]ās=sarve ca dhyānalā</mark> ///
+y /// .. t. s=tvayā saṁ .. ///
+2 /// + .. <mark>[prtha]g[ja]no</mark> &#x27;na[s](r)ā ///
+z /// pravrajy[ā d]arśa[na] .. ///
+y /// + + .. . . . . (j)ñ. t. . . . . + .. .r. ///
+z /// [bha]y[e]n=n=āva .[i]yed=dharmam=eva deśayed=bhava .. ///
+1 /// [s]m. mātadhvajāḥ prajāḥ • || devatā prāha [l] ///
+2 /// + .=āha || tathāga ⊗ tasya buddhasya .. ///
+3 /// [s]y. prapātītā ⊗ ḥ • || de[vat](ā) + ///
+4 /// [kṣat]r[i]yotpatite ⊗ tava • .. + + ///
+5 /// tā pūrvavad=yāvad=gāthām babh[ā] + + + ///</pre></div>
+    <div class="col"><h4>Saṃyuktāgama 1346–1347, T 99, 371a–b (fragm. 6 = SĀ 1012, Hosoda, SHT XII).</h4><p class="lib"><i>(sa)rve srotas samāpa(nnāḥ)</i> = 皆是須陀洹<br><i>(…)m uttānaśāyinam</i> = 仰臥著睡眠<br><i>devate</i> = 善哉汝天神<br><i>tās sarve ca dhyānalā(bhinaḥ)</i> = 悉得禪正受<br><i>pṛthagjano</i> = 莫令住凡夫<br><i>āyuṣmān Śāripu(tra)</i> = 尊者舍利弗<br><i>cīvaram ādāya</i> = 著衣持鉢<br><i>nirgacchati</i> = 從聚落出<br><i>medinī satṛṇakāṣṭha(-)</i> = 山地草樹木<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-4475">
+  <h3><span class="sht">SHT 4475</span> · Kṣudrakavastu (Mūlasarvāstivāda)</h3>
+  <div class="meta">SHT XI. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+4475">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// [pr](a)vrajyādhimuktena bhavi[tu]m=anuttaraṁ + ///
+2 /// <mark>jyādhimuktena bhavitum=anekaparyā</mark> .. ///
+3 /// + [v](r)[aj]yādhimuktena bhavitum=ity=api ///
+4 /// + + + ti <mark>yad=anubhūtam=itī</mark> tāḥ ka ///
+5 /// + + [y=e]ti · <mark>tayā yathā [vṛtta]ṁ</mark> mā + ///
+1 /// + .. [hit]. <mark>gr[ā]trāḥ krś[ā](ṁ)g.</mark> [tasy]ā a .. + ///
+2 /// + .ā kr̥tā yāṁ śrutvā tā{ḥ}bhir=<mark>viṁśati[śi]</mark> ///
+3 /// + .. <mark>āryike manā sma [na]śtā</mark> [ma]nā ///
+4 /// <mark>k[i](ṁ) kr̥tam=iti · tābhir=vistareṇa</mark> .. ///
+5 /// .. naṁ pātyata ity=al[pā]rthā bhi[kṣ]. + ///</pre></div>
+    <div class="col"><h4>Kṣudrakavastu (Mūlasarvāstivāda Vinaya), T 1451, 357b–c.</h4><p class="lib"><i>(pravra)jyādhimuktena bhavitum anekaparyā(yeṇa)</i> = 是故智者應求出家<br><i>yad anubhūtam iti</i> = 我於先世…為於今生<br><i>tayā yathāvṛttaṃ</i> = 次第為說<br><i>(romahṛṣṭa)gātrāḥ Kṛśāṅg(autamī)</i> = 身毛驚竪…瘦瞿答彌<br><i>viṃśatiśi(kharam)</i> = 獲預流果<br><i>āryike manā sma naṣṭā</i> = 幾將失我<br><i>kiṃ kṛtam iti · tābhir vistareṇa</i> = 彼作何事？即具陳如上<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-4554">
+  <h3><span class="sht">SHT 4554</span> · the girl blind in one eye whom no one will marry (Mūlasarvāstivāda Vinaya) plausible</h3>
+  <div class="meta">SHT XI. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+4554">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// (ka)thayataḥ [dattā] bhava[tu] sa ka[thaya] ///
+2 /// <mark>[k]āṇaṁ</mark> bh[ā] .. [svati] <mark>apala[kṣaṇā]</mark> .[i] ///
+3 /// + .. + [ṇa kā] ○ [t]. [bha]. ///
+4 /// + + + .. ○ + + ///
+5 /// + + + + + .. .. [kṣi] .. .. + ///
+2 /// + + + + + .y. . . . . + ///
+3 /// + + + + .. ○ + .. + ///
+4 /// + .. + [yā]va ○ .. pn. + ///
+5 /// + .. tasyā māt[āpitarau | ka] .. .. ///
+6 /// [na] dāsyati [ga]ccha y[āca]sva [dā]ri[k]. ///</pre></div>
+    <div class="col"><h4>Mūlasarvāstivāda Vinaya, T 1442, 820a (or T 1451, 373b–c). Plausible.</h4><p class="lib"><i>kāṇaṃ</i> = 眇其右目<br><i>apalakṣaṇā</i> = 眇目無相<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-4610">
+  <h3><span class="sht">SHT 4610</span> · a commentary on Abhidharmakośa iv.95 (one act projects one birth; many complete it), close</h3>
+  <div class="meta">SHT XI. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+4610">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">a /// [ne] a .. ///
+a /// .. . + ///
+b /// [dh]i[śth]ā .. ///
+b /// śa[k]. + ///
+c /// .. . + ///
+c /// lena .. ///
+a /// + + + .y. .. [nn]. + ///
+a /// + + + [d]. saṁbhi + + ///
+b /// .. bahu[tv]. <mark>[n=ai]kasmīṁ ja</mark> .. ///
+b /// + .yupapatti ca [bh]. .. + ///
+c /// + <mark>[eka]karmaphalatvā</mark> .. ///
+c /// [n]. pūrakatvena vā a .. ///
+d /// + <mark>[v]ā maraṇaṁ</mark> na [s]ā + ///
+d /// <mark>[kṣa]paka[s](y)=[ai]va pūr</mark>aka[tv]. ///
+e /// + + + .i syā[t]=. + + ///
+e /// + + + .. r.m .. . + + ///</pre></div>
+    <div class="col"><h4>Commentary on Abhidharmakośa iv.95; cf. Nyāyānusāra, T 1562, 585b–c. Plausible.</h4><p class="lib"><i>naikasmiṃ ja(nmani)</i> = 若說一生由多業引<br><i>ekakarmaphalatvā(t)</i> = 一業<br><i>(…)vā maraṇaṃ</i> = 應有死生<br><i>(ākṣe)pakasyaiva pūr(akatvam)</i> = 引…圓滿<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1116">
+  <h3><span class="sht">SHT 1116</span> · the Sarvāstivāda Vinaya</h3>
+  <div class="meta">SHT V. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1116">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 taḥ yena tasya grhapate niveśanaṁ ten=opasaṁ[kr](ānt). ///
+2 tra rātrih pratyupasthitā | <mark>yat=kālyam=eva</mark> saṁghasya ba ///
+3 paripūrṇā | yāvat=sa dārakaḥ kā ○ lya ///
+5 yam=eva <mark>hastodakan=dadāti</mark> svayam=eva hastoda ///
+6 yatām trṭiya <mark>sthavira evam=āha mā bahum di</mark> .. ///
+1 sam* | <mark>atha sa dārakah</mark> śyāmāṃgām avalokayati [pr] ///
+2 vaṃ yāvat=tad=āmiṣaṃ pratipāditam=āsīt* tato=rdha[m]. ///
+3 ath=odayārtham ath=ānugr̥hārtham ○ a[th]. ///
+4 raṃ duḥkhacārikām pratyanubhūtaṃ | ○ taṃ me ///
+5 ṣṭo rjukajātīyaḥ sa evam=āha n=āhaṃ tav=ā .. ///
+6 gr̥hṇāmi | na ca me evaṃ bhavaty=ayan=dārakah saṃ + ///</pre></div>
+    <div class="col"><h4>Sarvāstivāda Vinaya, T 1435, 87b–c.</h4><p class="lib"><i>yat kālyam eva</i> = 早起<br><i>(svayam eva) hastodakaṃ dadāti</i> = 自手行水<br><i>sthavira evam āha: mā bahu di(yatām)</i> = 上座言…莫多著<br><i>atha sa dārakaḥ</i> = 是小兒<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1144">
+  <h3><span class="sht">SHT 1144</span> · the Mūlasarvāstivāda Vinaya</h3>
+  <div class="meta">SHT V. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1144">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// [nā] . . . . . [śramaṇa](brā)[hm](aṇā)nām=a[rthā]y=ā[va]sathah kāritah yas=tatra
+2 /// + . . . . . [bhikṣu] . . . . . (anukam)[pā]m=upādāya <mark>adhivāsayati bhagavāṁs=</mark>
+3 /// + . . . . . [bha]gavato=ntikāt=prakrāṁtaḥ bhagavām
+4 /// (śāri)[putrasya] . . . . . t. [bha](ga)<mark>vān=āyuṣmaṁtaṁ śāriputram=āmaṁtrayate</mark>
+5 /// + . . . . . (ā)yuṣmāṁc=chā[rip]utro bha[gavataḥ pratiśrūtya <mark>paṁcaśataparivāro</mark> yena
+6 /// + + + (j)īrno=ś[r]auṣit=sa grhapatir=bha(da)ntaḥ śāriputr(aḥ) [pa]ṁcaśatapari-
+1 /// + + + upasaṃkramy=āyu(s)mataḥ śāriputrasya pādau (śi)rasā vanditv=aikānt[e]
+2 /// .. (sa)mu[ttē](ja)ya[t]i [saṃ]praha[r]ṣayati anekaparyāyeṇa dharmaṃyā kathayā
+3 /// + [m=uttarāsamga]m kr̥tvā ye(n=ā)yuṣmām=chāriputras=ten=āmjalīm prana-
+4 /// + + (a)[dhivāsa]ya[ty=āyuṣmā](m)c=chāriputras=tasya gr̥hapates=tūṣnīmhave-
+5 /// (pādau) [śirasā vandit]tv=āyuṣma[tah] śāriputrasy=āntikāt=prakrāṃtaḥ atha sa
+6 /// [kamaṇi=prati]ṣṭhāpya āy(uṣma)taḥ śāriputrasya dutena kālam=ārocayati</pre></div>
+    <div class="col"><h4>Mūlasarvāstivāda Vinaya, T 1442, 818b–c.</h4><p class="lib"><i>adhivāsayati bhagavān</i> = 世尊爾時默然許之<br><i>(bhaga)vān āyuṣmantaṃ Śāriputram āmantrayate</i> = 告舍利子曰<br><i>pañcaśataparivāro</i> = 將五百苾芻<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1149">
+  <h3><span class="sht">SHT 1149</span> · Madhyamāgama 168 (意行經)</h3>
+  <div class="meta">SHT V. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1149">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// jñānānāmyāyatanam samatikramya nāstikiñcid=ity=ā
+2 /// [d]ā=<mark>ākiñcanyāyatanopagā[n]ām devānām</mark> svabhāva
+3 /// nyāyatan[o] <mark>samāpattisukham pratyanubhavanti</mark> yac=ca
+4 /// vati ity=ākiñcanyāyatanasamāpattisukhasya
+5 /// .. tor=iha purvaṁ <mark>samādhis=tataḥ paścāt=tatr=opapattis</mark>=ta
+1 /// rvaśa ākāśānāmyāyatanam samatikramya anamṭam vijñā
+2 /// sya bhedād=vijñānānāmyāyatanopagānām devānām svā
+3 /// [na](m)tyāyatanasamāpattisukham pratyanubhavamti yac=ca
+4 /// ti iti vijñānānāmyāyatanasamāpattisukhasya
+5 /// .[o]r=iha purvaṁ samādhis=tataḥ paścāt=tatr=opapattih tasmā</pre></div>
+    <div class="col"><h4>Madhyamāgama 168, T 26, 700c–701b.</h4><p class="lib"><i>ākiñcanyāyatanopagānāṃ devānām</i> = 無所有處天<br><i>(…)samāpattisukhaṃ pratyanubhavanti</i> = 受…樂<br><i>samādhis tataḥ paścāt tatropapattiḥ</i> = 先此行定，然後生彼<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1159">
+  <h3><span class="sht">SHT 1159</span> · the Romaharṣaṇasūtra (Dīrghāgama; MN 12)</h3>
+  <div class="meta">SHT V. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1159">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">a /// (sva)[rgaṃ] samabhiruḍh(a)h i + + + ///
+b /// + + [lo drṣṭa eva dharme pari + + ///
+c /// + <mark>(śra)[ma]ṇabrāhmaṇā evaṃdr[ṣṭ].</mark> + ///
+d /// + + + .. <mark>rtram=āgata</mark> yo nara .. ///
+e /// + + + .ā devāṃ[ś]= (ca śuddh)[ā]vā(sāṃ) + ///
+a /// + + [m]. ala[m]. + .. ś. + ///
+b /// + .. <mark>jñā anubuddhā prativ[i]</mark> ///
+c /// + drṣṭaya evaṃvādin[o] .. + ///
+d /// .[ā]s=tīryaṃca pretā manu(śy)[ā] + ///
+e /// vāṃs=<mark>c=āhaṃ śud(dh)āvā[sā]</mark> + + ///</pre></div>
+    <div class="col"><h4>Romaharṣaṇasūtra: 佛說身毛喜豎經, T 757, 596b–597a; Pāli MN 12.</h4><p class="lib"><i>(śra)maṇabrāhmaṇā evaṃdṛṣṭ(ayaḥ)</i> = 世有一類婆羅門者<br><i>(dīrgharā)tram āgata</i> = 以無始來久遠世中<br><i>(āryā pra)jñā (an)anubuddhā (a)prativi(ddhā)</i> = 彼於聖慧，不能了知，復不覺悟<br><i>(de)vāṃś cāhaṃ śuddhāvāsā(n)</i> = 除五淨居天; MN 12 suddhāvāse cāhaṃ … deve<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1165">
+  <h3><span class="sht">SHT 1165</span> · Madhyamāgama 65 (烏鳥喻經)</h3>
+  <div class="meta">SHT V. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1165">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + .. . pr. . . ta[m]. + + + + + ///
+2 /// + <mark>ga[m] manuṣyānām=iti</mark> tatra ○ ///
+3 /// .v. <mark>evam=āha etu bhavām</mark> gr ○ ///
+4 /// .. na uccām guṇḍām praniḍhāya ○ ///
+5 /// + + + .. [s]ā[n]i [b]ā[hya] .[e] + + + + ///
+1 /// + + .. . . . . . [brāh]m(aṇa) + + + ///
+2 /// kaṃ brāhma[n]a <mark>puṣkarīṇī pau</mark> ○ ///
+3 /// <mark>(śu)skāni udakā gacchāmy=a[m]</mark> ○ ///
+4 /// <mark>(br)āhmaṇas[y]=āntikāt=[pra](krā)m</mark> ○ ///
+5 /// + .. . i .. . v.ā .. + + + + ///</pre></div>
+    <div class="col"><h4>Madhyamāgama 65, T 26, 506b–c.</h4><p class="lib"><i>(…) manuṣyāṇām iti</i> = 唯畏於人<br><i>evam āha: etu bhavān</i> = 善來<br><i>puṣkariṇī pau(rṇā)</i> = 此池本時清泉盈溢<br><i>(śu)ṣkāṇy udakāni, gacchāmy aham</i> = 而今枯熇…我欲捨去<br><i>brāhmaṇasyāntikāt prakrām(taḥ)</i> = 便捨而去<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1317">
+  <h3><span class="sht">SHT 1317</span> · the Mūlasarvāstivāda Vinaya</h3>
+  <div class="meta">SHT V. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1317">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + [ṇ]. + [ṇ]. + .. + vyākṛtam=. +++ + [p](a)ttir=bh. ///
+2 /// [l]āyām tena khalu samayena <mark>vai[s](ālyā)m=anyatamo nirgranth(a)</mark> ///
+3 /// [p]ātracīvam=<mark>ādāya vai ○ śālīm piṇḍāya</mark> prā(viṣat) ///
+4 /// + .. kiṃcid=ajñātam=a ○ drṣṭam=aviditam=a[vi] .. ///
+5 /// (maudgalyā)yanam=idam=avocad=<mark>āry=eyam mama patnī kukṣimatī</mark> .. ///
+6 /// ++ (maudga)lyāya[n]. +++ h <mark>prañitasya khādan[i](ya)</mark> ///
+1 /// +++ t.n=āsau .. + (ni)ṣkrāmaṃ drṣṭaḥ sa saṃla(kṣayati) ///
+2 /// +++ t. sakāśam ko=[sy]. grhapatinā sārḍham=ālā[p]. ///
+3 /// ++ prṣṭa[h] kim prṣṭa i ○ yam=asmākaṃ patnī k(ukṣimatī) ///
+4 /// + [s]. mukhaṃ vibhaṇḍaya ○ ti hastau saṃpariv(artayati) ///
+5 /// tas=trṣākaṃ lalāto bhrkuṭim .. kathayati khusta .. ///
+6 /// + [k] + [t]. .[i] + (ka)[th](a)yasi dā[ri] + + .. [s](ta)bhyaḥ han. ///</pre></div>
+    <div class="col"><h4>Mūlasarvāstivāda Vinaya, T 1442, 679a–b.</h4><p class="lib"><i>Vaiśālyām anyatamo nirgrantha(śrāvakaḥ)</i> = 廣嚴城…無衣外道門徒<br><i>(pātracīvaram) ādāya Vaiśālīṃ piṇḍāya (prāviśat)</i> = 大目連入城乞食<br><i>ārya, iyaṃ mama patnī kukṣimatī</i> = 聖者！我婦懷妊<br><i>praṇītasya khādanīya(sya)</i> = 好上妙香美飲食<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1325">
+  <h3><span class="sht">SHT 1325</span> · Madhyamāgama 168 (意行經)</h3>
+  <div class="meta">SHT V. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1325">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + + <mark>(n=ā)[s]t(i) kāscid=viṣeṣo vā abhi[pr](āyo vā nānākaraṇam vā)</mark> ///
+2 /// t.t.h <mark>punar=aparaṁ bhikṣuḥ sarvaṣo rūpa[sam]jñānām</mark> .. ///
+3 /// + + + tas=tad=avimuktaḥ kālāṁ karoti kāya[s](ya) ///
+4 /// + + (kha)lv=. . . sānaṁtyāyanopagā devā ita[ś](=cyutā) ///
+5 /// + <mark>(ānaṁ)[t]yayatanasamāpannaḥ</mark> ākāśānant[y](āyatan). ///
+6 /// + (āya)tanasamāpatti sya va n=āsti kāsci(d)=[v](iṣeṣo vā) ///
+1 /// + + + [sa]mādhīr=āsevito bhāvito bahu[lī](krto) ///
+2 /// (samati)[kra]mya anaṁtaṁ vijñānāṁ vijñānāṁty(āyatana) ///
+3 /// + + + (v)[ijñā]nāṁtyāyanopagānaṁ devānām ///
+4 /// + .[u] + s=tatr=opapannaḥ vijñānāntyāyatana[s](amāpa) ///
+5 /// (ā)[ya]tanasamāpattisukham pratyanubha[va]ti vijñā[n]. ///
+6 /// (viṣeṣo) [v]ā abhiprāyo vā nānā[k](araṇam) [vā] + + + ///</pre></div>
+    <div class="col"><h4>Madhyamāgama 168, T 26, 701a–b.</h4><p class="lib"><i>nāsti kaścid viśeṣo vā abhiprāyo vā nānākaraṇaṃ vā</i> = 此二…無有差別，二俱等等<br><i>punar aparaṃ bhikṣuḥ sarvaśo rūpasaṃjñānām</i> = 復次，比丘度一切色想<br><i>(ākāśān)antyāyatanasamāpannaḥ</i> = 無量空處成就遊<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1624">
+  <h3><span class="sht">SHT 1624</span> · the opening of the Karmavibhaṅga verses of 分別業報略經</h3>
+  <div class="meta">SHT V. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1624">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">V2 praṇāmya pū(r)[va] --- <mark>saṁghaṁ ca guṇasāgaram</mark>* (1)
+V6 <mark>du[khaṁ] (duḥkhasya c)=otpātaṁ dukhaksayam</mark>=ath=ottamam*
+R1 <mark>mārgaṁ c=āṣ[ṭ]ā(n)gasampannaṁ</mark> dukhaḥ kṣa[y](apravartaka)m* 5
+R2 ---- bhavaṁ sarvaṁ <mark>kleṣ[ā](n=karmāṇi</mark> c=ā)bravīt* 6
+R4 dharmāsrutisamā[kh](yā) - ---- kavedayo 8
+R5 <mark>yuktiyuktam=asaṁdi(g)[dhaṁ]</mark> ----- paṇḍitaiḥ 9
+R6 <mark>na ca prakṛtisambhuto na [k](ālapari)ṇāmitaḥ</mark> 10</pre></div>
+    <div class="col"><h4>分別業報略經, T 723, 446b26–c16 (the opening verses).</h4><p class="lib"><i>saṃghaṃ ca guṇasāgaram (1)</i> = 及法應真僧<br><i>duḥkhaṃ duḥkhasya cotpādaṃ duḥkhakṣayam</i> = 謂苦及苦因，苦集究竟滅<br><i>mārgaṃ cāṣṭāṅgasaṃpannaṃ (5)</i> = 八正悉具足<br><i>kleśān karmāṇi cābravīt (6)</i> = 煩惱及諸業<br><i>yuktiyuktam asaṃdigdhaṃ … paṇḍitaiḥ (9)</i> = 真實決定義，慧者當受持<br><i>na ca prakṛtisaṃbhūto na kālapariṇāmitaḥ (10)</i> = 亦非自性起，亦不從時生<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1643-1652">
+  <h3><span class="sht">SHT 1643+1652</span> · 最無比經</h3>
+  <div class="meta">SHT VII. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1643%2B1652">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 + [n]n. vā <mark>sāl[i]kš[e]trāṁtān</mark>=[k]. .. s. .r .. + + + + + ///
+2 <mark>glānapratayabhaisaj(y)a(pa)riškārah</mark> .. + + + + + ///
+3 r=<mark>vilepanair=vādyair=[dī](pair=dhū)[pai]c=chatrair=dhvajai</mark> ○ + + + + + ///
+4 datt[a] aparimā[n]am + + + .. ayam=āna ○ n[d]=ā ///
+5 <mark>mi samghaṁ śara[n]am</mark> + + + asy=ānanda pa + .. kasy. ///
+6 sam[kh].m=api [k]. [l]. + + + .. naṇām=apy=upa[mā]m=apy=u ///
+1 sa[h](a)srā[ny]=. [y]. + + .. reṇa | samaṇta .. rima ///
+2 sam[pa]nnaṁ vā sā .. + + + t=kaścid=anāgāmī .. [d]galāṁ ///
+3 naglānapratayabhaisaj(y)a(parīskā ○ [rai] ///
+4 ndhair=mālyair=vile[pa](nair=vād)y(ai)r=dīpair=dhū ○ [pai] ///
+5 vati aprameya bha[v]. + [su] parimā + + + + + ///
+6 + meyata[ra]m=asaṁkhye[y]. + .. [p]. [naṁ] + + + + + ///
+1 /// [l]okadhātum paripūrṇaṁ ta .. ///
+2 /// [la]d[u]hitā vā tathāgatā + ///
+3 /// ○ ca parini[r].. + ///
+4 /// ○ r=dhvajaiḥ [pa] + + ///
+5 /// + + .. vati [ya] + + + ///
+6 /// + + + [l]. + + + + + ///
+2 /// + + [s]ukhāpa[dh]. + + + + ///
+3 /// ○ śthāpaye + + + ///
+4 /// ○ nidānaṁ [ba] + + ///
+5 /// + r(i)cared=yad=uta cīvara + ///
+6 /// j[i] kuryāt=puṣpair=gandhair=mā[ly]. ///
+a /// + [ripū] + ///
+b /// + vā ku[l]. ///
+c /// kālaga[t]. ///
+d /// jaiḥ patā[k]. ///
+e /// [bha]gavā + ///
+a /// .. [rā] + + ///
+b /// .. t=kiṁ manya[se] ///
+c /// taram=a .. + ///
+d /// + lasya + ///
+e /// + .i n. + ///
+a /// + .ā s.
+b /// + [sa]ṁ va
+c /// + ya ta
+d /// + dātaṁ
+e /// [dh]armaṇa
+a /// [dha]rmapa
+b /// ||
+c /// m=utpā
+d /// + muda
+e /// + ma[ha]
+2 tapaś=ca .. ///
+3 pra[ti]la ///
+4 daśaku ///
+5 ti ku + + ///
+6 kta + + + ///
+1 ye .. + ///
+2 sthā bha + ///
+3 vāca[y]. ///
+4 se ti[y]. ///
+5 svāhā + ///
+6 .. + + ///
+a /// + himāna[m]. ///
+b /// [ri]hitā[y]. + ///
+c /// + viṣam=e .. + ///
+d /// + g[u]ṇa d(u)[rb]. ///
+a /// .. + .. + ///
+b /// + tā iva .. ///
+c /// [ya]d=āryas[ya] + ///
+d /// saj=jagad=a .r. ///
+e /// + .. i [jaga] + ///g (Lü h)
+a sti (b)[ud]dh. + ///
+b ta buddhi(r)=[vv]. ///
+a haṃ prīti ///
+b rmāṇi .. ///</pre></div>
+    <div class="col"><h4>最無比經, T 691, 787a–c (T 690, 784c).</h4><p class="lib"><i>śālikṣetrāntān</i> = 或復稻田、胡麻田等<br><i>glānapratyayabhaiṣajyapariṣkāraḥ</i> = 衣服、飲食、臥具、醫藥<br><i>vilepanair vādyair dīpair dhūpaiś chatrair dhvajaiḥ</i> = 塗香…幡蓋、寶幢、音樂、燈燭<br><i>(gacchā)mi saṃghaṃ śaraṇam</i> = 歸依於僧<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1723">
+  <h3><span class="sht">SHT 1723</span> · the epithets of what is to be abandoned, as in Saṃyuktāgama 186 plausible</h3>
+  <div class="meta">SHT VII. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1723">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + + padrava upasarga · upāyāsa adhyābhūtaṁ māradheyam [ye]na pi[ṇdop]. ///
+2 /// + + naṁ cyavanam āghatanam ○ ghatanam a .. siku[tta]napari[g]r. ///
+3 /// + + srutaṁ sadaṇḍāvacaram sa · ○ śastrāvacara ādināvam=ādīna[va] ///
+4 /// <mark>[ty](ar)th(i)kaṁ</mark> pratyāmitramitra[m] ava ○ dīrṇam <mark>granthanam=anartham=ahitaṁ jva[r].</mark> ///
+5 /// rādharmam [vyādh]i .. r.. m <mark>maraṇadharmam šokadharmam</mark> saṁkleśadharmam ācitam=upaci-
+1 /// mūrmi kr + .. .. + virāṇam d[u]rgaṁ [v]iṣama[m] an[āryaṁ] dārūṇaṁ asā[taṁ] naikṛtikaṁ
+2 /// .. [t]aṁ gahanam [bh]. .. naṁ vyasanam ○ samudayadharmam nirodhadharmam a[sm]i ///
+3 /// + + .. pamaṁ [v]iṛkṣaphalopamaṁ ○ asisūno[pa]maṁ śaktiś[u]lopa + ///
+4 /// + + + puṣpopamaṁ viṣapha ○ lopamaṁ avaśyāyabimḍūpamaṁ [ru] ///
+5 /// + + + .[o]topamaṁ daṇḍakṣiptopamaṁ .. .. vitatopamaṁ govadhyopa[maṁ p]uru[sa] .. ///</pre></div>
+    <div class="col"><h4>Saṃyuktāgama 186, T 99, 48c. Plausible.</h4><p class="lib"><i>(pra)tyarthikaṃ (pratyamitram)</i> = 怨家<br><i>granthanam anartham ahitaṃ jvar(a-)</i> = 連鏁、非義、非安慰、熱惱<br><i>maraṇadharmaṃ śokadharmam</i> = 死法、憂悲法<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1851">
+  <h3><span class="sht">SHT 1851</span> · Kṣudrakavastu (Mūlasarvāstivāda)</h3>
+  <div class="meta">SHT VIII. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1851">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + .. dhārayitavyam=it[i] + ///
+2 /// + + piñḍopadhānaṁ piñḍa ///
+3 /// + <mark>udyānapriyāvad</mark>=apa[ri] ///
+4 /// [n]ā <mark>sandiṣṭaṁ puṣpāṁ gratha[y]i</mark> ///
+5 /// + bhyah <mark>puṣpāṇy=uccitā</mark> .. ///
+1 /// [g](a)ccha(ṁ)ti · tāṁś=cittāparā[sth]. ///
+2 /// .ān=āgacchaṁti · <mark>kim=atra pra[ti]</mark> ///
+3 /// .. · sā kathayaty=āryike [g]. ///
+4 /// + + <mark>vṛttaṁ samākhyaṭaṁ · sthū</mark> ///
+5 /// + .. gatam=etad=atikrā .. ///</pre></div>
+    <div class="col"><h4>Kṣudrakavastu (Mūlasarvāstivāda Vinaya), T 1451, 372c.</h4><p class="lib"><i>udyānapriyā(ḥ)</i> = 東國之人多愛園花<br><i>saṃdiṣṭaṃ puṣpāṇi grathayi(tum)</i> = 遣使報妻，宜結花鬘<br><i>puṣpāṇy uccitā(ni)</i> = 入園採取<br><i>kim atra prati(pattavyam)</i> = 知欲如何<br><i>vṛttaṃ samākhyātaṃ · Sthū(lanandā)</i> = 吐羅難陀<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-3487">
+  <h3><span class="sht">SHT 3487</span> · a Saṃyuktāgama sūtra on the four foods with the simile of the sunbeam (SĀ 376 or 377; SN 1</h3>
+  <div class="meta">SHT X. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+3487">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + + || || <mark>śrāva(styāṁ)</mark> ///
+2 /// + <mark>(j)[ñ](a)[n]. virūḍhaṁ</mark> .. + ///
+3 /// .=<mark>āyatyaṁ pu[n].</mark> + ///
+4 /// + saṁbhavanty=e[v]. + ///
+5 /// .. yatr=ā[p]rati .i + ///
+1 /// .. bhinirvr[t]ih [p]r. ///
+2 /// va <mark>āhārā[h]</mark> yā ///
+3 /// [ya]tra n=āsti .. ///
+4 /// + .. gaḥ prat[i] ///
+5 /// + + <mark>na sūryar.</mark> ///</pre></div>
+    <div class="col"><h4>Saṃyuktāgama 376–377, T 99, 103a–b; Pāli SN 12.64. Plausible.</h4><p class="lib"><i>śrāva(styām)</i> = 佛住舍衛國<br><i>(vi)jñān(e) virūḍhe</i> = 識住增長<br><i>āyatyāṃ pun(arbhava-)</i> = 當來有<br><i>āhārāḥ</i> = 四食<br><i>na sūryar(aśmi-)</i> = （日光）無所攀緣<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1935">
+  <h3><span class="sht">SHT 1935</span> · Pravrajyāvastu, the Saṅgharakṣita story (already identified)</h3>
+  <div class="meta">SHT VIII. Identified by the editors. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1935">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + .. [h]ā[t*] bhi[kṣur=g]ovāte vā +
+2 /// + + kair=vā ki[liṁjai]r=vā [ś]ākhābhīr=v[ā]
+3 /// t* || || <mark>bhikṣavo bu[ddh]aṁ bhaga[v]aṁtaṁ pr</mark>
+4 /// .. kl[e]śaprahāṇā=<mark>arhatvaṁ sākṣātk[r]</mark>
+5 /// (v)ipacyaṁte n=ābdhātau na [te]jo[dh]ātau
+v /// + .. [r].h <mark>tasya pa(ṁ)c(a) [s](ārdhaṁ)[v](ihā)[r](i)</mark>
+w /// <mark>p[r]ṣṭo &#x27;sti kaścid=upādhyaṅena guṇa</mark>
+x /// ro nāma mā[n]avo &#x27;vaśyabha[vyat]āyām
+y /// <mark>(śāsa)[ne] pravrajya</mark> [s]arvakle[ś]aprahāṇā
+z /// . . . . [kim=ā]rye[ṇa p]raṇi[dhā]naṁ kr(taṁ)</pre></div>
+    <div class="col"><h4>Pravrajyāvastu (Mūlasarvāstivāda Vinaya), T 1444, 1037b–c; Divy 346–347. Identified by the editors (SHT VIII).</h4><p class="lib"><i>bhikṣavo buddhaṃ bhagavantaṃ pṛ(cchanti)</i> = 時諸苾芻咸皆有疑，以緣白佛<br><i>(kleśaprahāṇād) arhatvaṃ sākṣātkṛ(tam)</i> = 斷諸煩惱而證阿羅漢果<br><i>tasya pañca sārdhaṃvihāri(śatāni)</i> = 有五百弟子<br><i>pṛṣṭo ’sti kaścid upādhyāyena guṇa(gaṇo ’dhigataḥ)</i> = 白：鄔波馱耶！獲勝果不<br><i>(śāsa)ne pravrajya</i> = 於彼法律而得出家<br></p></div>
+  </div>
+</article>
+<footer><span>Transliterations from SHT (VOHD X) and, for the British Library pieces, from BLSF (Karashima, Nagashima, Wille eds., IRIAB), quoted for private study. Berlin manuscripts: Depositum der Berlin-Brandenburgischen Akademie der Wissenschaften in der Staatsbibliothek zu Berlin – Preußischer Kulturbesitz, Orientabteilung; British Library manuscripts: © The British Library.</span></footer>
+</main></body></html>

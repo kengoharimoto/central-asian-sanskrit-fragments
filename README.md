@@ -31,9 +31,10 @@ Seventeen more fragments are fixed by type of text only.
   (forthcoming); the ten rows are marked "Kano 2027". What was checked here for each is in its basis.
 - **SHT XII (2017) and XIII (2026)** are not held here. K. Kano looked all the Berlin rows up in them.
 - The parallel and the basis of every row are in [`results/findings.md`](results/findings.md).
-- [`FINDINGS.html`](FINDINGS.html) is the same table as a web page (download and open it; the links from its
-  numbers to the fragment-by-fragment evidence pages do not work here, since those pages are not in this
-  repository).
+- [`FINDINGS.html`](FINDINGS.html) is the same table as a web page, and `evidence-1.html` to `evidence-8.html`
+  are its evidence pages: for each row a card that sets the fragment's printed transliteration beside the passage
+  of the text, with the shared wording marked. Download the nine files into one folder and open `FINDINGS.html`;
+  each catalogue number links to its card.
 
 <!-- findings:start -->
 | fragment | edition | catalogue | result | status |
@@ -544,20 +545,20 @@ not a full reading of the chapters.
 
 The two scripts here read local copies of the fragment transliterations and e-texts, which are not distributed;
 the paths at the top of each script must be changed. The scripts of the other searches and the table
-`results/findings.md` are produced in the working project and are not here.
+`results/findings.md` and the HTML pages are produced in the working project and are not here.
 
 ## What is not here
 
-- **The fragment transliterations.** The SHT catalogue entries are in copyright. Readings are quoted only as far
-  as an argument needs them.
+- **The catalogue entries.** The SHT and BLSF volumes are in copyright. The transliterations of the fragments
+  treated are quoted on the evidence pages, as far as the comparison needs them; the entries as a whole and the
+  fragments not treated are not here.
 - **Privately shared material**: unpublished readings and e-texts of recent editions shared by K. Kano (加納和雄),
   and those of his identifications that rest on them, which are his to publish. Some conclusions about how the
   fragments relate as manuscripts depend on those and are held back with them.
 - **Photographs.** The Berlin Academy asks for written notice before its photographs are published. None is
   reproduced here; what was seen on the IDP photographs (1927 with 1932; 4217 with 1907 and 1908) is given in
   words.
-- **The working files**: the fragment-by-fragment comparisons behind each row, the record of every candidate
-  with its verdict, and the candidates that were rejected.
+- **The working files**: the record of every candidate with its verdict, and the candidates that were rejected.
 
 ## Open
 

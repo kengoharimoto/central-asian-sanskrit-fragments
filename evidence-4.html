@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SHT VIII and XI</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>html{color-scheme:light} body{margin:0} 
+/* One catalogue table, ordered by number; catalogue numbers in mono like shelfmarks. */
+:root{
+  --bg:#eef0ee; --sheet:#fafbf9; --ink:#1b2321; --muted:#57615d; --rule:#d3d8d4;
+  --lapis:#1f4e8c; --ochre:#9a6a17; --birch:#c9cfc9; --hatch:#b9c0ba; --red:#9b3b2a;
+  --display:"Gentium Book Plus","Noto Serif",Georgia,serif;
+  --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#141917; --sheet:#1b2220; --ink:#e3e8e5; --muted:#9aa5a0; --rule:#2f3835;
+  --lapis:#8fb2e8; --ochre:#e0b060; --birch:#3a4441; --hatch:#4a5550; --red:#e08a76; color-scheme:dark }}
+:root[data-theme="dark"]{
+  --bg:#141917; --sheet:#1b2220; --ink:#e3e8e5; --muted:#9aa5a0; --rule:#2f3835;
+  --lapis:#8fb2e8; --ochre:#e0b060; --birch:#3a4441; --hatch:#4a5550; --red:#e08a76; color-scheme:dark }
+body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);margin:0;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:1180px;margin:0 auto;padding-block:44px 64px;display:flex;flex-direction:column;gap:32px}
+header{display:flex;flex-direction:column;gap:12px;max-width:800px}
+.eyebrow{font:500 12.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+h1{font:700 clamp(32px,5.6vw,46px)/1.08 var(--display);margin:0;text-wrap:balance}
+h2{font:700 25px/1.2 var(--display);margin:0;text-wrap:balance}
+p{margin:0;max-width:72ch} .lede{font:400 20px/1.5 var(--display)}
+section{display:flex;flex-direction:column;gap:14px}
+i,em{font-family:var(--display);font-style:italic}
+.sht{font:500 .95em var(--mono);white-space:nowrap}
+a{color:var(--lapis)} a.sht{text-underline-offset:2px} a:focus-visible,button:focus-visible{outline:2px solid var(--ochre);outline-offset:2px}
+.small{font-size:14px;color:var(--muted)}
+.stats{display:flex;flex-wrap:wrap;gap:10px}
+.stats button{font:inherit;background:var(--sheet);border:1px solid var(--rule);color:var(--ink);padding:8px 14px;cursor:pointer;display:flex;align-items:baseline;gap:8px;border-radius:2px}
+.stats button b{font:700 22px var(--display);font-variant-numeric:tabular-nums;color:var(--lapis)}
+.stats button span{font-size:13.5px;color:var(--muted)}
+.stats button[aria-pressed="true"]{border-color:var(--lapis);box-shadow:inset 0 -3px 0 var(--lapis)}
+.tablewrap{overflow-x:auto;border:1px solid var(--rule);background:var(--sheet)}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:8px 10px;overflow-wrap:break-word;border-bottom:1px solid var(--rule);vertical-align:top}
+thead th{font:600 11.5px var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);background:var(--bg);position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+td.k{white-space:nowrap} a.img{font-size:12px;color:var(--muted)} td.vol{white-space:nowrap;color:var(--muted);font-size:13.5px}
+td.lab{color:var(--muted);font-size:13.5px} td.xl{font-size:13.5px}
+td.basis{color:var(--muted);font-size:13.5px}
+table.main{table-layout:fixed}
+table.main th:nth-child(1){width:11%} table.main th:nth-child(2){width:6%} table.main th:nth-child(3){width:11%} table.main th:nth-child(4){width:36%} table.main th:nth-child(5){width:14%} table.main th:nth-child(6){width:22%}
+@media (max-width:760px){ table{font-size:13px} th,td{padding:6px 6px} td.lab,td.basis,td.xl{font-size:12px} table.main td.k,table.main td.vol{white-space:normal} thead th{letter-spacing:0;font-size:10.5px} }
+@media (max-width:600px){ table.main th:nth-child(3),table.main td:nth-child(3){display:none} table.main th:nth-child(1){width:19%} table.main th:nth-child(2){width:9%} table.main th:nth-child(4){width:34%} table.main th:nth-child(5){width:16%} table.main th:nth-child(6){width:22%} }
+tr[hidden]{display:none}
+.tag{display:inline-block;font:600 10.5px var(--body);letter-spacing:.04em;text-transform:uppercase;padding:0 5px;border:1px solid currentColor;border-radius:2px;color:var(--ochre);margin-left:2px;white-space:nowrap}
+.tag.q{color:var(--muted)}
+.lost{display:inline-block;font:600 10.5px var(--body);letter-spacing:.04em;text-transform:uppercase;padding:0 5px;border-radius:2px;background:var(--red);color:var(--sheet);margin-left:2px;white-space:nowrap}
+footer{font-size:13.5px;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;display:flex;flex-direction:column;gap:6px;max-width:900px}
+ 
+.ev{background:var(--sheet);border:1px solid var(--rule);padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0;scroll-margin-top:16px}
+.ev h3{font:700 20px/1.25 var(--display);margin:0;text-wrap:balance}
+.ev .meta{font-size:13.5px;color:var(--muted)}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media (max-width:760px){.pair{grid-template-columns:1fr}}
+.col{display:flex;flex-direction:column;gap:6px;min-width:0}
+.col h4{font:600 11.5px var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:0}
+.frag{font:13.5px/1.7 var(--mono);overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;margin:0}
+.lib{font:16px/1.65 var(--display);margin:0;overflow-wrap:anywhere}
+code{overflow-wrap:anywhere}
+mark{background:color-mix(in srgb,var(--ochre) 28%,transparent);color:inherit;border-radius:2px;padding:0 1px}
+.cut{color:var(--muted)}
+nav.top{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
+.toc{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:13.5px}
+.toc a{font-family:var(--mono)}
+.fig{margin:4px 0 0;font-size:13px;color:var(--muted)}
+</style></head><body>
+<main>
+<nav class="top"><a href="index.html">← Findings</a> <a href="evidence-1.html">Undetermined fragments</a> <a href="evidence-2.html">Genre-labelled fragments</a> <a href="evidence-3.html">Other hits</a> <b>SHT VIII and XI</b> <a href="evidence-5.html">British Library</a> <a href="evidence-6.html">Through Chinese</a> <a href="evidence-7.html">St Petersburg</a> <a href="evidence-8.html">Read by hand</a></nav>
+<header><div class="eyebrow">Central Asian Sanskrit fragments · evidence</div><h1>SHT VIII and XI</h1><p>Identifications among the fragments of SHT VIII (2000) and XI (2012).</p>
+<p class="small">Highlighted: every stretch of eight or more letters shared by the fragment line and the passage, compared without diacritics. Fragment lines without any shared stretch are left out; long unshared stretches of the passage are cut to …. Line markers and editorial signs are the edition's.</p></header>
+<div class="toc"><a href="#sht-1927">SHT 1927</a><a href="#sht-1932">SHT 1932</a><a href="#sht-1809">SHT 1809</a><a href="#sht-1961">SHT 1961</a><a href="#sht-1909">SHT 1909</a><a href="#sht-1879">SHT 1879</a><a href="#sht-5183">SHT 5183</a><a href="#sht-4470">SHT 4470</a><a href="#sht-4763">SHT 4763</a><a href="#sht-5150">SHT 5150</a><a href="#sht-1925">SHT 1925</a><a href="#sht-1933">SHT 1933</a></div>
+<article class="ev" id="sht-1927">
+  <h3><span class="sht">SHT 1927</span> · Abhidharmadīpa, kārikās 534–546 (verses only)</h3>
+  <div class="meta">SHT VIII. <a href="https://idp.bl.uk/collection/?term=SHT+1927">Images (IDP)</a>. SHT VIII. The dhyānas and samāpattis; the reverse continues with verses lost in Jaini’s manuscript (vv. 14–19 of VIII 1). Probably one leaf with 1932, which continues lines a–c of the obverse after one lost akṣara. Library match: 97 of 235 legible letters in 5 runs; Abhidharmadīpa with Vibhāṣāprabhāvṛtti, file <code>vimalamitra_abhidharmadipavibhasaprabhavrtti.txt</code>, lines 5710–5771.</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration), 6 of 12 lines</h4><pre class="frag">b /// thāgamam\* | 2 [<mark>sa]hārūpyacatuṣṭve</mark> .. + ///
+c /// [<mark>dh]yānāntarikay=āpi ca</mark> | 4 <mark>tad=bhedā</mark>[t]=. + ///
+d /// .. <mark>traya ārūpyā bhavāgraṁ tu dvidhā mata[m</mark>]\* ///
+e /// <mark>laukikaṁ</mark> .. + ..<mark>m a</mark>dhocc<mark>as=tam tadā </mark>[<mark>s</mark>ā] + ///
+f /// m\* 9 [s<mark>ā</mark>] + + <mark>sam[p]</mark>(<mark>ra)sā</mark> .. [sya su] + + ///
+b /// tād<mark>a</mark> + + .. <mark>nāmna tv=aṣṭau daś=ai[v]</mark>(<mark>a</mark>) + ///</pre></div>
+    <div class="col"><h4>Abhidharmadīpa with Vibhāṣāprabhāvṛtti</h4><p class="lib">tatra tāvat|<br>[536] <mark>sahārūpyacatuṣṭve</mark>na samāpattirmatāṣṭadhā|<br>[catuḥ pañceṣu skandheṣu] [ta] duktervargavṛttitaḥ||<br>pañcaskandheṣu vargībhūteṣu dhyānasamāpattiḥ prajñāpyate |<br>catu[:]pañceṣvārūpyasamāpattiriti||<br>[537] bhedena tu samāpattidravyāni(ṇi) daśa sapta ca|<br>sāmantakaiḥ sahāṣṭābhir<mark>dhyānāntarikayā&#x27;pi ca</mark>||<br>aṣṭāṇāṃ(nāṃ) khalu samāpattibhūmīnāmaṣṭāṇā(nā)meva sāmantakadravyāṇāṃ tatpraveśopāyabhūtāni <mark>dhyānāntarikā</mark> ca prathamadhyānasaṃgṛhītā |<br>etāni khalu saptadaśa yathāsthaulyaṃ bhidyamānāni saptadaśa bhavantītyata āh<mark>a</mark>-<br>[538] <mark>tadbhedā</mark>ḥ khalvime&#x27;nyepi vakṣyante śāstracoditāḥ|<br>anye&#x27;pi khalu samāpattibhedāstadantargatā eva sūtrābhidharmoditā vakṣyante|<br>buddhabuddhestu te sarve tattvenāyānti go <span class="cut">…</span> akriyāphaleṣvaparokṣabuddhivṛddhi(tti)riti||<br>ta ete dhyānārūpyāstriprakārāḥ katham ? tadārabhyate-<br>[539] tridhā dhyānāni maulāni sāsvādādiprabhedataḥ|<br>tathaiva <mark>traya ārūpyā bhavāgraṃ tu dvidhā matam</mark>||<br>tatra maulāni tāvad dhyānāni traividhyānyāsvādanāsaṃprayuktaśuddhakānāsravabhedāt |<br>evaṃ trayo maulā ārūpyāḥ |<br><mark>bhavāgraṃ tu</mark> nāstyanāsravam |<br>kāmadhātor<mark>bhavāgra</mark>sya ca bhavamūlatvāt||<br>[540] sāmantāni dvidhā sapta prathamaṃ tu tr<mark>idhā matam|</mark><br><mark>dhyānāntar</mark>aṃ tridhā tadvadakliṣṭaṃ tvadharāśrayam||<br>prathamadhyānasāmantaṃ hitvā&#x27;nyāni sapta sāmantāni dviprakārānya(ṇya)nyatrānāsravāt |<br>prathamadhyānasāmantakaṃ tu triprakāram |<br>kecittu āsvādanāsaṃprayuktaṃ necchanti |<br>tadvad <mark>dhyānāntarikā</mark> tridheti vartate |<br>yattatrākli<mark>ṣṭaṃ tada</mark>dharāśrayaṃ dravyamiti||<br>kiṃ punareṣāmāsvādanādisaṃprayuktānāṃ trayāṇāṃ lakṣaṇam ? ucyate-<br>[541] āsvādavatsatṛṣṇaṃ yacchaddhakaṃ <mark>laukikaṃ ma</mark>tam|<br>ado(dho?)dhv<mark>astaṃ tadās</mark>vādyamatilokamanāsravam||<br>yatkhalu satṛṣṇaṃ tadāsvādanāsaṃprayuktamityucyate |<br>tṛṣṇāyā ā[svādapa]ryāyatvāt |<br>yattu na saṃprayuktaṃ tadapi tṛṣṇāsahagatatvādāsvā <span class="cut">…</span>  sukhaṃ hitvā||<br>[543] sādhyātmasaprasādāstu sukhaprītisamādhayaḥ|<br>dvitīye&#x27;ṅgāni catvāri kliṣṭe śraddhā sukhādṛte||<br>dvitīye kuśale dhyāne catvāryaṅgāni |<br>ādhyātm<mark>asaṃprasā</mark>daḥ prītiḥ sukhaṃ cittaikāgratā ca kliṣṭe dve śraddhā sukhaṃ hitvā||<br>[544] tṛtīye pañcame prajñā smṛtyupekṣā sukhaṃ sthitiḥ|<br>kliṣṭe tvaṅgadvayaṃ jñeyaṃ samādhi <span class="cut">…</span> ukhāvedanā upekṣā ca smṛtipariśuddhiḥ samādhiśca |<br>kliṣṭe tu dve vedanā sthitiśca||<br>kati punareṣāṃ dravyato bhavanti kati nāmataḥ ?<br>[546] dravyātmanā daśaikaṃ c<mark>a nāmnā tvaṣṭau daśaiva</mark> ca|<br>aṅgānyetāni kathyante catuṣkoṭirataḥ smṛtaḥ||</p></div>
+  </div>
+  <p class="fig">Compare 1927 V with 1932 A and 1927 R with 1932 B at the same scale. 1927 R has a stroke before lines b–f. Photographs (IDP): <a href="https://idp.bl.uk/collection/?term=SHT+1927">1927</a>, <a href="https://idp.bl.uk/collection/?term=SHT+1932">1932</a>.</p>
+</article>
+<article class="ev" id="sht-1932">
+  <h3><span class="sht">SHT 1932</span> · Abhidharmadīpa, kārikās 534–538 (verses only)</h3>
+  <div class="meta">SHT VIII. <a href="https://idp.bl.uk/collection/?term=SHT+1932">Images (IDP)</a>. SHT VIII. Lines 1–3 continue 1927 a–c: 1927 a …caturdhā(ṅgabhe)[da](taḥ) | 1932 1 dhyānoktir…; 1927 b …catuṣṭve(na sa)[mā](pat) | 1932 2 tir ma(tāṣṭadh)ā; 1927 c …tadbhedā(ḥ khalvi)… | 1932 3 (me ’nye ’pi vakṣyante)śāst(racoditāḥ), of which 1932 has room for five — one akṣara lost between the pieces in each line. Same line spacing (1.04/1.05 cm) on the IDP photographs. Library match: 40 of 79 legible letters in 1 runs; Abhidharmadīpa with Vibhāṣāprabhāvṛtti, file <code>vimalamitra_abhidharmadipavibhasaprabhavrtti.txt</code>, lines 5701–5701.</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration), 1 of 6 lines</h4><pre class="frag">1 /// .. [ | ] <mark>dhyānoktir=āmjasī tatra bhaktī tatsahabhū[śv=a</mark>] ///</pre></div>
+    <div class="col"><h4>Abhidharmadīpa with Vibhāṣāprabhāvṛtti</h4><p class="lib">tasyāṃ punaścittasthitau<br><mark>dhyānoktirāñjasī tatra bhāktī tatsahabhūṣva</mark>pi||<br>samādhisvabhāvaṃ khalu paramārtheṇa(na) dhyānam |</p></div>
+  </div>
+  <p class="fig">At the same scale the lines of 1927 V and 1932 A are 1.05 and 1.04 cm apart. In SHT VIII 1973 (Abhidharmadīpa kārikās, ch. VII) they are about 1.3 cm apart: another manuscript. Photographs (IDP): <a href="https://idp.bl.uk/collection/?term=SHT+1927">1927</a>, <a href="https://idp.bl.uk/collection/?term=SHT+1932">1932</a>, <a href="https://idp.bl.uk/collection/?term=SHT+1973">1973</a>.</p>
+</article>
+<article class="ev" id="sht-1809">
+  <h3><span class="sht">SHT 1809</span> · Anuśayas and their objects (Abhidharmadīpa / Kośavyākhyā type)</h3>
+  <div class="meta">SHT VIII. <a href="https://idp.bl.uk/collection/?term=SHT+1809">Images (IDP)</a>. SHT VIII. IDP: Abhidharma-Text. Dharmamitra: Sphuṭārthā, 5 of 7 queries. Library match: 74 of 358 legible letters in 4 runs; Abhidharmadīpa with Vibhāṣāprabhāvṛtti, file <code>vimalamitra_abhidharmadipavibhasaprabhavrtti.txt</code>, lines 4207–4261.</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration), 9 of 10 lines</h4><pre class="frag">1 /// + + (anuśa)ye ye &#x27;nuśayāḥ <mark>anuśerate t</mark>e &#x27;nuśayāḥ sukhe ^2
+2 /// + + + + (<mark>saṃ)</mark>[<mark>pra]yuktā vaktavyāḥ</mark> yāv<mark>ad=ārūpya</mark>pratisaṃ
+3 /// + + [ṇ]. <mark>sa(ṃ)prayuktā vaktavyāḥ duḥkhendriye</mark>ṇa .i .. ta
+5 /// (<mark>ca)</mark>[<mark>k]surindriyaṃ</mark> parijāt[e] <mark>katy=anuśayā</mark>ṃ parijānāti | ka
+1 /// + (<mark>ka)ty=anuśayā anu[śer]ate ālaṃbanālaṃbane katy=anu[śa</mark>]
+2 /// (<mark>ālaṃba)</mark>[<mark>n]e vijñāne katy=anuśayā anuśerate ā[l]amba[n]ālaṃ</mark>
+3 /// (ārū)pyapratisaṃyukt<mark>ād=bhāvanāprahātav[y</mark>]. + [v]i ..
+4 /// + + + + (sa)[v](i)tarkkāḥ savicāra <mark>vaktavyāḥ</mark> avitarkkā vicā ^3
+5 /// + + + + (a)nuśaye ye &#x27;nuśayāḥ <mark>anuśerate</mark> | <mark>t</mark>e &#x27;nuśayāḥ</pre></div>
+    <div class="col"><h4>Abhidharmadīpa with Vibhāṣāprabhāvṛtti</h4><p class="lib">rūpāvacarāścatvāraḥ, nirodhadarśanaheyaṃ muktvā |<br><mark>aprahātavy</mark>adharm<mark>ālambane vijñāne</mark> nirodhamārgadarśanaheyānāsrav<mark>ālambanasaṃprayukta</mark>m(kte) |<br>tatra traidhātukāstrayo&#x27;<mark>nuśerate</mark> |<br><mark>ālambanālambana</mark>ṃ tu duḥkhasamudayamārgadarśanabhāvanāheyeta nikāyenālambate |<br>nirodhadarśanaheyeṇa(na) ca sāsrav<mark>ālambane</mark>nālambyate |<br>tatra saṃskṛt<mark>ālambanā</mark>ścatvāro nikāyāḥ, nirodh<mark>ālambana</mark>ṃ muktvā |<br>te hi nir<mark>vāṇālambane vijñāne </mark>n<mark>ā&#x27;nuśerate</mark>, vijñ<mark>ānālambane</mark> tu||<br>samāptāni ṣoḍaśacittāni |<br>teṣu cānuśayanidaśaḥ kṛtaḥ |<br>adhunā <mark>cakṣurindriyā</mark>dīnāṃ <mark>vaktavyaḥ</mark> |<br>so&#x27;yamupadiśyate-<br>[344] <mark>bhāvanāp</mark>athahātavyo nikāyaḥ sarvagaiḥ saha|<br>anuśete dvidhātvāpto vyārūpyāś<mark>cakṣurindriy</mark>e||<br><mark>cakṣurindriy</mark>e khalu bhāvanāheyāḥ sarvatragāścānuśayāḥ kāmāvacararūpāvacar<mark>ā anuśerate</mark> |<br>evaṃ yāvatkāyendriye cakṣurdhātau rūpadhātau cakṣurvijñānadhātau yāvadvistareṇa kāyavijñānadhātau yāvadrūpaskandhe vācyam||<br>adhunā <mark>cakṣurindriyālambane vijñāne vaktavyāḥ</mark>-<br>[345] nikāyāḥ kāmarūpāptāś<mark>cakṣurindriya</mark>gocare|<br>duḥkhahetudṛgabhyās<mark>aprahātavy</mark>āstrayastrayaḥ||<br>[346] ārūpyā bhāvanāheyāḥ sarvagāśc<mark>ānuśerate|</mark><br><mark>cakṣurindriyālambane k</mark>halu <mark>vijñāne kā</mark>māvacararūpāvacarāḥ duḥkhasamudayadarśana<mark>bhāvanāprahātavy</mark>āḥ, ārūpyāvacarāśca <mark>bhāvanāprahātavy</mark>āḥ, sarvatragāśc<mark>ānuśerate</mark>|<br>parivṛtte tu catvāraḥ samadṛkkṣayavarjitāḥ||<br><mark>cakṣurindriyālambanālambane</mark> tu vijñāne catvāro ṇi(ni)k<mark>āyā anuśerate</mark> |<br>nirodhadarśanaheyaṃ hitvā |<br>taddhi <mark>cakṣurindriyālambana</mark>ṃ vijñānaṃ sarvatra <mark>saṃprayukta</mark>m |<br>tadapy<mark>ālambana</mark>ṃ sarvatragāṇām |<br>evaṃ trayaḥ parāvṛtte|<br>dviṣparāvṛtte tu <mark>cakṣurindriyaṃ</mark> khalv<mark>ālambana</mark>ṃ duḥkhasamudayadharmajñānakṣānti<mark>saṃprayukta</mark>sya cittasya |<br>tatpunar<mark>ālambana</mark>ṃ kāmāvacaramārgadarś<mark>anaprahātavy</mark>am |<br>mithyādṛṣṭivicikitsā&#x27;vidyā[ta]t<mark>saṃprayuktā</mark>nāṃ vijñānānām |<br>teṣu vijñāneṣvanāsrav<mark>ālambanā</mark>ḥ saṃprayogataḥ, sāsrav<mark>ālambanā</mark>stv<mark>ālambana</mark>to&#x27;<mark>nuśerate</mark> |<br>evaṃ caturtho nikāyo vardhate mārgadarśanaheyaḥ |<br>tadevaṃ sati kāmāvacarāścatvāraḥ, ārūpyāvacarāścatvāraḥ, sarve&#x27;bhisamasya traidhātukāścatvāro bhavanti|<br>ākāśānantyāyatanasya khalu kuśalasya <mark>cakṣurindriyamālambana</mark>m |<br>tatrārūpyāḥ sarvatragā bhāvanāheyāśc<mark>ānuśerate</mark> |<br><mark>t</mark>atrāpi sarvatraga<mark>saṃprayukt</mark>e cetasi asarvatragā vardhanta iti trayo bhavanti |<br>duḥkhasamuday<mark>ālambana</mark>jñānakṣānti<mark>saṃprayukta</mark>sya ca vijñānasya <mark>cakṣurindriyamālambana</mark>m |<br>t<mark>adārupya</mark>mārgadarś<mark>anaprahātavy</mark>asya mithyādaṣṭyādi<mark>saṃprayukt</mark>tasya vijñānasy<mark>ālambana</mark>m |<br>tatra te&#x27;nāsrav<mark>ālambanā</mark>ḥ saṃprayogataḥ, sāsrav<mark>ālambanāḥ</mark> <mark>ālambana</mark>taḥ |<br>evamārūpyāvacarā api catvāro nikāyā bhavantīti||<br>[347] <mark>duḥkhendriye</mark> tu kāmāptaḥ svaireva saha sarvagaiḥ|<br>tadgocare tu vijñāne nik<mark>āyā anuśerate</mark>||<br>[348] kāmāpannāstrayo rūpā[:] sarvagābhyāsasaṃkṣayāḥ|<br>paravṛtte tu catvāraḥ kāmāpt<mark>ā anuśerate</mark>||<br>[349] <mark>t</mark>rayo rūpabhavādanty<mark>ādbhāvanā</mark>heyasarvagāḥ|<br>sakalā dviṣparāvṛtteścatvāraśc<mark>ānuśerate</mark>||<br>[350] su<mark>khendriye</mark> tadālambe citte tadgocare&#x27;pi ca|<br>kāmādyāptāḥ yathāyogaṃ sarvagāśc<mark>ānuśerate</mark>||<br><mark>t</mark>atra tāvat |<br>su<mark>khendriy</mark>aṃ saptavidham |<br>kāmāvacaraṃ <mark>bhāvanāprahātavy</mark>am, rūpāvacaraṃ pañcaprakāram, anāsravaṃ ceti |<br>tadetatsamāsato dvādaśavidhasya vijñānasy<mark>ālambana</mark>ṃ bhavati |<br>kāmāvacarasya catuṣprakārasya anyatra nirodhadarśanaheyāt, rūpāvacarasya pañcaprakārasya, ārūpyāvacarasya dviprakārasya mārgadarśanabhāvanāheyasya [a]nāsravasya ca |<br>idaṃ dvādaśavidhaṃ su<mark>khendriyālambana</mark>ṃ vijñānam |<br>tatra yathāyogaṃ kāmāvacarāścatvāro nikāyāḥ rūpāvacarāḥ saṃskṛtāv<mark>alambanā</mark>ḥ, ārūpyāvacarau dvau nikāyau, sarvatragāśc<mark>ānuśayā anuśerat</mark>a iti|<br>tatpunaḥ su<mark>khendriyālambana</mark>ṃ vijñānaṃ yasya cittasy<mark>ālambana</mark>ṃ taccittaṃ su<mark>khendriyā lambanālambana</mark>m |<br>tasmin <mark>katyanuśayā&#x27;nuśerate</mark> ? <mark>t</mark>atkhalu su<mark>khendriyālambana</mark>ṃ dvādaśavidhaṃ cittaṃ katamasya vijñānasy<mark>ālambana</mark>m ? tasyaiva ca dvādaśavidhasyārūpyāvacarasya ca bhūyo dviprakārasya duḥkhasamudaya[darś<mark>ana]</mark> <mark>prahātavy</mark>asya |<br>idaṃ caturdaśavidhaṃ su<mark>khendriyālambana</mark>ṃ vijñānam |</p></div>
+  </div>
+  
+</article>
+<article class="ev" id="sht-1961">
+  <h3><span class="sht">SHT 1961</span> · Yogaśataka 63–65</h3>
+  <div class="meta">SHT VIII. <a href="https://idp.bl.uk/collection/?term=SHT+1961">Images (IDP)</a>. SHT VIII. Oils for wounds. Library match: 81 of 117 legible letters in 4 runs; Yogaśataka, file <code>unknown_yogasataka.txt</code>, lines 250–267.</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration), 6 of 10 lines</h4><pre class="frag">1 /// + + + <mark>d=vr(a)ṇaduṣṭiṣu vr</mark>. + + ///
+2 /// + + [<mark>k]āśā varalodhraca[nd]a[n]ai</mark> .. ///
+3 /// + <mark>dārvi niśā śā[r]ivā maṃjiṣṭhā </mark>[<mark>bh]</mark>(<mark>a</mark>) ///
+w /// [y]. [m]. šu haṃtī sa .[<mark>yo]dbhavām</mark> ... + ///
+x /// + [k<mark>a]palitāsrg latāpa[d]make</mark> ///
+y /// + .ānayākhya 4 <mark>agāradhu</mark> + ///</pre></div>
+    <div class="col"><h4>Yogaśataka</h4><p class="lib">tat tenaiva punar jalena vipacet kṣāraṃ sa taile vidhiḥ /<br>yuñjyāt ta<mark>d vraṇaduṣṭiṣu vr</mark>aṇarujāsv arśassu nāḍīṣu ca<br>tvagdoṣeṣu bhagaṃdareṣu vividhe kaṇṭhāmaye ca sthire // Yś_63 //<br>niśāsayaṣṭīmadhupadmakotpalaiḥ priyaṅgu<mark>kāsāvaralodhracandanai</mark>ḥ /<br>vipācya tailaṃ payasā prayojayet kṣateṣu saṃropaṇadāhanāśanam // Yś_64 //<br>jātīnimbapaṭolapatrakaṭukā<mark>dārvīniśāsārivā-</mark><br><mark>mañjiṣṭhābha</mark>yasikthatutthamadhukair naktāhvabījaiḥ samaiḥ /<br>sarpiḥ siddham anena sūkṣmavadanā marmāśritāḥ srāvino<br>gambhīrāḥ sarujā vraṇāḥ sagatikāḥ śudhyanti rohanti ca // <span class="cut">…</span> ṃstāvarajaṅgamāni sopadravāṇy apy acireṇa hanti // Yś_67 //<br>tailaṃ tilānāṃ palalaṃ guḍaṃ ca kṣīraṃ tathārkaṃ samam eva pītam /<br>ālarkam ugraṃ viṣam āśu hanti sad<mark>yodbhavaṃ</mark> vāyur ivābhravṛndam // Yś_68 //<br><mark>āgāradhū</mark>mo mahiṣākṣayuktaḥ savājigandhāghṛtataṇḍulīyakaḥ /<br>gomūtrapiṣṭo hy agado nihanti viṣāṇi saṃsthāvarajaṅgamāni // Yś_69 //<br>māṃsīsevyālakauntījalajaladaśilārocan<mark>āpadmake</mark>śī-<br>spṛkkācaṇḍāharidrāgadasit<mark>apalitāsṛglatāpadmak</mark>ailāḥ /<br>tulyā gaurāṣṭabhāgāś caturibhakusumā vartayaḥ sarvabhogyāḥ</p></div>
+  </div>
+  
+</article>
+<article class="ev" id="sht-1909">
+  <h3><span class="sht">SHT 1909</span> · Mahāparinirvāṇasūtra, the flowers</h3>
+  <div class="meta">SHT VIII. <a href="https://idp.bl.uk/collection/?term=SHT+1909%2F1">Images (IDP)</a>. SHT VIII. Library match: 126 of 353 legible letters in 4 runs; Mahāparinirvāṇasūtra (Waldschmidt), file <code>unknown_mahaparinirvanasutra.txt</code>, lines 1126–1143.</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration), 7 of 10 lines</h4><pre class="frag">1 /// ri<mark>ṇ[i</mark>] ^2  <mark>māpitā</mark> : | bhūvan=<mark>asyā(ṁ)</mark> <mark>khalu puṣkarīṇy[ām]</mark> <mark>vivi[dhā]</mark>(<mark>n)i</mark> /// ^3  + +
+2 /// ○ <mark>saugandhi[k]am madhugandhikam sarvartukam sa[r]v[akā]li[k]</mark>(<mark>am</mark>)=.  ^6  + ///
+3 /// ○ <mark>lajānī</mark> ^8  <mark>mālyānī rop[i]tāny=abhūvaṁ tadya[thā</mark>] + + /// + + (<mark>l)</mark>[<mark>ā</mark>] ^9  <mark>v[ā]rṣikā</mark>
+4 /// ○ .. [<mark>r]i</mark> ^11  <mark>sarvartukam sa[rv]</mark>(<mark>ak)ālikam=anāvr[t]am</mark> . . . . + + /// [m=]u-dd[i]śya mama ra[ti]kr[ī]dārtham 2 ca[t]vāra pa
+5 /// .. s[n]āpakā bhavanti ye + s[n]<mark>āpayanti</mark> [so &#x27;h]aṁ + + + + + /// [m]. [t]ā
+1 /// samaye anulepanam=[bh](a) + .. <mark>tadyathā</mark> a[n]ye h]. .. + + + + /// [r].
+3 /// O majāṅgalāni ^12  parama[jā]ṅgalāni ^13  <mark>tadyathā </mark>[<mark>ś</mark>ikt]. ^14  .. + /// + + .[e gu]ṇe</pre></div>
+    <div class="col"><h4>Mahāparinirvāṇasūtra (Waldschmidt)</h4><p class="lib">34.63 dhārmaḥ prāsādaś (ca)turvidhaiḥ phalakaiś channo &#x27;bhūt sauvarṇai rājatair vaiḍūryamayai(ḥ sphaṭikamayaiḥ ||)<br>34.64 (dhārme prāsāde caturvidhāni sopānā<mark>ni māpitāny abhūva</mark>n) sauvarṇāni rājatāni vaiḍūryamayāṇi sph(aṭi)kamayāni ||<br>34.65 dhārmaḥ prāsādaś caturv(i)dhābhir vedikābhiḥ parikṣipto (&#x27;bhūt sauvarṇībhī rājatībhir vaiḍūryam <span class="cut">…</span> rṇaṃ vaiḍūrya(mayyāḥ sphaṭikamayaṃ sphaṭikamayyā vaiḍūryamayaṃ sūcyālaṃba)nam adhiṣṭhānaṃ māpitam abhūt ||<br>34.67 dhārma ānanda prāsāde caturaśītikūṭāgārasahasrā<mark>ṇi māpitā(ny abhūva</mark>n ekaikaṃ caturṇāṃ varṇān<mark>āṃ tadyathā s</mark>auvarṇānāṃ) rājatānāṃ vaiḍūryamayāṇāṃ sphaṭikamayānām ||<br>34.68 sauvarṇe kūṭāgāre rājataḥ paryaṅkaḥ sthāpito &#x27;bhū(t paṭikāstṛto goṇikāstṛtas tūlikāstṛtaś citrik <span class="cut">…</span> ||<br><br>&amp;lt;Hier im Tib. Uddāna&amp;gt;<br><br>34.73 atha caturaśītikoṭṭarājasahasrāṇi s(arvajātakṛtaniṣṭhitaṃ dhārmaṃ prāsādaṃ viditvā dhārmasya prāsādasya purastād dhārmīṃ <mark>puṣkariṇ</mark>īṃ m<mark>āpayanti</mark> yojanam āyā)mena yojanaṃ vistāreṇa ||<br>34.74 dhārmī <mark>puṣkariṇ</mark>ī caturvi(dhābhir iṣṭikābhiś citā babhūva sauvarṇībhī rājatībhir vaiḍūryamayībhiḥ sphaṭikamayībhiḥ ||)<br>34.75 (t<mark>asyāṃ khalu puṣkariṇ)y(āṃ</mark>) caturvidhāni sopānā<mark>ni māpitāny abhūv(a</mark>n) s(auvarṇāni rājatāni vaiḍūryamayāṇi sphaṭikamayāni ||)<br>34.76 (sā <mark>khalu puṣkariṇ</mark>ī caturvidhābhiḥ vedikābhiḥ parikṣiptā ba)bhūva sauvarṇībhī rājatībhir vaiḍūryamayībhiḥ sph(aṭikamayībhiḥ || sauvarṇyā vedikāyā rājataṃ sūcyālaṃbanam adhiṣṭhānaṃ māpitam abhūt || rājatyāḥ sauvarṇaṃ vai)ḍūryamayyāḥ sphaṭikamayaṃ sphaṭi(kamayyā vaiḍūryamayaṃ sūcyālaṃbanam adhiṣṭhānaṃ māpitam abhūt ||)<br>34.77 (t<mark>asyāṃ khalu puṣkariṇyāṃ vividhāni</mark> ja)<mark>lajāni mālyāni ropitāny </mark>(<mark>abhūva</mark>n tadyathotpalaṃ padmaṃ kumudaṃ puṇḍarīkaṃ <mark>saugandhikaṃ madhugandhikaṃ sarvartukaṃ sarvakālikam anāvṛtaṃ</mark> sa)rvajanasya ||<br>34.78 tasyāḥ <mark>khalu puṣkariṇyā</mark>s tīre (<mark>vividhāni</mark> stha<mark>lajāni mālyāni ropitāny abhūvan</mark> <mark>tadyathā</mark>timuktakaś caṃpakaḥ pāṭ<mark>alā vārṣikā</mark> mālikā navamā)likā s(u)manā y(ū)thikā dhānuṣkā<mark>rī sarv(artukaṃ sarvakālikam anāvṛtaṃ</mark> sarvajanasya ||)<br>34.79 (dhārmī <mark>puṣkariṇ</mark>ī kanakavālikāstṛtābhūc candanavāripariṣi)ktā he(majālāvatat)ā suvarṇakaṅkaṇikāvṛtā ||</p></div>
+  </div>
+  
+</article>
+<article class="ev" id="sht-1879">
+  <h3><span class="sht">SHT 1879</span> · Ṣaṭṣaṭkasūtra, the six sets of six</h3>
+  <div class="meta">SHT VIII. <a href="https://idp.bl.uk/collection/?term=SHT+1879">Images (IDP)</a>. SHT VIII. IDP: Sūtra-Fragment. Library: Arthaviniścaya lists only. No library match; Dharmamitra ranks <i>Chachakkasūtra</i> in the top five for 5 of 7 queries (score 5.00). The passages are neighbours by topic, not sources; segments SA_K10_sf18_sc:12 SA_K10_sf18_sc:21 SA_K10_sf18_sc:24 SA_K10_sf18_sc:9.</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration), 10 of 10 lines</h4><pre class="frag">1 /// .. [<mark>dh]</mark>(<mark>ar)</mark>[<mark>mā]</mark>(<mark>ṁ)ś=ca pṛcchati brāhmaṇo bhikṣur=</mark>(<mark>ā)nandaḥ śāstā bhikṣu </mark>.<mark>u</mark>
+2 /// (<mark>ša</mark>) ○ [<mark>t</mark>\*] <mark>cakṣur=ādhyātmikam=āyatanam śrotraṁ ghrāṇam</mark> ^2  <mark>jihvā kā(yo</mark>) + ///
+3 /// (śa) ○ [<mark>bdo]</mark> <mark>rasaḥ s[pr]aṣṭavyo dharmo bāhyam=āyatanam</mark>\* || <mark>śa[d]</mark>=<mark>v(ijñāna</mark>) ///
+4 /// (k<mark>a</mark>) ○ [<mark>tame ša]t</mark>\* <mark>cakṣuḥsaṁsparśaḥ śrotraṁ ghrāṇa[ṁ]</mark> <mark>jihvā kāya[ma]</mark>(<mark>naḥ</mark>) ^3
+5 /// [<mark>saṁspar]śajā</mark> ve[d]anā || śaḍ=ime saṁjñākāyāḥ k<mark>atame ṣaṭ</mark>\* [<mark>ca]</mark>(<mark>kṣu</mark>) + ///
+1 /// (<mark>ca)kṣuḥsaṁsparśajā cetanā śrotraghrāṇajihvākāyamanah</mark> .. + ///
+2 /// (<mark>spra</mark>) ○ <mark>ṣṭavyāvekṣaḥ dharmāvekṣa</mark>(ḥ) || <mark>ṣaḍ=imāni cetakhilam mrkṣa</mark> + ///
+3 /// + ○ <mark>dharmāḥ sāsravāḥ sopādānīyāḥ cetakhilam mrakṣava[s]</mark>(<mark>tu</mark>) ///
+4 /// (va) ○ <mark>stu[n]ā</mark> || <mark>cakṣur=bhikṣavaḥ ani[tya]m=aṭṭam=anā[g]ataṁ ka(ḥ</mark>) ///
+5 /// + .. [<mark>na]ndati pratyutpannasya cakṣ(u)ṣo </mark>[<mark>ni]rvide virāgāya </mark>(<mark>n)i(rodhāya</mark>) ///</pre></div>
+    <div class="col"><h4>Dharmamitra: Chachakkasūtra (Sanskrit)</h4><p class="lib">[SA_K10_sf18_sc:12] bāhyam. ++\\\<br>Catalogue No. 1879<br>recto<br>eno89_3 \\\ <mark>dharmāṁś ca pṛcchati brāhmaṇo bhikṣur ānandaḥ śāstā bhikṣu u</mark> +++<br>\\\? <mark>ṭ cakṣur ādhyātmikam āyatanaṁ śrotraṁ ghrānaṁ jihvā kāyo</mark> +\\\<br>\\\? <mark>bdo rasaḥ spraṣṭavyo dharmo bāhyam āyatanam</mark> // <mark>ṣaḍ vijñāṇa</mark> \\\<br>\\\? <mark>tame ṣaṭ cakṣuḥsaṁsparśaḥ śrotraṁ ghāṇajihvākāyamanaḥ</mark> +\\\<br><br>[SA_K10_sf18_sc:21]  <mark>kṣuḥsaṁsparśajā cetanā śrotraghrāṇajihvākāyamanaḥ</mark> +\\\<br>\\\? <mark>ṣṭavyāvekṣaḥ dharmāvekṣa</mark> // <mark>ṣaḍ imāni cetakhilaṁ mṛkṣa</mark> + \\\<br>\\\? <mark>dharmāḥ sāsravāḥ sopādānīyāḥ cetaḥkhilaṁ mrakṣa vastu</mark>\\\<br>\\\? <mark>stunā</mark> // <mark>cakṣur bhikṣavaḥ anityam atītam anāgataṁ kaḥ</mark> \\\<br>\\\ <mark>nandati pratyupannasya cakṣuṣo nirvide virāgāya nirodhāya</mark>\\\<br><br>[SA_K10_sf18_sc:24] <mark>kṣur bhikṣavaḥ anityam atītam anāgataṁ kaḥ</mark> \\\<br>\\\ <mark>nandati pratyupannasya cakṣuṣo nirvide virāgāya nirodhāya</mark>\\\<br><br>[SA_K10_sf18_sc:9] aḥ evaṁ ++++\\\<br>\\\++ sapratighaṁ ucyate bhadaṁta dharmā <mark>bāhyam āyatanam</mark> ++\\\<br>\\\<mark>sa</mark>rvaṁ ca sarvam astīti sarva<mark>dharmāmś ca pṛcchati brahmaṇo bhikṣu</mark> \\\<br>\\\+ / ṣaḍ bāhyāny āyatanāni katamāni ṣaṭ rūpaṁ bāhyam. ++\\\<br>Catalogue No. 1879<br>recto<br>eno89_3 \\\ <mark>dharmāṁś ca pṛcchati brāhmaṇo bhikṣur ānandaḥ śāstā bhikṣu u</mark> +++</p></div>
+  </div>
+  
+</article>
+<article class="ev" id="sht-5183">
+  <h3><span class="sht">SHT 5183</span> · Cīvaravastu</h3>
+  <div class="meta">SHT XI. <a href="https://idp.bl.uk/collection/?term=SHT+5183">Images (IDP)</a>. SHT XI. Dharmamitra agrees. Library match: 149 of 215 legible letters in 9 runs; Mūlasarvāstivāda Vinaya, Cīvaravastu, file <code>mulasarvastivadin_vinayavastu_civaravastu_u.txt</code>, lines 292–294.</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration), 10 of 10 lines</h4><pre class="frag">1 + + [t](a)[y<mark>ā]</mark> <mark>karma kṛtaṁ yas[y]</mark>(<mark>a)</mark> <mark>ka(r)</mark>[<mark>m]</mark>(<mark>a</mark>) /// ^3
+2 <mark>bhūtapūrvam bhikṣavo bārā[ṇ]asyāṁ na</mark> [○] /// ^4
+3 <mark>kr[t]vā indhanakṣayād=i[v=ā</mark>] .. ni[rupa] ○ /// ^5
+4 <mark>ratnamaya[s]tu[p]</mark>(<mark>aḥ</mark>) + + + + + (○) /// ^6
+5 <mark>pujā kṛtā praṇi</mark> + + + + + /// ^7
+1 *rā strīḥ <mark>prasūyamā</mark>* + + + + + /// ^8
+2 *<mark>bhaveyaṁ yāva[t</mark>] = (<mark>puna)</mark>[<mark>r</mark>] = (<mark>a</mark>)* + + + (○) /// ^9
+3 *ba[li]na <mark>syāma</mark> | <mark>te </mark>[<mark>t]ayā </mark>[<mark>pr]ṣt[ā</mark>] pu[t]r.* ○ /// ^10
+4 *<mark>bhavatv=ity=uktvā t[e]</mark> <mark>prakrāntāḥ sā saṁla</mark>* ○ /// ^11
+5 + + [<mark>k]</mark>(<mark>a)</mark>[<mark>lp]ayati </mark>*<mark>stūpasa[mīpe</mark>]* .. /// ^12</pre></div>
+    <div class="col"><h4>Mūlasarvāstivāda Vinaya, Cīvaravastu</h4><p class="lib"><br><mark>bhikṣavo</mark> saṃśayajātāḥ (257r1 = GBM 6.826) sarvasaṃśayachettāraṃ buddhaṃ bhagavantaṃ papracchuḥ / kiṃ bhadanta viśākhayā mṛgāramātr<mark>ā karma kṛtam</mark>* / <mark>yasya karma</mark>ṇo vipākena dvātriṃśadaṇḍāḥ prasūtāḥ / tena dvātriṃśat putrā jātā vyāḍā vi<mark>krāntāḥ sa</mark>ṃvṛttā iti / bhagavān āha praṇidhānavaśāt* / kutra praṇidhānaṃ kṛtam* /<br><br><mark>bhūtapūrvaṃ bhikṣavo vārāṇasyāṃ na</mark>garyām anyatamo gṛhapatiputraḥ kālagataḥ / tasya sā patnī nityaṃ putrābhinandinī / yadā bhagavān kāśyapaḥ samyaksaṃbuddhaḥ sakalaṃ buddhakāryaṃ <mark>kṛtvā indhanakṣayād ivā</mark>gnir nirupādhiśeṣe nirvāṇadhātau parinirvṛtaḥ / tasmiṃś ca samaye <mark>vārāṇasyāṃ</mark> kṛkir nāma rājā babhūva / tena bhagavataḥ kāśyapasya samyaksaṃbuddhasya catū<mark>ratnamayastūpaḥ</mark> pratiṣṭhāpitaḥ / tatra yā sā aputrā yuvatiḥ putrābhinandinī sā vṛddhā saṃvṛttā / tasmin stūpe pari<mark>karma kṛt</mark>vā tiṣṭhati / tayā chandakabhikṣaṇaṃ kṛtvā tasmin stūpe <mark>pūjā kṛtā praṇi</mark>dhānaṃ ca / yan mayā bhagavataḥ kāśyapasya samyaksaṃbuddhasya satkārāḥ kṛtāḥ / anena mama kuśalamūlena bahavaḥ putrā bhaveyur iti kṛtvā <mark>prakrāntā</mark> nagaraṃ praviṣṭā / tatrānyatarā strī <mark>prasūyamā</mark>nā duḥkhavedanābhyāhatā virauti / tayā aparā pṛṣṭā / kimartham eṣā virauti / tayā yathāvṛttam ārocitam* / sā saṃlakṣayati / (MSV II 78) yady ahaṃ prasūtā <mark>bhaveyam</mark> aham apy evaṃvidhaṃ duḥkham anu<mark>bhaveyam</mark>* / <mark>yāvat punar a</mark>pi dvātriṃśatā goṣṭhikais tasmin stūpe <mark>pūjā kṛtā</mark> / sā yuvatis tatra sannihitaiva / pūjāṃ kṛtvā praṇidhānaṃ kṛtam* / anena vayaṃ kuśalamūlena mahānto &#x27;grabalinaḥ <mark>syāma</mark> / <mark>te tayā pṛṣṭā</mark>ḥ / putrāḥ kiṃ yuṣmābhiḥ praṇidhānaṃ kṛtam* / te kathayanti amba idaṃ cedaṃ ca / sā kathayati / putrāḥ yady evam aham eva yuṣmākaṃ mātā <mark>bhaveyam</mark>* / te kathayanti / amba evaṃ <mark>bhavatv it</mark>i / <mark>ity uktvā te prakrāntāḥ</mark> / <mark>sā saṃla</mark>kṣayati / sā tāvat strī ekavāraṃ <mark>prasūyamā</mark>nā duḥkhavedanābhyāhatā tathā virauti ahaṃ punar dvātriṃśad vārān <mark>prasūyamā</mark>nā kathaṃ kariṣyāmi iti / sā caivaṃ vi<mark>kalpayati</mark> / <mark>stūpasamīpe</mark> kukkuṭī prasūtā / sā muhūrtamātreṇa dvātriṃśadaṇḍāni prasutā na ca virauti / sā saṃlakṣayati / ayaṃ śobhanaprasavanopāya iti viditvā tasmin stūpe tīvreṇa pras …</p></div>
+  </div>
+  
+</article>
+<article class="ev" id="sht-4470">
+  <h3><span class="sht">SHT 4470</span> · Nidānasaṃyukta: the Mahākoṣṭhila sūtra</h3>
+  <div class="meta">SHT XI. <a href="https://idp.bl.uk/collection/?term=SHT+4470">Images (IDP)</a>. SHT XI. IDP: Sūtra-Fragment. Dharmamitra agrees. Library match: 270 of 628 legible letters in 8 runs; Nidānasaṃyukta, file <code>unknown_nidana-samyukta_u.txt</code>, lines 1028–1084.</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration), 8 of 10 lines</h4><pre class="frag">1 /// + [t]ipade ^3  <mark>yathābhūtaṁ prajānāti</mark> • <mark>iyat=āryaśrāvakaḥ</mark> asmiṁ <mark>dharmavinaye drṣṭisaṁ[p</mark>]. + + + /// ^4
+2 /// [s]m(a)ṁ ○ <mark>mahā(k)o(ṣṭhi)</mark>[<mark>l]</mark>(<mark>a)</mark> <mark>anyo </mark>&#x27;<mark>pi ya[t]</mark>(<mark>aś=c=ā)</mark>[<mark>rya]śrāvakaḥ saṁskārān=yathābhūtaṁ pra</mark> + + + /// ^5
+3 /// [<mark>rā]n=ya</mark> ○ <mark>th[ā]bhūtāṁ pra(jā)</mark>[<mark>n]āti traya </mark>[<mark>s]</mark>(<mark>aṁ)</mark>[<mark>sk]ārā kāyasamskāro vāksamskāro manasaṁskārah</mark> i[me] + + + /// ^6
+4 /// [<mark>jā]nā</mark> ○ <mark>ti</mark> • <mark>avid[y]ā[n]</mark>(<mark>i)rodhāt=samskāra[n]i[rodha</mark>] aye ^7  <mark>saṁskāranirodhaḥ evaṁ saṁskā[r</mark>]. + + + /// ^8
+5 /// • [ā]ryāṣṭām[<mark>go m]ārgaḥ pūrvava[d</mark>]=iyam sa[<mark>sk]āranirodhagāmini</mark> ^9  <mark>prati-</mark>{<mark>pada</mark>}pad\* ^10  <mark>evaṁ saṁskāranirodha</mark> .. /// ^11
+1 /// + [<mark>bh]ūtaṁ prajānāti</mark> •  <mark>saṁskā[ra]ni[rodh]</mark>(<mark>aṁ)</mark> <mark>saṁ[s]k[ā]</mark>-<mark>ranirodhagāminīṁ pratipadaṁ yathābhūtaṁ prajānāt[i</mark>] • [i] /// ^12
+2 /// .. yu ○ śmaṁ ś<mark>āripu[tr]a eva paryā[ya]ḥ āhosvid</mark> ^13 =<mark>anyo </mark>&#x27;<mark>pi atisarasy=ati[sa</mark>] .. =ā + /// ^14
+3 /// + <mark>a</mark> ○ <mark>vidyā vira[kt]</mark>(<mark>ā</mark>) [<mark>bha]vati vi[dy</mark>ā utpann]ā athā ^15  [k]im=<mark>asy=ottare karaṇiya</mark> .. + + + /// ^16</pre></div>
+    <div class="col"><h4>Nidānasaṃyukta</h4><p class="lib"><br>NidSa 23.11f <mark>yataś cāryaśrāvaka</mark> evam āsrav<mark>ān yathābhūtaṃ prajānāti</mark> | āsravasamudayam āsrav<mark>anirodham</mark> āsrav<mark>anirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti</mark> |<br><br>NidSa 23.11g <mark>iyatāryaśrāvak</mark>o &#x27;smin <mark>dharmavinaye dṛṣṭisamp</mark>annaś c<mark>a bhavati</mark> pūrvavat |<br><br>NidSa 23.12 kin nv āyuṣmañ ch<mark>āriputra eṣa eva paryāyaḥ</mark> | <mark>aho svid anyo&#x27;pi</mark> | syād āyuṣman <mark>mahākoṣṭhila anyo&#x27;pi</mark> |<br><br>NidSa 23.13a <mark>yataś cāryaśrāvak</mark>o duḥkh<mark>aṃ yathābhūtaṃ prajānāti</mark> | duḥkhasamudayaṃ duḥkh<mark>anirodhaṃ</mark> duḥkh<mark>anirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti</mark> |<br><br>NidSa 23.13b kiṃ duḥkh<mark>aṃ yathābhūtaṃ prajānāti</mark> | jātir duḥkham | jarā duḥkham | vyādhir duḥkham | maraṇaṃ duḥkham | priyaviprayogo duḥkham | apriyasaṃprayogo duḥkham | yad apīcchate paryeṣamāṇo na labhate tad api duḥkham | saṃkṣiptena pañcopādānaskandhā duḥkham | idaṃ duḥkham | evaṃ duḥkh<mark>aṃ yathābhūtaṃ prajānāti</mark> |<br><br>NidSa 23.13c kiṃ duḥkhasamuday<mark>aṃ yathābhūtaṃ prajānāti</mark> | <mark>tṛ</mark>ṣṇā paunarbhavikī pūrvavat | ayaṃ duḥkhasamudayaḥ | evaṃ duḥkhasamuday<mark>aṃ yathābhūtaṃ prajānāti</mark> |<br><br>NidSa 23.13d kiṃ duḥkh<mark>anirodhaṃ yathābhūtaṃ prajānāti</mark> | yad asyā eva tṛṣṇāyāḥ paunarbhaviky<mark>āḥ pūrvava</mark>t | ayaṃ duḥkh<mark>anirodhaḥ</mark> | <mark>evaṃ</mark> duḥkh<mark>anirodhaṃ yathābhūtaṃ prajānāti</mark> |<br><br>NidSa 23.13e kiṃ duḥkh<mark>anirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti</mark> | āryāṣṭāṅ<mark>gomārgaḥ pūrvava</mark>t | iyaṃ duḥkh<mark>anirodhagāminī pratipa</mark>t | evaṃ duḥkh<mark>anirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti</mark> |<br><br>NidSa 23.13f<br><br>NidSa 23.13g <mark>iyatāryaśrāvak</mark>o &#x27;smin <mark>dharmavinaye dṛṣṭisamp</mark>annaś c<mark>a bhavati</mark> pūrvavat |<br><br>NidSa 23.14 kin nv āyuṣmañ ch<mark>āriputra eṣa eva paryāyaḥ</mark> | <mark>aho svid anyo </mark>&#x27;<mark>pi</mark> | syād āyuṣman <mark>mahākoṣṭhila anyo </mark>&#x27;<mark>pi</mark> |<br><br>NidSa 23.15a <mark>yataś cāryaśrāvak</mark>o jarāmaraṇ<mark>aṃ yathābhūtaṃ prajānāti</mark> | jarāmaraṇasamudayaṃ jarāmaraṇ<mark>anirodhaṃ</mark> jarāmaraṇ<mark>anirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti</mark> |<br><br>NidSa 23.15b kiṃ jarāmaraṇ<mark>aṃ yathābhūtaṃ prajānāti</mark> | <mark>pūrvavad</mark> yathā ādisūtre |<br><br>NidSa 23.15c kiṃ jarāmaraṇasamuday<mark>aṃ yathābhūtaṃ prajānāti</mark> | jātisamudayāj jarāmaraṇasamudayaḥ |<br><br>NidSa 23.15d evaṃ jātinirodhāj jarāmaraṇ<mark>anirodhaḥ</mark> |<br><br>NidSa 23.15e āryāṣṭāṅ<mark>go mārgaḥ pūrvava</mark>t |<br><br>NidSa 23.15f <mark>yataś cāryaśrāvaka</mark> evaṃ jarāmaraṇ<mark>aṃ yathābhūtaṃ prajānāti</mark> | jarāmaraṇasamudayaṃ jarāmaraṇ<mark>anirodhaṃ</mark> jarāmaraṇ<mark>anirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti</mark> |<br><br>NidSa 23.15g <mark>iyatāryaśrāvak</mark>o &#x27;smin <mark>dharmavinaye dṛṣṭisamp</mark>annaś c<mark>a bhavati</mark> pūrvavat |<br><br>NidSa 23.16 evaṃ jātir bhava upādānaṃ tṛṣṇā vedanā sparśaḥ ṣadāyatanaṃ nāmarūpaṃ vijñān<mark>aṃ saṃskārāḥ</mark> |<br><br>NidSa 23.17a <mark>yataś cāryaśrāvakaḥ saṃskārān yathābhūtaṃ prajānāti</mark> | <mark>saṃskāra</mark>samuday<mark>aṃ saṃskāranirodhaṃ saṃskāranirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti</mark> |<br><br>NidSa 23.17b ki<mark>ṃ saṃskārān yathābhūtaṃ prajānāti</mark> | <mark>trayaḥ saṃskārāḥ</mark> | <mark>kāyasaṃskāro vāksaṃskāro manaḥsaṃskāraḥ</mark> |<br><br>NidSa 23.17c ki<mark>ṃ saṃskāra</mark>samuday<mark>aṃ yathābhūtaṃ prajānāti</mark> | <mark>avidyā</mark>yāḥ samuday<mark>āt saṃskāra</mark>samudayaḥ | ay<mark>aṃ saṃskāra</mark>samuday<mark>aḥ</mark> | <mark>evaṃ saṃskāra</mark>samuday<mark>aṃ yathābhūtaṃ prajānāti</mark> |<br><br>NidSa 23.17d ki<mark>ṃ saṃskāranirodhaṃ yathābhūtaṃ prajānāti</mark> / <mark>avidyāyā nirodhāt saṃskāranirodhaḥ</mark> | ay<mark>aṃ saṃskāranirodhaḥ</mark> |<br><br>NidSa 23.17e ki<mark>ṃ saṃskāranirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti</mark> | āryāṣṭāṅ<mark>go mārgaḥ pūrvava</mark>t |<br><br>NidSa 23.17f yataś cāyuṣman <mark>mahākoṣṭhila āryaśrāvaka evaṃ saṃskārān yathābhūtaṃ prajānāti saṃskāra</mark>samuday<mark>aṃ saṃskāranirodhaṃ saṃskāranirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti</mark> |<br><br>NidSa 23.17g <mark>iyatāryaśrāvak</mark>o &#x27;smin <mark>dharmavinaye dṛṣṭisaṃp</mark>annaś c<mark>a bhavati</mark> | ṛjvyā ca dṛṣṭyā samanvāgato <mark>bhavati</mark> | <mark>b</mark>uddhe cāvetyaprasādena samanvāgato bhavati | āgata imaṃ saddharmam upagata imaṃ saddharmam avaiti saddharmam ity ucyate |<br><br>NidSa 23.18 kin nv āyuṣmañ ch<mark>āriputra eṣa eva paryāyaḥ</mark> | <mark>aho svid anyo </mark>&#x27;<mark>pi</mark> |<br><br>NidSa 23.19 <mark>atisarasy atisarasy ā</mark>yuṣman <mark>mahākoṣṭhila</mark> | na śakṣyase praśnān āparyantam udgṛhītuṃ <mark>yataś caryaśrāvakas</mark>y<mark>āvidyā viraktā bhavati vidy</mark>otpannā |<br><br>NidSa 23.20 atha kin nv <mark>asyottare karaṇīya</mark>m iti tau satpuruṣāv anyonyabhāṣitam abhinandyānumodya utthāyāsanāt prakrāntau |/<br></p></div>
+  </div>
+  
+</article>
+<article class="ev" id="sht-4763">
+  <h3><span class="sht">SHT 4763</span> · Mahāparinirvāṇasūtra: Āmrapālī</h3>
+  <div class="meta">SHT XI. <a href="https://idp.bl.uk/collection/?term=SHT+4763a">Images (IDP)</a>. SHT XI. IDP: Noch nicht bestimmt / S… (mixed). Library match: 60 of 185 legible letters in 5 runs; Mahāparinirvāṇasūtra (Waldschmidt), file <code>unknown_mahaparinirvanasutra.txt</code>, lines 363–368.</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration), 5 of 18 lines</h4><pre class="frag">b /// <mark>n=amrapālyā[s</mark>]=(<mark>t</mark>ū) .. /// ^10
+c /// + [<mark>ath</mark>]=(<mark>ā)</mark>[<mark>m]r(a)</mark>[<mark>pā]lī</mark> tā[m=e] /// ^11
+d /// [<mark>k]ālam=ārocayati</mark> + /// ^12
+e /// [<mark>to]</mark> <mark>yen=āmrapālyā</mark> [n]i + /// ^13
+f /// <mark>ṇītena </mark>[<mark>kh]āda[n]</mark>(<mark>ī</mark>) + + /// ^14</pre></div>
+    <div class="col"><h4>Mahāparinirvāṇasūtra (Waldschmidt)</h4><p class="lib"><br>12.1 (<mark>athāmrapāli</mark>s tām eva rātriṃ śuciṃ praṇītaṃ khādanīyabhojanīyaṃ samudānīya kālyam evotthāya āsanakāni prajña)pyodakamaṇiṃ pratiṣṭhāpya bha(gavato dūtena <mark>kālam ārocayati</mark> ||)<br>12.2 (samayo bho gautamo sadyo bhaktaṃ yasyedānīṃ bhavāṅ gautamaḥ kālaṃ manyate ||)<br>12.3 (atha bhagavān pūrvāhṇe nivasya pā)tracīvaram ādāya bhikṣusaṃghapa(rivṛto bhikṣusaṃghapuraskṛ<mark>to yenāmrapālyā</mark> gaṇikāyā bhaktābhisāras tenopajagāma || upetya purastād bhikṣusaṃghasya prajñapta evāsane nya)ṣīdat ||<br>12.4 <mark>athāmrapāli</mark>ḥ sukhopaniṣaṇṇaṃ buddhapramukhaṃ bhikṣusaṃghaṃ viditvā śu(cin)ā pra<mark>ṇīte(na khādanī</mark>)yabhojanīyena svahastaṃ santarpayati saṃpravārayati || śucinā pra<mark>ṇītena khādanī</mark>yabhojanīyena svahastaṃ santarpayitvā saṃpravārayitvā<br>12.5 bhagavantaṃ bhuktav(an)t(aṃ) viditvā dhautahastam apanītapātraṃ nīcatarakam āsanaṃ gṛhītvā bhagavataḥ purato niṣaṇṇā dharmaśravaṇāya ||<br>12.6 atha bhagavā<mark>n āmrapālyās t</mark>ad dānam anayābhyanumodanayābhyanumodate |<br>12.7     dadat priyo bhavati bhajanti taṃ janāḥ</p></div>
+  </div>
+  
+</article>
+<article class="ev" id="sht-5150">
+  <h3><span class="sht">SHT 5150</span> · Saṃghabhadra on Kośa IV.55–57 (plausible)</h3>
+  <div class="meta">SHT XI: “unbekannter Kommentar zu Vasubandhu, Abhidharmakośakārikā”; the index of SHT XIII keeps it there, not under the Nyāyānusāra (checked by K. Kano). Compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+5150">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">V1 /// .. <mark>naṁ tato &#x27;tya[nt].</mark> ///
+V2 /// <mark>[g](a)manāḍ=anu</mark> (○) ///
+V3 /// [ñ]. <mark>maitrī · da</mark> ○ ///
+V4 /// + + + .. yo (○) ///
+R1 /// + + .. . (○) ///
+R2 /// + <mark>[syā]t=karma</mark> ○ ///
+R3 /// + <mark>ky=eva dhyānā</mark> (○) ///
+R4 /// <mark>(kā)[y](i)kī hy=ekā</mark> .. ///</pre></div>
+    <div class="col"><h4>Saṃghabhadra, Nyāyānusāra, T 1562, 571c–572a (the Samayapradīpikā has the same wording, T 1563, 876c–877a); Kośa IV.55–57. Plausible.</h4><p class="lib"><i>tato ’tyant(avairāgyāt)</i> = not placed with certainty<br><i>(adharabhūmyanā)gamanād anu(pādāya)</i> = 必不生下，定涅槃故 (not in the Bhāṣya)<br><i>maitrī, da(rśana)</i> = kārikā IV.56 or its list<br><i>syāt karma(ṇaś)</i> = 頗有唯招心受異熟<br><i>(caitasi)ky eva dhyānā(ntarāt)</i> = 謂從中定, at once after the kārikā (the Bhāṣya puts avitarkaṃ karma between)<br><i>kāyikī hy ekā(ntena)</i> = 身受必定與尋相應 (Bhāṣya: tasyā avaśyaṃ savitarkavicāratvāt)<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1925">
+  <h3><span class="sht">SHT 1925</span> · Tattvārthā (Sthiramati), ch. 1: a quotation of Saṃghabhadra on sound</h3>
+  <div class="meta">SHT VIII. To be treated in Kano 2027 (forthcoming). Compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1925">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">a + + + + + <mark>ācārya sam</mark> + + + + + ///
+b <mark>dvividha eva śabdaḥ upāttānapatta[bhūt](ahetuk).</mark> ///
+c teḥ <mark>śabdasya tu hetur=eva dvividho na rūpā</mark> .[i] ///
+d bhidhānair=v=ātyalpam=idam=ucyate | pu .[e] + + ///
+e p(r)ek[š](a)[š]. satvābhisam[s](k)ā + + + + + ///</pre></div>
+    <div class="col"><h4>Tattvārthā, ch. 1 (identified by K. Kano): Sthiramati quotes Saṃghabhadra on sound. Beside it the quoted passage, Nyāyānusāra, T 1562, 334b4–9; the SHT note (F. Enomoto) already points to 334a28 ff. and to T 1563, 781b26 ff.</h4><p class="lib"><i>ācārya-saṃ(ghabhadra)</i> = the teacher is named<br><i>dvividha eva śabdaḥ upāttānupāttabhūtahetuk(aḥ)</i> = 八中唯有初二應理，以…即有執受及無執受大種為因聲所攝故<br><i>śabdasya tu hetur eva dvividho na rūpād(īnām)</i> = 然由聲處自性難知，故但就因說有二種。色等不爾<br></p></div>
+  </div>
+</article>
+<article class="ev" id="sht-1933">
+  <h3><span class="sht">SHT 1933</span> · Tattvārthā (Sthiramati), ch. 1: the truth of the path and the three unconditioned</h3>
+  <div class="meta">SHT VIII. To be treated in Kano 2027 (forthcoming). Compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1933">Images</a> (IDP).</div>
+  <div class="pair">
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 + + + + sartha a[n]yath=āpi [t]. . . . [s].
+2 + + + + [sra]va c=ā .. sravaś=[c]a sā . . . . .
+3 + + + . . . khyāsamāsam [k]r[tv]ā . . . . .
+4 . . . na sravet[a | ] <mark>ekaśeṣa kriyat[e</mark> | a] . . .
+5 . . . . . grahaṇa[m tatr]a ca m[ārgaśr]. . . . .
+6 . . . <mark>[lau]kikād=vyāvacch[eda]rthaṁ mārga[s]a</mark> . . . . .
+7 . . . kiko mārga na mārga[s]a[tyadu[hkha] . . .
+8 . . . [sa]tyāntarbh(ā)[vā]t* | anava .. vṛddh[o] . . .
+9 .[ā] .. pekṣa .oktaṁ | mārgasatyavarji ..+ + .[i]
+10 m=atha vā siddhi[satya] .. bho[ge p](r)[ṣt]ā[rth]. + + +
+11 . . . . yavarjanā[d]=e .. + + .. [tve si]ddhi .. +
+12 r=anāsraveṣu saṁgra[h]. + + .[ā]rthaḥ [k]e + +
+13 . . . . . arhato upa .. + + + +
+1 m(a) .. [sr]. . . + [c]ch(a)nti [pu] .o [y]. . + + + + +
+2 .u <mark>(m)ār[ga]s[atya]m=ev=ānā[sr]a[v](a)m</mark> + . . . . . + + +
+3 rma [i]ti | tathā <mark>prat[i](sa)m(khyāni)[ro]dha eva</mark> .. + + +
+4 sa[m]skṛto &#x27;nāsraś=c=ā(bh)[y]u(pa)[g](a)myate | a[pr](ati)-
+5 <mark>sa(m)khyānirodhas=tu n=aiv=ābhyupagamyate</mark> + + ..
+6 s=tu prajñaptitas=trividham=asaṁskṛt. + (bh)[y]upa-
+7 gam[yate] | na dravyata ity=ato &#x27;saṁ[skṛ] .. sya sā prā-
+8 vatvena nirākṛtasy=āpi | [k]r[tv]=ā[nā]sravatvava-
+9 stutvajñāpaṇābhyupagamārtham=<mark>āha | trividhaṁ [c]=ā-</mark>
+11 [rva]<mark>dharmā dvividhā nirdeṣṭāḥ sāsravānāsra</mark>
+12 + + + + na sāsravāṇām svarūpato ..
+13 + + + + nirdeṣaḥ <mark>saṁskṛtā mārga</mark> ca</pre></div>
+    <div class="col"><h4>Tattvārthā, ch. 1 (identified by K. Kano; its Sanskrit is not available here). Beside the fragment: the words of Kośa I.4–5 it comments on.</h4><p class="lib"><i>(sa)rvadharmā dvividhā nirdiṣṭāḥ sāsravānāsra(vāḥ)</i> = I.4a sāsravānāsravā dharmāḥ<br><i>saṃskṛtā mārga(varjitāḥ)</i> = I.4b saṃskṛtā mārgavarjitāḥ<br><i>ekaśeṣaḥ kriyate</i> = the compound is analysed<br><i>laukikād vyavacchedārthaṃ mārgasa(tya-)</i> = I.5a anāsravā mārgasatyam<br><i>mārgasatyam evānāsravam</i><br><i>pratisaṃkhyānirodha eva</i> = a view that admits only this one as unconditioned<br><i>(apratisaṃ)khyānirodhas tu naivābhyupagamyate</i><br><i>āha: trividhaṃ cā(py asaṃskṛtam)</i> = I.5b trividhaṃ cāpy asaṃskṛtam<br></p></div>
+  </div>
+</article>
+<footer><span>Transliterations from SHT (VOHD X) and, for the British Library pieces, from BLSF (Karashima, Nagashima, Wille eds., IRIAB), quoted for private study. Berlin manuscripts: Depositum der Berlin-Brandenburgischen Akademie der Wissenschaften in der Staatsbibliothek zu Berlin – Preußischer Kulturbesitz, Orientabteilung; British Library manuscripts: © The British Library.</span></footer>
+</main></body></html>
