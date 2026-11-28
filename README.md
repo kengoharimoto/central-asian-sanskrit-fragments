@@ -1,5 +1,7 @@
 # Sanskrit fragments from Central Asia: new identifications (Berlin, London, St Petersburg)
 
+**Read the findings as a web page: <https://kengoharimoto.github.io/central-asian-sanskrit-fragments/>**
+
 **Questions.**
 
 1. Which of the Sanskrit fragments from Central Asia that their catalogues leave unidentified can be identified
