@@ -31,6 +31,9 @@ Seventeen more fragments are fixed by type of text only.
   (forthcoming); the ten rows are marked "Kano 2027". What was checked here for each is in its basis.
 - **SHT XII (2017) and XIII (2026)** are not held here. K. Kano looked all the Berlin rows up in them.
 - The parallel and the basis of every row are in [`results/findings.md`](results/findings.md).
+- [`FINDINGS.html`](FINDINGS.html) is the same table as a web page (download and open it; the links from its
+  numbers to the fragment-by-fragment evidence pages do not work here, since those pages are not in this
+  repository).
 
 <!-- findings:start -->
 | fragment | edition | catalogue | result | status |
