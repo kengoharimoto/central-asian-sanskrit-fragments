@@ -34,7 +34,8 @@ Seventeen more fragments are fixed by type of text only.
 - [`FINDINGS.html`](FINDINGS.html) is the same table as a web page, and `evidence-1.html` to `evidence-8.html`
   are its evidence pages: for each row a card that sets the fragment's printed transliteration beside the passage
   of the text, with the shared wording marked. Download the nine files into one folder and open `FINDINGS.html`;
-  each catalogue number links to its card.
+  each catalogue number links to its card. `index.html` is a copy of `FINDINGS.html`, so that the pages can be read
+  as a website at <https://kengoharimoto.github.io/central-asian-sanskrit-fragments/>.
 
 <!-- findings:start -->
 | fragment | edition | catalogue | result | status |
