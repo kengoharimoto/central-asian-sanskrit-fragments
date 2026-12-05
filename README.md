@@ -57,7 +57,7 @@ Thirteen more fragments are fixed by type of text only.
 | SHT 661 | SHT II | Lehrbegriffe | **Nārada and Musīla** on dependent arising (Nidānasaṃyukta) | already identified (the entry in SHT II) |
 | SHT 827 | SHT III | Medizinisches Fragment | **Not medical:** a Śaiva list of tīrthas and their forms of Śiva, as in Devīpurāṇa 63 | identified |
 | SHT 837 | SHT III | Sammlung von religiösen Gedichten | the **Karmavibhaṅga verses** of 分別業報略經, the poem of SHT 1624 and 1634: homage, plan, the refutation of a creator, Yama’s speech and the hells (leaves a–b); rebirth as nāga and garuḍa and the kinds of preta (leaf f) [T 723, 446c1–447a7; 447c17–448a9] | tentative |
-| SHT 844 | SHT III | Schutzzauber | the second spell of the leaf is **Avalokiteśvara’s dhāraṇī against poison** of the 請觀世音菩薩消伏毒害陀羅尼呪經, with its homage formula; written here as an amulet for a named person [T 1043, 35a24–b8] | tentative |
+| SHT 844 | SHT III | Schutzzauber | the second spell of the leaf is **Avalokiteśvara’s dhāraṇī against poison** of the 請觀世音菩薩消伏毒害陀羅尼呪經, with its homage formula; written here as an amulet for a named person [T 1043, 35a24–b8; quoted in T 1949, 971b3–13] | tentative |
 | SHT 860 | SHT III | Sūtra-Fragment | **Ugradattaparipṛcchā** (or Ratnarāśisūtra), on living in the forest: the passage the Śikṣāsamuccaya quotes [T 323 (favours the Ugradatta)] | already identified (index of SHT XIII) |
 | SHT 867 | SHT III | Sūtra-Fragment | **Sarvāstivāda Vinaya**, Upāli’s questions, section of fives: the five “non-dharmas” at the time of the counterfeit Dharma, taught to Nandi(ka) [T 1435, 358c16–27] | tentative |
 | SHT 889 | SHT III | undetermined | Śrāvakabhūmi-type lists for the ordinary yogācāra and the learner [T 1579] | plausible |
