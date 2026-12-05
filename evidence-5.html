@@ -49,7 +49,9 @@ table.main th:nth-child(1){width:11%} table.main th:nth-child(2){width:6%} table
 @media (max-width:600px){ table.main th:nth-child(3),table.main td:nth-child(3){display:none} table.main th:nth-child(1){width:19%} table.main th:nth-child(2){width:9%} table.main th:nth-child(4){width:34%} table.main th:nth-child(5){width:16%} table.main th:nth-child(6){width:22%} }
 tr[hidden]{display:none}
 .tag{display:inline-block;font:600 10.5px var(--body);letter-spacing:.04em;text-transform:uppercase;padding:0 5px;border:1px solid currentColor;border-radius:2px;color:var(--ochre);margin-left:2px;white-space:nowrap}
-.tag.q{color:var(--muted)}
+.tag.q{color:var(--muted)} .tag.t{color:var(--red)}
+tr[data-st="tentative"] td.k{box-shadow:inset 3px 0 0 var(--red)}
+.links{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14.5px}
 .lost{display:inline-block;font:600 10.5px var(--body);letter-spacing:.04em;text-transform:uppercase;padding:0 5px;border-radius:2px;background:var(--red);color:var(--sheet);margin-left:2px;white-space:nowrap}
 footer{font-size:13.5px;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;display:flex;flex-direction:column;gap:6px;max-width:900px}
  
@@ -71,7 +73,7 @@ nav.top{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
 .fig{margin:4px 0 0;font-size:13px;color:var(--muted)}
 </style></head><body>
 <main>
-<nav class="top"><a href="index.html">← Findings</a> <a href="evidence-1.html">Undetermined fragments</a> <a href="evidence-2.html">Genre-labelled fragments</a> <a href="evidence-3.html">Other hits</a> <a href="evidence-4.html">SHT VIII and XI</a> <b>British Library</b> <a href="evidence-6.html">Through Chinese</a> <a href="evidence-7.html">St Petersburg</a> <a href="evidence-8.html">Read by hand</a></nav>
+<nav class="top"><a href="index.html">← Findings</a> <a href="methods.html">Methods</a> <a href="evidence-1.html">Undetermined fragments</a> <a href="evidence-2.html">Genre-labelled fragments</a> <a href="evidence-3.html">Other hits</a> <a href="evidence-4.html">SHT VIII and XI</a> <b>British Library</b> <a href="evidence-6.html">Through Chinese</a> <a href="evidence-7.html">St Petersburg</a> <a href="evidence-8.html">Read against a text</a> <a href="evidence-9.html">Tentative</a></nav>
 <header><div class="eyebrow">Central Asian Sanskrit fragments · evidence</div><h1>British Library Fragments</h1><p>Pieces the British Library volumes (BLSF I, II.1, III.1) print as “not yet identified”, or with no title.</p>
 <p class="small">Highlighted: every stretch of eight or more letters shared by the fragment line and the passage, compared without diacritics. Fragment lines without any shared stretch are left out; long unshared stretches of the passage are cut to …. Line markers and editorial signs are the edition's.</p></header>
 <div class="toc"><a href="#bl-or-15009-386">Or.15009/386</a><a href="#bl-or-15009-362">Or.15009/362</a><a href="#bl-or-15009-402">Or.15009/402</a><a href="#bl-or-15009-498">Or.15009/498</a><a href="#bl-or-15009-361">Or.15009/361</a><a href="#bl-or-15009-105">Or.15009/105</a><a href="#bl-or-15009-76">Or. 15009/76</a><a href="#bl-iol-san-664">IOL San 664</a><a href="#bl-iol-san-397">IOL San 397</a><a href="#bl-or-15003-216">Or.15003/216</a><a href="#bl-or-15003-122">Or.15003/122</a><a href="#bl-or-15009-121">Or.15009/121</a><a href="#bl-or-15003-126">Or.15003/126</a><a href="#bl-or-15003-128">Or.15003/128</a><a href="#bl-or-15003-136">Or.15003/136</a><a href="#bl-or-15003-90">Or.15003/90</a><a href="#bl-or-15003-245">Or.15003/245</a><a href="#bl-or-15003-202">Or.15003/202</a><a href="#bl-or-15003-20">Or.15003/20</a><a href="#bl-or-15003-199">Or.15003/199</a><a href="#bl-or-15010-179">Or.15010/179</a><a href="#bl-or-15010-204">Or.15010/204</a><a href="#bl-or-15009-254">Or.15009/254</a><a href="#bl-or-15009-133">Or.15009/133</a><a href="#bl-or-15009-261">Or.15009/261</a><a href="#bl-or-15009-410">Or.15009/410</a><a href="#bl-or-15009-463">Or.15009/463</a><a href="#bl-or-15007-315">Or.15007/315</a><a href="#bl-or-15009-200">Or.15009/200</a><a href="#bl-or-15009-176">Or.15009/176</a><a href="#bl-or-15009-78">Or.15009/78</a></div>
@@ -175,7 +177,7 @@ nav.top{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
 </article>
 <article class="ev" id="bl-or-15009-105">
   <h3><span class="sht">Or.15009/105</span> · Prasādanīyasūtra (Dīrghāgama): Śāriputra&#x27;s praise, “this, Lord, is unsurpassed …”</h3>
-  <div class="meta">BLSF II.1. The editors give no title. The words na bāhujanyaṃ na pṛthubhūtaṃ are not in DN 28 but are in the Dīrghāgama, fol. 294r (DiSimone 2016). Not in K. Wille’s list of Prasādanīyasūtra pieces (2014) nor named in DiSimone 2016; his edition (2016/2020) not checked for it. Or.15009/137, “parallel to Sampasādanīyasutta”, may be from the same manuscript. The parallels are the Sanskrit Dīrghāgama, the Pāli and the Chinese; the words were compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F105">Images</a> (IDP).</div>
+  <div class="meta">BLSF II.1. The editors give no title. The words na bāhujanyaṃ na pṛthubhūtaṃ are not in DN 28 but are in the Dīrghāgama, fol. 294r (DiSimone 2016). Not in K. Wille’s list of Prasādanīyasūtra pieces (2014) nor named in DiSimone 2016; his edition (2016/2020) not checked for it. Or.15009/137, “parallel to Sampasādanīyasutta”, may be from the same manuscript. The parallels are the Sanskrit Dīrghāgama, the Pāli and the Chinese; the fragment was read against them word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F105">Images</a> (IDP).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">1 /// <mark>pr̥thivyām unma</mark> .. .. [j]. .. + + + ///
 2 /// .. <mark>[ha]rdhikau mahānubhāvau • pāṇ[i]</mark> .. + ///
@@ -221,7 +223,7 @@ y /// + (b)uddh<mark>aṃ avidyāndhakā</mark> ///
 </article>
 <article class="ev" id="bl-iol-san-397">
   <h3><span class="sht">IOL San 397</span> · The victory verses of the Mahāsāhasrapramardanī, in another wording (plausible)</h3>
-  <div class="meta">BLSF I (N. Kudo, “A Sanskrit Fragment of Unknown Mahāyāna Charm”); Dunhuang, Stein Ch. 00262.2b. <a href="https://idp.bl.uk/collection/?term=IOL+San+397">Images (IDP)</a>. Printed as an unknown Mahāyāna charm; K. Wille's survey (2014): “dhāraṇī”. The leaf may be this text or a charm built from the same verses. The wording differs, so the matcher has no hit; compared by hand with Mahāsāhasrapramardanī (Msp 33–34), file <code>unknown_mahasahasrapramardani.txt</code>.</div>
+  <div class="meta">BLSF I (N. Kudo, “A Sanskrit Fragment of Unknown Mahāyāna Charm”); Dunhuang, Stein Ch. 00262.2b. <a href="https://idp.bl.uk/collection/?term=IOL+San+397">Images (IDP)</a>. Printed as an unknown Mahāyāna charm; K. Wille's survey (2014): “dhāraṇī”. The leaf may be this text or a charm built from the same verses. The wording differs, so the matcher has no hit; read against Mahāsāhasrapramardanī (Msp 33–34), file <code>unknown_mahasahasrapramardani.txt</code>.</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">1 || namo buddhāya namo dharmāya nama saṃghāya nam[o bo]
 2 dhisatvānām mahāsatvānām mahākāruṇikānām namo
@@ -272,7 +274,7 @@ c /// (<mark>b)r(a)</mark>[<mark>h]m(a)cāriṣu s[th]</mark>(<mark>av)</mark>[<
 <h2>Found by reading</h2><p>Pieces of BLSF I, II.1 and III.1 identified by reading them against the Chinese and Pāli; the matcher has no Sanskrit text for them.</p>
 <article class="ev" id="bl-or-15003-126">
   <h3><span class="sht">Or.15003/126</span> · Paramārthaśūnyatāsūtra (Saṃyuktāgama 335)</h3>
-  <div class="meta">BLSF I. Already identified (P. Skilling); found here independently. Found by reading; the parallel is Chinese or Pāli, so the words were compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F126">Images</a> (IDP).</div>
+  <div class="meta">BLSF I. Already identified (P. Skilling); found here independently. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F126">Images</a> (IDP).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">1 /// .[ā]yaḥ <mark>katamaḥ [ca]kṣur u[tp](a)</mark> ///
 w /// .. [m]uktac[itt]. .. .[r]. + + + ///
@@ -287,7 +289,7 @@ z /// .. <mark>nāma dharmaparyāya</mark> sa ///</pre></div>
 </article>
 <article class="ev" id="bl-or-15003-128">
   <h3><span class="sht">Or.15003/128</span> · Saṃyuktāgama 1167–1168: the tortoise; the barley sheaf</h3>
-  <div class="meta">BLSF I. The editor gives no title. Found by reading; the parallel is Chinese or Pāli, so the words were compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F128">Images</a> (IDP).</div>
+  <div class="meta">BLSF I. The editor gives no title. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F128">Images</a> (IDP).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">a /// + + + + + .. + +
 b /// + + + + .y. [t]. [ā]laṃb. +
@@ -306,7 +308,7 @@ f /// + + + + + .ī .. +</pre></div>
 </article>
 <article class="ev" id="bl-or-15003-136">
   <h3><span class="sht">Or.15003/136</span> · Saṃyuktāgama 1168, the barley sheaf, further on</h3>
-  <div class="meta">BLSF I. The editor gives no title. Whether one leaf with Or.15003/128 is open. Found by reading; the parallel is Chinese or Pāli, so the words were compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F136">Images</a> (IDP).</div>
+  <div class="meta">BLSF I. The editor gives no title. Whether one leaf with Or.15003/128 is open. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F136">Images</a> (IDP).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">a /// ṣā <mark>devā[su]</mark> + ///
 a /// + + .. .y. [n]. + ///
@@ -323,7 +325,7 @@ e /// <mark>[s]mṛte[n](a)</mark> ..ṁ + ///</pre></div>
 </article>
 <article class="ev" id="bl-or-15003-90">
   <h3><span class="sht">Or.15003/90</span> · Jinarṣabhasūtra (Dīrghāgama)</h3>
-  <div class="meta">BLSF I. The editor gives no title. Found by reading; the parallel is Chinese or Pāli, so the words were compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F90">Images</a> (IDP).</div>
+  <div class="meta">BLSF I. The editor gives no title. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F90">Images</a> (IDP).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">1 /// + + <mark>[gh]oṣam a</mark> + + + + ///
 2 /// + .. .. [ya]c caita .. + + ///
@@ -341,7 +343,7 @@ z /// + [ci]ras[y]e + + + ///</pre></div>
 </article>
 <article class="ev" id="bl-or-15003-245">
   <h3><span class="sht">Or.15003/245</span> · Bhayabhairavasūtra (Dīrghāgama)</h3>
-  <div class="meta">BLSF I. The editor gives no title. Found by reading; the parallel is Chinese or Pāli, so the words were compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F245">Images</a> (IDP).</div>
+  <div class="meta">BLSF I. The editor gives no title. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F245">Images</a> (IDP).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">a /// + + + .. + + + ///
 a /// + [t]. [m]. [u] .. + + ///
@@ -356,7 +358,7 @@ d /// + + <mark>[so] &#x27;haṁ brā[hm].</mark> ///</pre></div>
 </article>
 <article class="ev" id="bl-or-15003-202">
   <h3><span class="sht">Or.15003/202</span> · Bhayabhairavasūtra, an earlier passage (plausible)</h3>
-  <div class="meta">BLSF I. The editor gives no title. Probably the manuscript of Or.15003/245. Found by reading; the parallel is Chinese or Pāli, so the words were compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F202">Images</a> (IDP).</div>
+  <div class="meta">BLSF I. The editor gives no title. Probably the manuscript of Or.15003/245. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F202">Images</a> (IDP).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">a /// .. <mark>[y](a)du[t]āraṇy.</mark> + + ///
 b /// .. <mark>ṣyarahah se</mark> .[i] .. ///
@@ -371,7 +373,7 @@ d /// .[e k]e[cid] ā .ā .. + ///</pre></div>
 </article>
 <article class="ev" id="bl-or-15003-20">
   <h3><span class="sht">Or.15003/20</span> · Prasādanīyasūtra (Dīrghāgama)</h3>
-  <div class="meta">BLSF I. The editor gives no title. Found by reading; the parallel is Chinese or Pāli, so the words were compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F20">Images</a> (IDP).</div>
+  <div class="meta">BLSF I. The editor gives no title. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F20">Images</a> (IDP).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">a /// + <mark>iha loke apra</mark> .. ///
 b /// .. <mark>na samāpattiḥ</mark> + ///
@@ -388,7 +390,7 @@ e /// + <mark>vat[ā]nuttaryam ya[d].</mark> ///</pre></div>
 </article>
 <article class="ev" id="bl-or-15003-199">
   <h3><span class="sht">Or.15003/199</span> · A Saṃyuktāgama sūtra on the four foods (plausible)</h3>
-  <div class="meta">BLSF I. The editor gives no title. Found by reading; the parallel is Chinese or Pāli, so the words were compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F199">Images</a> (IDP).</div>
+  <div class="meta">BLSF I. The editor gives no title. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F199">Images</a> (IDP).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">a /// + .. .[u] + + + ///
 b /// <mark>[s]t[i] rāgaḥ</mark> pūrva ///
@@ -399,10 +401,10 @@ c /// .[o] + + + + ///</pre></div>
     <div class="col"><h4>A sūtra on the four foods, Saṃyuktāgama 374–378 (T 99, 102c–103c; SN 12.64). Plausible; which of the five is open.</h4><p class="lib"><i>asti rāgaḥ</i> = 有貪<br><i>(na)ndī asti rāga-</i> = 有貪有喜<br><i>(sa)daurmanasyo</i> = 有憂悲<br><i>vijñānam avi(rūḍham)</i> = 識不住不增長<br></p></div>
   </div>
 </article>
-<h2>Found by a search by meaning</h2><p>Pieces found by searching the Chinese canon by meaning on the local Dharmamitra stack, with an English rendering of the fragment as the query; the words were then compared by hand.</p>
+<h2>Found by a search by meaning</h2><p>Pieces found by searching the Chinese canon by meaning on the local Dharmamitra stack, with an English rendering of the fragment as the query; each fragment was then read against the passage.</p>
 <article class="ev" id="bl-or-15010-179">
   <h3><span class="sht">Or.15010/179</span> · Paramārthadharmavijaya: no being is found; the seer’s vow</h3>
-  <div class="meta">BLSF II.1. The editors give no title. The editors of BLSF II.1 identified Or.15010/134 as this text; 179 has the same Hoernle number (H.143), script and five lines a side, so probably the same manuscript. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the words were compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15010%2F179">Images</a> (IDP).</div>
+  <div class="meta">BLSF II.1. The editors give no title. The editors of BLSF II.1 identified Or.15010/134 as this text; 179 has the same Hoernle number (H.143), script and five lines a side, so probably the same manuscript. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15010%2F179">Images</a> (IDP).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">1 /// : itvaro bhaṃduḥ rakṣaṇo asama
 2 /// .. ṇāḥ asamavadhānāḥ <mark>ṣaṭṭrim[ś]aṃ</mark> a
@@ -418,7 +420,7 @@ c /// .[o] + + + + ///</pre></div>
 </article>
 <article class="ev" id="bl-or-15010-204">
   <h3><span class="sht">Or.15010/204</span> · Ratnaketuparivarta: the bodhisattva healer of the 404 diseases</h3>
-  <div class="meta">BLSF II.1. The editors give no title. The Gilgit Sanskrit lacks this passage. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the words were compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15010%2F204">Images</a> (IDP).</div>
+  <div class="meta">BLSF II.1. The editors give no title. The Gilgit Sanskrit lacks this passage. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15010%2F204">Images</a> (IDP).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">1 /// + + + + + + + [rghā] ha .. (ta)[th]āgatasya + + ///
 2 /// + + + + + .. <mark>anā[g](a)te (?)dvani</mark> ^767  · varṣ. + ///
@@ -444,7 +446,7 @@ c /// .[o] + + + + ///</pre></div>
 </article>
 <article class="ev" id="bl-or-15009-254">
   <h3><span class="sht">Or.15009/254</span> · Buddhāvataṃsaka, ch. 1: the garuḍa kings and Mahābalavega’s verses</h3>
-  <div class="meta">BLSF II.1. The editors give no identification. The other side has verses of the same kind (imā gāthā(ḥ)), not placed. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the words were compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F254">Images</a> (IDP).</div>
+  <div class="meta">BLSF II.1. The editors give no identification. The other side has verses of the same kind (imā gāthā(ḥ)), not placed. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F254">Images</a> (IDP).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">u /// .. .. [m]. [k]ṣ(a)ḥ ca[tv]. .r. .. ○ ///
 v /// .. samavasaraṇāsaṁ ○ ///
@@ -463,7 +465,7 @@ z /// + .āru buddha diśa jyotayātī 4 ///
 </article>
 <article class="ev" id="bl-or-15009-133">
   <h3><span class="sht">Or.15009/133</span> · Saṃyuktāgama 1248, the Gopālakasūtra</h3>
-  <div class="meta">BLSF II.1. The editors give no identification. The text is known in Sanskrit from SHT VI 1381; this is another manuscript. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the words were compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F133">Images</a> (IDP).</div>
+  <div class="meta">BLSF II.1. The editors give no identification. The text is known in Sanskrit from SHT VI 1381; this is another manuscript. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F133">Images</a> (IDP).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">1 /// + [p]aḥ <mark>[ṣaṇṇāṁ] śāstrṇām</mark> a .. ///
 2 /// + <mark>keśaka[ṇ]bala[s]ya • kra[ku]</mark> ///
@@ -478,7 +480,7 @@ z /// + .āru buddha diśa jyotayātī 4 ///
 </article>
 <article class="ev" id="bl-or-15009-261">
   <h3><span class="sht">Or.15009/261</span> · Dhātukāya, ch. 2: the pairs with eye-consciousness (plausible)</h3>
-  <div class="meta">BLSF II.1. The editors give no identification. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the words were compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F261">Images</a> (IDP).</div>
+  <div class="meta">BLSF II.1. The editors give no identification. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F261">Images</a> (IDP).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">1 /// + + + .. + + .ānasamprayuk[t]ā[s] c[a] dh. ///
 2 /// .. yata .. <mark>[s]tādaśa[bhi]r dhātu</mark> + ///
@@ -497,7 +499,7 @@ z /// + .āru buddha diśa jyotayātī 4 ///
 </article>
 <article class="ev" id="bl-or-15009-410">
   <h3><span class="sht">Or.15009/410</span> · Sarvāstivāda Vinaya: Upāli’s questions on the rains retreat (plausible)</h3>
-  <div class="meta">BLSF III.1. Printed as “Vinaya, not yet identified”. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the words were compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F410">Images</a> (IDP).</div>
+  <div class="meta">BLSF III.1. Printed as “Vinaya, not yet identified”. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F410">Images</a> (IDP).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">1 /// .. tr. vastavyaṁ bhaga + + ///
 2 /// + <mark>cīvarapratyaṁśabha</mark> .. + + ///
@@ -510,7 +512,7 @@ z /// + .āru buddha diśa jyotayātī 4 ///
 </article>
 <article class="ev" id="bl-or-15009-463">
   <h3><span class="sht">Or.15009/463</span> · Saṃyuktāgama 277–278: decline, non-decline, the six bases of mastery</h3>
-  <div class="meta">BLSF III.1. Printed “not yet identified”. J. Chung (2008) has these sūtras only from SHT VI 1226, fragments 12–13, without the opening of 278. Found by reading; the parallel is Chinese or Pāli, so the words were compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F463">Images</a> (IDP).</div>
+  <div class="meta">BLSF III.1. Printed “not yet identified”. J. Chung (2008) has these sūtras only from SHT VI 1226, fragments 12–13, without the opening of 278. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F463">Images</a> (IDP).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">1 /// + + [rso] v[i]harati .. śrotraṁ [gh]rā[ṇa] + + kāyamaṇo .. cy. ... ///
 2 /// + + tat praty uktam* || || <mark>pārihā[nī] ..ś ca .o dharman de</mark> ..ya a .. ///
@@ -529,7 +531,7 @@ z /// + .āru buddha diśa jyotayātī 4 ///
 </article>
 <article class="ev" id="bl-or-15007-315">
   <h3><span class="sht">Or.15007/315</span> · Parallel to the Alagaddūpamasutta (Madhyamāgama 200), the end</h3>
-  <div class="meta">BLSF III.1. The editors give no title. Found by reading; the parallel is Chinese or Pāli, so the words were compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15007%2F315">Images</a> (IDP).</div>
+  <div class="meta">BLSF III.1. The editors give no title. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15007%2F315">Images</a> (IDP).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">1 /// .. <mark>kaparivrājak.</mark> + ///
 2 /// <mark>[śrama]ṇabrāhmaṇ[ā]</mark> + ///
@@ -548,7 +550,7 @@ z /// + .āru buddha diśa jyotayātī 4 ///
 </article>
 <article class="ev" id="bl-or-15009-200">
   <h3><span class="sht">Or.15009/200</span> · Parallel to the Alagaddūpamasutta (Madhyamāgama 200), earlier</h3>
-  <div class="meta">BLSF II.1. The editors give no title. Found by reading; the parallel is Chinese or Pāli, so the words were compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F200">Images</a> (IDP).</div>
+  <div class="meta">BLSF II.1. The editors give no title. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F200">Images</a> (IDP).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">1 /// .. <mark>sarvāhaṁkāra</mark> + ///
 2 /// .[ā]padyat[e] • <mark>tat ka[sm].</mark> ///
@@ -563,7 +565,7 @@ z /// .. <mark>tad ātmavādo[pā](dānaṁ)</mark> ///</pre></div>
 </article>
 <article class="ev" id="bl-or-15009-176">
   <h3><span class="sht">Or.15009/176</span> · Parallel to the Kesakambalasutta (AN 3.135): Maskarin against the Buddhas of the three times</h3>
-  <div class="meta">BLSF II.1. The editors give no title. Found by reading; the parallel is Chinese or Pāli, so the words were compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F176">Images</a> (IDP).</div>
+  <div class="meta">BLSF II.1. The editors give no title. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F176">Images</a> (IDP).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">r + + + + + d. .. + ///
 s + + + .. d [e]va bahūn. + ///
@@ -588,7 +590,7 @@ z + + + rāṇaṁ + + + ///
 </article>
 <article class="ev" id="bl-or-15009-78">
   <h3><span class="sht">Or.15009/78</span> · Saṃyuktāgama 1259–1260 (plausible)</h3>
-  <div class="meta">BLSF II.1. The editors give no title. The word kūrma (ta ku rma ta) is unexplained. Found by reading; the parallel is Chinese or Pāli, so the words were compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F78">Images</a> (IDP).</div>
+  <div class="meta">BLSF II.1. The editors give no title. The word kūrma (ta ku rma ta) is unexplained. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F78">Images</a> (IDP).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">a /// + + + .v. ..
 b /// + + <mark>[no]pajagā</mark>

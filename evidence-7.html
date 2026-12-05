@@ -49,7 +49,9 @@ table.main th:nth-child(1){width:11%} table.main th:nth-child(2){width:6%} table
 @media (max-width:600px){ table.main th:nth-child(3),table.main td:nth-child(3){display:none} table.main th:nth-child(1){width:19%} table.main th:nth-child(2){width:9%} table.main th:nth-child(4){width:34%} table.main th:nth-child(5){width:16%} table.main th:nth-child(6){width:22%} }
 tr[hidden]{display:none}
 .tag{display:inline-block;font:600 10.5px var(--body);letter-spacing:.04em;text-transform:uppercase;padding:0 5px;border:1px solid currentColor;border-radius:2px;color:var(--ochre);margin-left:2px;white-space:nowrap}
-.tag.q{color:var(--muted)}
+.tag.q{color:var(--muted)} .tag.t{color:var(--red)}
+tr[data-st="tentative"] td.k{box-shadow:inset 3px 0 0 var(--red)}
+.links{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14.5px}
 .lost{display:inline-block;font:600 10.5px var(--body);letter-spacing:.04em;text-transform:uppercase;padding:0 5px;border-radius:2px;background:var(--red);color:var(--sheet);margin-left:2px;white-space:nowrap}
 footer{font-size:13.5px;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;display:flex;flex-direction:column;gap:6px;max-width:900px}
  
@@ -79,7 +81,7 @@ nav.top{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
 @media (max-width:760px){.cmp{grid-template-columns:auto minmax(0,1fr)} .cmp .par{grid-column:2;border-top:0;padding-top:0} .cmp .par.empty{display:none}}
 </style></head><body>
 <main>
-<nav class="top"><a href="index.html">← Findings</a> <a href="evidence-1.html">Undetermined fragments</a> <a href="evidence-2.html">Genre-labelled fragments</a> <a href="evidence-3.html">Other hits</a> <a href="evidence-4.html">SHT VIII and XI</a> <a href="evidence-5.html">British Library</a> <a href="evidence-6.html">Through Chinese</a> <b>St Petersburg</b> <a href="evidence-8.html">Read by hand</a></nav>
+<nav class="top"><a href="index.html">← Findings</a> <a href="methods.html">Methods</a> <a href="evidence-1.html">Undetermined fragments</a> <a href="evidence-2.html">Genre-labelled fragments</a> <a href="evidence-3.html">Other hits</a> <a href="evidence-4.html">SHT VIII and XI</a> <a href="evidence-5.html">British Library</a> <a href="evidence-6.html">Through Chinese</a> <b>St Petersburg</b> <a href="evidence-8.html">Read against a text</a> <a href="evidence-9.html">Tentative</a></nav>
 <header><div class="eyebrow">Central Asian Sanskrit fragments · evidence</div><h1>St Petersburg Fragments</h1><p>Pieces of the Serindia collection of the Institute of Oriental Manuscripts, printed without an identification.</p>
 <p class="small">Highlighted: the wording shared by the fragment line and the parallel, or, beside Chinese, the wording that corresponds. Mahābhārata references are to the critical edition (book, chapter, verse); Taishō references give page, column and line.</p></header>
 <div class="toc"><a href="#si-b-24-14">SI B/24,14</a><a href="#si-p-16-2">SI P/16 no. 2</a><a href="#si-p-16-3">SI P/16 no. 3</a></div>

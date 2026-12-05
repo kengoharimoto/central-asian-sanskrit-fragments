@@ -49,7 +49,9 @@ table.main th:nth-child(1){width:11%} table.main th:nth-child(2){width:6%} table
 @media (max-width:600px){ table.main th:nth-child(3),table.main td:nth-child(3){display:none} table.main th:nth-child(1){width:19%} table.main th:nth-child(2){width:9%} table.main th:nth-child(4){width:34%} table.main th:nth-child(5){width:16%} table.main th:nth-child(6){width:22%} }
 tr[hidden]{display:none}
 .tag{display:inline-block;font:600 10.5px var(--body);letter-spacing:.04em;text-transform:uppercase;padding:0 5px;border:1px solid currentColor;border-radius:2px;color:var(--ochre);margin-left:2px;white-space:nowrap}
-.tag.q{color:var(--muted)}
+.tag.q{color:var(--muted)} .tag.t{color:var(--red)}
+tr[data-st="tentative"] td.k{box-shadow:inset 3px 0 0 var(--red)}
+.links{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14.5px}
 .lost{display:inline-block;font:600 10.5px var(--body);letter-spacing:.04em;text-transform:uppercase;padding:0 5px;border-radius:2px;background:var(--red);color:var(--sheet);margin-left:2px;white-space:nowrap}
 footer{font-size:13.5px;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;display:flex;flex-direction:column;gap:6px;max-width:900px}
  
@@ -71,7 +73,7 @@ nav.top{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
 .fig{margin:4px 0 0;font-size:13px;color:var(--muted)}
 </style></head><body>
 <main>
-<nav class="top"><a href="index.html">← Findings</a> <a href="evidence-1.html">Undetermined fragments</a> <a href="evidence-2.html">Genre-labelled fragments</a> <a href="evidence-3.html">Other hits</a> <b>SHT VIII and XI</b> <a href="evidence-5.html">British Library</a> <a href="evidence-6.html">Through Chinese</a> <a href="evidence-7.html">St Petersburg</a> <a href="evidence-8.html">Read by hand</a></nav>
+<nav class="top"><a href="index.html">← Findings</a> <a href="methods.html">Methods</a> <a href="evidence-1.html">Undetermined fragments</a> <a href="evidence-2.html">Genre-labelled fragments</a> <a href="evidence-3.html">Other hits</a> <b>SHT VIII and XI</b> <a href="evidence-5.html">British Library</a> <a href="evidence-6.html">Through Chinese</a> <a href="evidence-7.html">St Petersburg</a> <a href="evidence-8.html">Read against a text</a> <a href="evidence-9.html">Tentative</a></nav>
 <header><div class="eyebrow">Central Asian Sanskrit fragments · evidence</div><h1>SHT VIII and XI</h1><p>Identifications among the fragments of SHT VIII (2000) and XI (2012).</p>
 <p class="small">Highlighted: every stretch of eight or more letters shared by the fragment line and the passage, compared without diacritics. Fragment lines without any shared stretch are left out; long unshared stretches of the passage are cut to …. Line markers and editorial signs are the edition's.</p></header>
 <div class="toc"><a href="#sht-1927">SHT 1927</a><a href="#sht-1932">SHT 1932</a><a href="#sht-1809">SHT 1809</a><a href="#sht-1961">SHT 1961</a><a href="#sht-1909">SHT 1909</a><a href="#sht-1879">SHT 1879</a><a href="#sht-5183">SHT 5183</a><a href="#sht-4470">SHT 4470</a><a href="#sht-4763">SHT 4763</a><a href="#sht-5150">SHT 5150</a><a href="#sht-1925">SHT 1925</a><a href="#sht-1933">SHT 1933</a></div>
@@ -164,7 +166,7 @@ y /// + .ānayākhya 4 <mark>agāradhu</mark> + ///</pre></div>
 </article>
 <article class="ev" id="sht-5183">
   <h3><span class="sht">SHT 5183</span> · Cīvaravastu</h3>
-  <div class="meta">SHT XI. <a href="https://idp.bl.uk/collection/?term=SHT+5183">Images (IDP)</a>. SHT XI. Dharmamitra agrees. Library match: 149 of 215 legible letters in 9 runs; Mūlasarvāstivāda Vinaya, Cīvaravastu, file <code>mulasarvastivadin_vinayavastu_civaravastu_u.txt</code>, lines 292–294.</div>
+  <div class="meta">SHT XI. <a href="https://idp.bl.uk/collection/?term=SHT+5183">Images (IDP)</a>. SHT XI. Dharmamitra agrees. Library match: 149 of 215 legible letters in 9 runs; Mūlasarvāstivāda Vinaya, Cīvaravastu, file <code>mulasarvastivadin_vinayavastu_civaravastu_u.txt</code>, lines 295–297.</div>
   <div class="pair">
     <div class="col"><h4>Fragment (SHT transliteration), 10 of 10 lines</h4><pre class="frag">1 + + [t](a)[y<mark>ā]</mark> <mark>karma kṛtaṁ yas[y]</mark>(<mark>a)</mark> <mark>ka(r)</mark>[<mark>m]</mark>(<mark>a</mark>) /// ^3
 2 <mark>bhūtapūrvam bhikṣavo bārā[ṇ]asyāṁ na</mark> [○] /// ^4
@@ -211,7 +213,7 @@ f /// <mark>ṇītena </mark>[<mark>kh]āda[n]</mark>(<mark>ī</mark>) + + /// ^
 </article>
 <article class="ev" id="sht-5150">
   <h3><span class="sht">SHT 5150</span> · Saṃghabhadra on Kośa IV.55–57 (plausible)</h3>
-  <div class="meta">SHT XI: “unbekannter Kommentar zu Vasubandhu, Abhidharmakośakārikā”; the index of SHT XIII keeps it there, not under the Nyāyānusāra (checked by K. Kano). Compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+5150">Images</a> (IDP).</div>
+  <div class="meta">SHT XI: “unbekannter Kommentar zu Vasubandhu, Abhidharmakośakārikā”; the index of SHT XIII keeps it there, not under the Nyāyānusāra (checked by K. Kano). Read against the passage. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+5150">Images</a> (IDP).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">V1 /// .. <mark>naṁ tato &#x27;tya[nt].</mark> ///
 V2 /// <mark>[g](a)manāḍ=anu</mark> (○) ///
@@ -226,7 +228,7 @@ R4 /// <mark>(kā)[y](i)kī hy=ekā</mark> .. ///</pre></div>
 </article>
 <article class="ev" id="sht-1925">
   <h3><span class="sht">SHT 1925</span> · Tattvārthā (Sthiramati), ch. 1: a quotation of Saṃghabhadra on sound</h3>
-  <div class="meta">SHT VIII. To be treated in Kano 2027 (forthcoming). Compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1925">Images</a> (IDP).</div>
+  <div class="meta">SHT VIII. To be treated in Kano 2027 (forthcoming). Read against the passage. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1925">Images</a> (IDP).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">a + + + + + <mark>ācārya sam</mark> + + + + + ///
 b <mark>dvividha eva śabdaḥ upāttānapatta[bhūt](ahetuk).</mark> ///
@@ -238,7 +240,7 @@ e p(r)ek[š](a)[š]. satvābhisam[s](k)ā + + + + + ///</pre></div>
 </article>
 <article class="ev" id="sht-1933">
   <h3><span class="sht">SHT 1933</span> · Tattvārthā (Sthiramati), ch. 1: the truth of the path and the three unconditioned</h3>
-  <div class="meta">SHT VIII. To be treated in Kano 2027 (forthcoming). Compared by hand. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1933">Images</a> (IDP).</div>
+  <div class="meta">SHT VIII. To be treated in Kano 2027 (forthcoming). Read against the passage. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1933">Images</a> (IDP).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 + + + + sartha a[n]yath=āpi [t]. . . . [s].
 2 + + + + [sra]va c=ā .. sravaś=[c]a sā . . . . .

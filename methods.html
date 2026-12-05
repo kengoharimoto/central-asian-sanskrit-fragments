@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>How the Fragments Were Identified</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>html{color-scheme:light} body{margin:0} 
+/* One catalogue table, ordered by number; catalogue numbers in mono like shelfmarks. */
+:root{
+  --bg:#eef0ee; --sheet:#fafbf9; --ink:#1b2321; --muted:#57615d; --rule:#d3d8d4;
+  --lapis:#1f4e8c; --ochre:#9a6a17; --birch:#c9cfc9; --hatch:#b9c0ba; --red:#9b3b2a;
+  --display:"Gentium Book Plus","Noto Serif",Georgia,serif;
+  --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#141917; --sheet:#1b2220; --ink:#e3e8e5; --muted:#9aa5a0; --rule:#2f3835;
+  --lapis:#8fb2e8; --ochre:#e0b060; --birch:#3a4441; --hatch:#4a5550; --red:#e08a76; color-scheme:dark }}
+:root[data-theme="dark"]{
+  --bg:#141917; --sheet:#1b2220; --ink:#e3e8e5; --muted:#9aa5a0; --rule:#2f3835;
+  --lapis:#8fb2e8; --ochre:#e0b060; --birch:#3a4441; --hatch:#4a5550; --red:#e08a76; color-scheme:dark }
+body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);margin:0;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:1180px;margin:0 auto;padding-block:44px 64px;display:flex;flex-direction:column;gap:32px}
+header{display:flex;flex-direction:column;gap:12px;max-width:800px}
+.eyebrow{font:500 12.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+h1{font:700 clamp(32px,5.6vw,46px)/1.08 var(--display);margin:0;text-wrap:balance}
+h2{font:700 25px/1.2 var(--display);margin:0;text-wrap:balance}
+p{margin:0;max-width:72ch} .lede{font:400 20px/1.5 var(--display)}
+section{display:flex;flex-direction:column;gap:14px}
+i,em{font-family:var(--display);font-style:italic}
+.sht{font:500 .95em var(--mono);white-space:nowrap}
+a{color:var(--lapis)} a.sht{text-underline-offset:2px} a:focus-visible,button:focus-visible{outline:2px solid var(--ochre);outline-offset:2px}
+.small{font-size:14px;color:var(--muted)}
+.stats{display:flex;flex-wrap:wrap;gap:10px}
+.stats button{font:inherit;background:var(--sheet);border:1px solid var(--rule);color:var(--ink);padding:8px 14px;cursor:pointer;display:flex;align-items:baseline;gap:8px;border-radius:2px}
+.stats button b{font:700 22px var(--display);font-variant-numeric:tabular-nums;color:var(--lapis)}
+.stats button span{font-size:13.5px;color:var(--muted)}
+.stats button[aria-pressed="true"]{border-color:var(--lapis);box-shadow:inset 0 -3px 0 var(--lapis)}
+.tablewrap{overflow-x:auto;border:1px solid var(--rule);background:var(--sheet)}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:8px 10px;overflow-wrap:break-word;border-bottom:1px solid var(--rule);vertical-align:top}
+thead th{font:600 11.5px var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);background:var(--bg);position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+td.k{white-space:nowrap} a.img{font-size:12px;color:var(--muted)} td.vol{white-space:nowrap;color:var(--muted);font-size:13.5px}
+td.lab{color:var(--muted);font-size:13.5px} td.xl{font-size:13.5px}
+td.basis{color:var(--muted);font-size:13.5px}
+table.main{table-layout:fixed}
+table.main th:nth-child(1){width:11%} table.main th:nth-child(2){width:6%} table.main th:nth-child(3){width:11%} table.main th:nth-child(4){width:36%} table.main th:nth-child(5){width:14%} table.main th:nth-child(6){width:22%}
+@media (max-width:760px){ table{font-size:13px} th,td{padding:6px 6px} td.lab,td.basis,td.xl{font-size:12px} table.main td.k,table.main td.vol{white-space:normal} thead th{letter-spacing:0;font-size:10.5px} }
+@media (max-width:600px){ table.main th:nth-child(3),table.main td:nth-child(3){display:none} table.main th:nth-child(1){width:19%} table.main th:nth-child(2){width:9%} table.main th:nth-child(4){width:34%} table.main th:nth-child(5){width:16%} table.main th:nth-child(6){width:22%} }
+tr[hidden]{display:none}
+.tag{display:inline-block;font:600 10.5px var(--body);letter-spacing:.04em;text-transform:uppercase;padding:0 5px;border:1px solid currentColor;border-radius:2px;color:var(--ochre);margin-left:2px;white-space:nowrap}
+.tag.q{color:var(--muted)} .tag.t{color:var(--red)}
+tr[data-st="tentative"] td.k{box-shadow:inset 3px 0 0 var(--red)}
+.links{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14.5px}
+.lost{display:inline-block;font:600 10.5px var(--body);letter-spacing:.04em;text-transform:uppercase;padding:0 5px;border-radius:2px;background:var(--red);color:var(--sheet);margin-left:2px;white-space:nowrap}
+footer{font-size:13.5px;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;display:flex;flex-direction:column;gap:6px;max-width:900px}
+ 
+.ev{background:var(--sheet);border:1px solid var(--rule);padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0;scroll-margin-top:16px}
+.ev h3{font:700 20px/1.25 var(--display);margin:0;text-wrap:balance}
+.ev .meta{font-size:13.5px;color:var(--muted)}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media (max-width:760px){.pair{grid-template-columns:1fr}}
+.col{display:flex;flex-direction:column;gap:6px;min-width:0}
+.col h4{font:600 11.5px var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:0}
+.frag{font:13.5px/1.7 var(--mono);overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;margin:0}
+.lib{font:16px/1.65 var(--display);margin:0;overflow-wrap:anywhere}
+code{overflow-wrap:anywhere}
+mark{background:color-mix(in srgb,var(--ochre) 28%,transparent);color:inherit;border-radius:2px;padding:0 1px}
+.cut{color:var(--muted)}
+nav.top{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
+.toc{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:13.5px}
+.toc a{font-family:var(--mono)}
+.fig{margin:4px 0 0;font-size:13px;color:var(--muted)}
+ 
+.prose{display:flex;flex-direction:column;gap:14px;max-width:800px}
+.prose h2{margin-top:18px;scroll-margin-top:16px}
+.prose h3{font:700 19px/1.25 var(--display);margin:10px 0 0;scroll-margin-top:16px}
+.prose p{max-width:none}
+.prose ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.ways{table-layout:auto}
+.ways td:first-child{white-space:nowrap;font-weight:600}
+@media (max-width:760px){.ways td:first-child{white-space:normal}}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+</style></head><body>
+<main>
+<nav class="top"><a href="index.html">← Findings</a> <b>Methods</b> <a href="evidence-1.html">Undetermined fragments</a> <a href="evidence-2.html">Genre-labelled fragments</a> <a href="evidence-3.html">Other hits</a> <a href="evidence-4.html">SHT VIII and XI</a> <a href="evidence-5.html">British Library</a> <a href="evidence-6.html">Through Chinese</a> <a href="evidence-7.html">St Petersburg</a> <a href="evidence-8.html">Read against a text</a> <a href="evidence-9.html">Tentative</a></nav>
+<header><div class="eyebrow">Central Asian Sanskrit fragments · methods</div><h1>How the Fragments Were Identified</h1>
+<p class="lede">No search identifies a fragment. Each way described here proposes a text, and the proposal stands or falls when the fragment is read against that text, line by line.</p></header>
+
+<section class="prose">
+<h2>The ways, in brief</h2>
+<div class="tablewrap"><table class="ways">
+<thead><tr><th>Way</th><th>What is compared</th><th>What it reaches</th></tr></thead>
+<tbody><tr><td><a href="#library">Library match</a></td><td>the letters of the fragment with 6,503 Sanskrit e-texts</td><td>texts that survive in Sanskrit and are held as files</td></tr><tr><td><a href="#piece">Matching by piece</a></td><td>the same, one side of one piece at a time, with lower thresholds</td><td>short pieces; numbers whose pieces belong to different texts</td></tr><tr><td><a href="#dharmamitra">Dharmamitra search</a></td><td>runs of the fragment by wording, the whole fragment by meaning, in the Sanskrit corpus</td><td>Sanskrit texts outside the library; the type of text</td></tr><tr><td><a href="#translation">Through Chinese, by translation</a></td><td>four lines, put into classical Chinese by a language model, with the Chinese canon</td><td>texts lost in Sanskrit</td></tr><tr><td><a href="#terms">Through Chinese, by the translators’ terms</a></td><td>the sequence of technical terms with their fixed Chinese renderings in the Taishō</td><td>Abhidharma and Vinaya lost in Sanskrit</td></tr><tr><td><a href="#meaning">Search by meaning</a></td><td>an English rendering of the fragment with the Chinese canon, as vectors</td><td>sūtra, Vinaya narrative and verse lost in Sanskrit</td></tr><tr><td><a href="#reread">Second reading of the results</a></td><td>every passage the search by meaning had returned, read again without knowing the earlier verdict</td><td>what the first reading passed over</td></tr><tr><td><a href="#follow">Following a text; reading whole volumes</a></td><td>a text once found, searched for other fragments; unidentified pieces read one by one</td><td>fragments too short or too plain for any search</td></tr></tbody></table></div>
+<p class="small">The ways are given in the order in which each grew out of the one before, which is roughly the order in time (November and December 2026).</p>
+
+<h2>The material</h2>
+<p>The fragments were read from the printed transliterations: <i>Sanskrithandschriften aus den Turfanfunden</i> (SHT) I–XI, <i>The British Library Sanskrit Fragments</i> (BLSF) I–III, and the editions of a few pieces in St Petersburg. No transliterations of the Berlin fragments are online, so the volumes were read by OCR and cut into entries. Of the Berlin fragments that the catalogue lists as undetermined, 1,112 have enough text to search (a run of eight legible letters), and so have 532 that carry only a label of genre such as “Sūtra-Fragment”. Most of the rest are scraps of a few akṣaras.</p>
+
+<h2>Finding a candidate</h2>
+
+<h3 id="library">Matching against a Sanskrit e-text library</h3>
+<p>The first search asks whether the wording of the fragment stands in a Sanskrit text held as a file. Each transliterated line is cut at its gaps into runs, stretches of letters without a gap; the editors’ brackets are dropped and the letters kept. Runs and library are folded in the same loose way, so that spelling does not count: no diacritics, <i>b</i> and <i>v</i> alike, double consonants single, the nasals alike. Each run is broken into overlapping pieces of ten letters, and the pieces are looked up in 6,503 e-texts. Pieces that occur in more than forty files are dropped as stock. A hit is kept when two runs together cover 26 letters within a stretch of 3,000 letters of one file, or one run 30.</p>
+<p>Tried on 790 fragments that the catalogue does identify, it finds the text for 273 of the 396 with a hundred legible letters or more, for 48 of the 203 with forty to a hundred, and for almost none below forty. What it misses is mostly known only in Chinese, Tibetan or Pāli. Example: <a href="evidence-1.html#sht-1632">SHT 1632</a>, where 88 of 104 letters stand in verses 2 and 3 of the Bhadracarī.</p>
+
+<h3 id="piece">Matching by piece</h3>
+<p>In the first run the unit was the catalogue number with all its pieces pooled, and a number with one piece from another text was missed. So each entry was cut into blocks, one side of one piece each (4,912 blocks), and the same matcher run with lower thresholds. A short phrase may stand in many texts, so a short hit is kept only when no more than two other works come near it. The short hits outside Buddhist literature, which a first rule had dropped, were all read (115): most are chance, two are real, the verses in praise of buttermilk on <a href="evidence-8.html#sht-23">SHT 23</a> and a verse of the Subhāṣitāvalī in <a href="evidence-8.html#sht-1630">SHT 1630</a>.</p>
+
+<h3 id="dharmamitra">Dharmamitra search</h3>
+<p>Dharmamitra searches Sanskrit, Chinese, Tibetan and Pāli corpora by wording and by meaning; a local copy of its index was used. Fragments with forty legible letters or more were sent to it: one search by wording for each run of fifteen letters or more (up to six), and one search by meaning for the whole fragment. A work is a candidate when two of these searches have it among their first five results. For Sanskrit texts this mostly confirmed the library match; where no text was found it often told the type of text. A neighbour by meaning is not a parallel: for SHT 4217 the search gave two passages of the Nayacakra, the whole work was read, and the fragment’s argument is not in it.</p>
+<p>The Chinese, Tibetan and Pāli used in the ways below were also searched and read in Dharmamitra. Eighteen files of the <i>Tridaṇḍamālā</i> that its index did not return were matched like library files, which gave <a href="evidence-8.html#sht-1877">SHT 1877</a> and <a href="evidence-8.html#sht-1883">1883</a>.</p>
+
+<h3 id="translation">Through Chinese, by translation</h3>
+<p>Much of what the fragments contain is lost in Sanskrit: the Abhidharma of the Sarvāstivādins, their Āgamas and their Vinaya survive in Chinese. For fragments of forty letters or more without a confirmed Sanskrit text, the four longest lines were put into classical Chinese by a language model and each translation searched in the Chinese canon. A work counts when two lines have it among their first five results. Example: <a href="evidence-6.html#sht-1686">SHT 1686</a>, whose suspended monk, the one who sides with him and the one who sides with that one stand in the same order in the Sarvāstivāda Vinaya (T 1435, 267a).</p>
+<p>The route fails when the model gives the sense and not the translators’ words, and when the four longest lines are not the ones that decide. The same step into Tibetan gave nothing that survived reading.</p>
+
+<h3 id="terms">Through Chinese, by the translators’ terms</h3>
+<p>The second route through Chinese uses no model. It rests on a table of 1,080 Sanskrit stems with the words the Chinese translators use for them; for <i>nirodhadarśanaprahātavya</i> it has 見滅所斷, 見滅斷 and 盡諦所斷. The stems that occur in a fragment, in their order, are searched as a sequence in volumes 1 to 32 of the Taishō: every stretch of 320 characters is scored by the terms it contains, a rare term weighing more than a common one, and then by their order. Tried on entries whose label names a work that exists in Chinese, it has the right work first in about half of the cases and among the first three in about four of five. It gave the Jñānaprasthāna pieces <a href="evidence-8.html#sht-1946">SHT 1946</a> and 1837. A fragment needs at least three terms of the table, and the formulas of the Abhidharma recur, so the best place is often one of several.</p>
+
+<h3 id="meaning">Search by meaning</h3>
+<p>A sūtra or a story without technical terms is out of reach of the term table. For these, each fragment with forty legible letters or more (1,357) was rendered into English by a language model that did not know what the fragment is, and the rendering was searched in the Chinese canon by meaning, as vectors, on the local Dharmamitra servers. On 56 fragments whose Taishō place is known, the right place came first for 24 and within the first thirty for 52. The score does not separate a right place from a wrong one, so the candidates were read against the Chinese. Examples: <a href="evidence-1.html#sht-1009">SHT 1009</a>, a dhāraṇī known from a Dunhuang text (T 2910), and <a href="evidence-1.html#sht-1711">SHT 1711</a>, the verses of Madhyamāgama 156.</p>
+
+<h3 id="reread">A second reading of the results</h3>
+<p>The first reading of those results had gaps: fragments that already had a provisional verdict were left out, and for many fragments only the first results were read. One parallel that stood eleventh in its list had never been looked at. So everything the search had returned was read again, about 75 passages a fragment. The passages were shuffled and given without the catalogue number, the earlier verdict or the Taishō reference. A first reader, a language model, picked the passages worth reading (for 803 of the 1,357 fragments). A second read each pick in wider context and graded it (200 high, 189 medium). What was not yet on the findings page and not the editors’ own identification, 201 candidates, was then read a third time, now with the catalogue entry, its addenda and the Taishō open.</p>
+<p>The result is the <a href="evidence-9.html">98 tentative rows</a>: 75 at one place in one text, 23 plausible. They are tentative because they are not yet checked against SHT XII and XIII or the literature, and because most were read once at the third stage. Since then only an identification at one place, with several lines in order, or a published identification takes a fragment out of later searches.</p>
+
+<h3 id="follow">Following a text, and reading whole volumes</h3>
+<p>A text once found can be followed for more. <a href="evidence-8.html#sht-1883">SHT 1883</a> stands in the numerical section of the Sarvāstivāda Vinaya (T 1435, 346a–378c); its longer passages were read and their key words looked up in all Berlin and British Library entries, which gave a sūtra of SHT 1252 and the British Library piece Or.15009/468. The fragments that the editors compare with the Divyāvadāna were read against the Vinayas in the same way. And where a line has kept too few letters for any search, reading still works: the unidentified pieces of the British Library volumes were read one by one.</p>
+
+<h2 id="reading">Reading against a text</h2>
+<p>Every candidate from every search was read: the lines of the fragment, in their order, against the lines of the text. The cards of the evidence pages show this reading. A fragment counts as <b>identified</b> when several of its lines stand at one place in one text, in order, and the catalogue, its addenda and the literature checked do not name that text. It is <b>plausible</b> when the place fits but the fragment is short, the wording is not close, or another text has the same passage.</p>
+<p>Most candidates do not survive. The record of verdicts has 787 candidates from the searches before the search by meaning, and for most the verdict is not an identification: the hit tells only the type of text (167), the text is already named in the printed entry (154), the shared wording is a stock phrase (153), or the hit is chance (144).</p>
+<p>Reading also does what a search cannot. It tells a text from another that quotes it: SHT 1877 matched a chapter of the <i>Tridaṇḍamālā</i>, but is the series of sūtras from which that anthology quotes one. It tells a root text from a commentary: SHT 4750 follows a passage of the Nyāyānusāra and is, by its lemmata, a commentary on the Kośabhāṣya. Three fragments were collated with the Pāli; in <a href="evidence-8.html#sht-4501">SHT 4501</a> three clauses of the sūtra of the cloth similes (AN 3.99) stand nearly word for word.</p>
+
+<h2 id="who">Who read</h2>
+<p>The searches were written and run, and the fragments read against the texts, by Claude, an AI model, working with the author of these pages, who set the questions, objected to results and rules, and decided what stands on the page. The renderings and first readings named above were made by other language models. No reading here was made from the manuscripts: the transliterations are the editors’, and photographs were compared in a few cases only. Kazuo Kano identified the fragments credited to him and checked the Berlin rows against SHT XII and XIII.</p>
+
+<h2 id="checks">Checks against earlier work</h2>
+<p>Before a match was called new it was looked for in the fragment’s own entry, in the <i>Ergänzungen</i> and the lists of later identifications of SHT VII–XI, in BLSF I–III, and in the studies named in the footer of the findings page. SHT XII (2017) and XIII (2026) are not held here; Kazuo Kano looked every Berlin row up in them, except the tentative ones. Thirty-eight matches turned out to be identified already and are shown as such, with the name of who identified them. Read the other way, they show that the searches find what specialists found.</p>
+
+<h2 id="limits">Limits</h2>
+<ul>
+<li>Only a text that is in the library, in Dharmamitra or in the Taishō can be found.</li>
+<li>Under about forty legible letters a match is rarely decisive.</li>
+<li>The transliterations come from OCR of the printed volumes and may have small errors; the printed catalogue decides.</li>
+<li>Not checked: the dictionary of the Turfan finds (SWTF), Chung 2008 on the Saṃyuktāgama and Chung and Fukita 2011 on the Madhyamāgama, and the later literature on the British Library pieces.</li>
+</ul>
+
+<h2 id="where">Where the evidence is</h2>
+<div class="tablewrap"><table class="ways">
+<thead><tr><th>Evidence page</th><th>Rows</th><th>What is on it</th></tr></thead>
+<tbody><tr><td><a href="evidence-1.html">Undetermined fragments</a></td><td class="num">56</td><td>fragments the catalogue lists as undetermined: library match, Dharmamitra search, search by meaning</td></tr><tr><td><a href="evidence-2.html">Genre-labelled fragments</a></td><td class="num">12</td><td>fragments labelled only by genre: the same</td></tr><tr><td><a href="evidence-3.html">Other hits</a></td><td class="num">9</td><td>parallels the editors already cite, and fragments fixed by type of text only</td></tr><tr><td><a href="evidence-4.html">SHT VIII and XI</a></td><td class="num">12</td><td>library match and reading, for the two volumes obtained later</td></tr><tr><td><a href="evidence-5.html">British Library</a></td><td class="num">29</td><td>British Library pieces: library match, reading, search by meaning</td></tr><tr><td><a href="evidence-6.html">Through Chinese</a></td><td class="num">24</td><td>through Chinese, by translation</td></tr><tr><td><a href="evidence-7.html">St Petersburg</a></td><td class="num">3</td><td>St Petersburg pieces, read from their editions</td></tr><tr><td><a href="evidence-8.html">Read against a text</a></td><td class="num">38</td><td>the translators’ terms, matching by piece, following a text, collation with the Pāli</td></tr><tr><td><a href="evidence-9.html">Tentative</a></td><td class="num">98</td><td>second reading of the results of the search by meaning</td></tr></tbody></table></div>
+</section>
+
+<footer><span>Sources: SHT (VOHD X) I–XI; BLSF I–III; the Sanskrit e-text library; Dharmamitra; CBETA’s Taishō.</span></footer>
+</main></body></html>
