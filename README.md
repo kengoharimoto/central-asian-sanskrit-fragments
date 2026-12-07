@@ -108,7 +108,7 @@ Fourteen more fragments are fixed by type of text only.
 | SHT 1406 | SHT VI | undetermined | **Saṃyuktāgama 482**: Anāthapiṇḍada’s invitation for three months; the joy of seclusion [T 99, 122c26–123a11] | identified |
 | SHT 1408 | SHT VI | Vinaya-Fragment | **Sarvāstivāda Vinaya**, Upāli’s questions [T 1435, 377a5–19; in part T 1441, 568a, 615b–c] | identified |
 | SHT 1409 | SHT VI | undetermined | **Saṃyuktāgama 236** (Piṇḍapātapariśuddhi, 清淨乞食住), with the closing uddāna of the decade [T 99, 57b14–25] | identified |
-| SHT 1410 | SHT VI | undetermined | **Saṃyuktāgama 418 and 419**: the monk who keeps the four truths as taught, and doubt about the Buddha, the Dharma and the community as doubt about the truths [T 99, 110c–111a10] | identified |
+| SHT 1410 | SHT VI | undetermined | **Saṃyuktāgama 418 to 420**: the monk who keeps the four truths as taught; doubt about the Buddha, the Dharma and the community as doubt about the truths; and the reverse [T 99, 110c20–111a16] | identified |
 | SHT 1426 | SHT VI | undetermined | **Janavṛṣabhasūtra** (Dīrghāgama): the yakṣa reports the fate of the Magadhan followers who have died (DN 18) [T 1, 34b–35b; DN II 200–207] | identified |
 | SHT 1432 | SHT VI | undetermined | **Mūlasarvāstivāda Vinayavibhaṅga**, pārājika 2, the stories of no offence: Mahāmaudgalyāyana, or the twin story of Pilindavatsa, which has the same wording [T 1442, 650a22–b13 or 651a2–23] | identified |
 | SHT 1433 | SHT VI | undetermined | **Jñānaprasthāna**: are the pure dharmas an arhat possesses included in arhatship, and the dharmas a stream-enterer possesses in his fruit? (lost in Sanskrit) [T 1543, 800b6–12] | identified |
@@ -268,7 +268,7 @@ Fourteen more fragments are fixed by type of text only.
 | SHT 4501 | SHT XI | undetermined | the sūtra of the **cloth similes**: the bad monk like bark cloth (parallel to AN 3.99, Potthakasutta) [AN I 246–247] | identified |
 | SHT 4509 | SHT XI | undetermined | **Madhyamāgama 175** (受法經, the greater sūtra on the four ways of undertaking things; MN 46), fragments a–h [T 26, 712c4–713c4] | plausible |
 | SHT 4554 | SHT XI | undetermined | the girl blind in one eye whom no one will marry (Mūlasarvāstivāda Vinaya) [T 1442, 820a] | plausible |
-| SHT 4560 | SHT XI | Nandakovādasūtra (?) | **Nandakovādasūtra** [T 99, 74a] | already identified (index of SHT XIII, with a query) |
+| SHT 4560 | SHT XI | Nandakovādasūtra (?) | **Nandakovādasūtra** (Saṃyuktāgama 276): the end of Nandaka’s first instruction, the simile of the moon on the fourteenth, and the order to instruct the nuns again [T 99, 75b19–c4] | already identified (index of SHT XIII, with a query) |
 | SHT 4610 | SHT XI | undetermined | a **commentary on Abhidharmakośa iv.95** (one act projects one birth; many complete it), closer to the Nyāyānusāra than to the Bhāṣya [cf. T 1562, 585b20–c] | plausible |
 | SHT 4677 | SHT XI | undetermined | **Mūlasarvāstivāda Vinayavibhaṅga**, pārājika 4: Maudgalyāyana’s forecast of rain and the five reasons why rain fails (fragment a, one side) [T 1442, 679a10–15] | plausible |
 | SHT 4756 | SHT XI | undetermined | **Abhidharmakośabhāṣya** on 4.58 (madness), fragment b [T 1558, 83a9–18; T 1559, 239b1–7] | plausible |

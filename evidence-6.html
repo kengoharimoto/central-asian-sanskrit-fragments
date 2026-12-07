@@ -70,747 +70,663 @@ nav.top{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
 .toc{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:13.5px}
 .toc a{font-family:var(--mono)}
 .fig{margin:4px 0 0;font-size:13px;color:var(--muted)}
-</style></head><body>
+ 
+.cmp{display:grid;grid-template-columns:auto minmax(0,5fr) minmax(0,7fr);gap:0 14px;align-items:baseline}
+.cmp>div{padding:5px 0;border-top:1px solid var(--rule);min-width:0}
+.cmp .sec{grid-column:1/-1;border-top:0;padding-top:14px;font:600 11.5px var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.cmp .ln{font:12.5px var(--mono);color:var(--muted);white-space:nowrap}
+.cmp .ref{font:12.5px var(--mono);color:var(--muted);white-space:nowrap;margin-right:8px}
+.cmp .none{color:var(--muted);font-size:13.5px}
+@media (max-width:760px){.cmp{grid-template-columns:auto minmax(0,1fr)} .cmp .par{grid-column:2;border-top:0;padding-top:0} .cmp .par.empty{display:none}}
+ .ev h3 .tag{vertical-align:middle;font-family:var(--body)}</style></head><body>
 <main>
 <nav class="top"><a href="index.html">← Findings</a> <a href="methods.html">Methods</a> <a href="evidence-1.html">Undetermined fragments</a> <a href="evidence-2.html">Genre-labelled fragments</a> <a href="evidence-3.html">Other hits</a> <a href="evidence-4.html">SHT VIII and XI</a> <a href="evidence-5.html">British Library</a> <b>Through Chinese</b> <a href="evidence-7.html">St Petersburg</a> <a href="evidence-8.html">Read against a text</a> <a href="evidence-9.html">Second reading</a></nav>
-<header><div class="eyebrow">Central Asian Sanskrit fragments · evidence</div><h1>Found through Chinese</h1><p>Fragments with no secure Sanskrit match whose text survives in Chinese translation, most of them Sarvāstivāda Abhidharma lost in Sanskrit. The fragment's longest lines were put into classical Chinese with a local model and searched in the Taishō.</p>
-<p class="small">The search only proposes a place. The model's Chinese is a search aid, not a translation, and the passages it finds are shown as found: some are the place itself, some only a passage with the same terms. What each row rests on is the reading of the fragment against the text, given on each card under “Read against the text”; the status beside the heading follows from that reading. Seven of the fragments turned out to be identified already by others, which shows that the search finds the right texts; one (SHT 1736) does not agree with the text it led to and is listed by type of text only. Marked in the passages: the phrase used to locate them.</p></header>
+<header><div class="eyebrow">Central Asian Sanskrit fragments · evidence</div><h1>Found through Chinese</h1><p>Fragments with no secure Sanskrit match whose text survives in Chinese translation, most of them Sarvāstivāda Abhidharma lost in Sanskrit.</p>
+<p class="small">The fragment’s longest lines were put into classical Chinese by a language model and searched in the Taishō. That search only proposes a place; its output is not shown. Each card has the fragment as printed beside the passage of the Taishō at the place named, with the corresponding words marked on both sides, and under them the correspondences line by line: left the wording of the fragment, with side and line as in the catalogue, right the wording of the passage. The status beside the heading follows from this reading. Seven of the fragments turned out to be identified already by others; one (SHT 1736) does not agree with the text the search led to and is listed by type of text only. ( ) restored, .. an illegible akṣara, [ ] damaged.</p></header>
 <div class="toc"><a href="#sht-889">889</a><a href="#sht-1127">1127</a><a href="#sht-1161">1161</a><a href="#sht-1164">1164</a><a href="#sht-1176">1176</a><a href="#sht-1389">1389</a><a href="#sht-1404-1411">1404+1411</a><a href="#sht-1410">1410</a><a href="#sht-1433">1433</a><a href="#sht-1660">1660</a><a href="#sht-1670">1670</a><a href="#sht-1685">1685</a><a href="#sht-1686">1686</a><a href="#sht-1706">1706</a><a href="#sht-1732">1732</a><a href="#sht-1736">1736</a><a href="#sht-1746">1746</a><a href="#sht-1841">1841</a><a href="#sht-1854-1861">1854+1861</a><a href="#sht-1897">1897</a><a href="#sht-1958">1958</a><a href="#sht-2028">2028</a><a href="#sht-4216">4216</a><a href="#sht-4560">4560</a></div>
 <article class="ev" id="sht-889">
   <h3><span class="sht">SHT 889</span> · Śrāvakabhūmi type (瑜伽師地論, T 1579) <span class="tag">plausible</span></h3>
-  <div class="meta">SHT III. <a href="https://idp.bl.uk/collection/?term=SHT+889a">Images (IDP)</a>. IDP: Noch nicht bestimmt. Lists for the yogācāra who is an ordinary person or a learner: good friendship, purity of conduct, guarded senses. <a href="https://dharmamitra.org/nexus/db//zh/ZH_T30_1579_028/text?active_segment=ZH_T30_1579_028:0437b20_15">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> Chinese route: 3 of 4 lines.</p>
-  <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">tatra yo yogācārah prthagjanah śaikṣa
-rkaḥ kalyāṇamitratā śilapāriśuddhi
-guptadvāratā karmāntaprayuktatā
-paśyane punaḥ kiṃ sāmartha yāva</pre><pre class="frag">1. 於中若諸異生及有學瑜伽師。
-2. 親近善友尸羅清淨。
-3. 密護根門勤修事業。
-4. 復次見有何能乃至。</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T30_1579_028:0437b20_15</code> 想。
-於真所證起於證想。
-如是十法。
-<mark>於樂修學諸瑜伽師所應修學</mark>。
-初中後時恒常隨順無有違逆。
-是故名為隨順學法。
-壞瑜伽略有四種。
-何等為四。
-一者畢竟瑜伽壞。
-二者暫時瑜伽壞。
-三者退失所得瑜伽壞。
-四者邪行所作瑜伽壞。<br><br><code>ZH_T30_1579_029:0447a17_15</code> 
-謂諸異生由世間道離欲界欲。
-畢竟斷梵行者。
-謂諸聖者得不還果。
-復得最上阿羅漢果。
-第四苾芻復有五種。
-一乞匃苾芻。
-二自稱苾芻。
-三名想苾芻。
-四破壞煩惱苾芻。
-五白四羯磨受具足戒苾芻。
-<mark>第五精勤復有三種</mark>。</p></div>
-  </div>
+  <div class="meta">SHT III. <a href="https://idp.bl.uk/collection/?term=SHT+889a">Images (IDP)</a>. IDP: Noch nicht bestimmt. Lists for the yogācāra who is an ordinary person or a learner: good friendship, purity of conduct, guarded senses.</div>
+  <p class="fig">The search led to the Yogācārabhūmi (T 1579) by the terms of the lists; no passage of it has the fragment’s lines, so no comparison is shown. The row is under revision.</p>
+  <pre class="frag">1 /// (t)[i]vramohanā bahu[k]. + + + + + ///
+2 /// (gu)ptadvāratā karmāntaprayuktatā + + ///
+3 /// .. māyā paripanthakarāḥ aya + + ///
+4 /// rkaḥ kalyāṇamitrat[ā] śilapā[r]i[śu]d(dh)[i] ///
+6 /// tvā yogavihitam .ā + .ā[pa]ga[ta] + + ///
+7 /// + .[ya] ve .. ṇa + + + + .āṃ . . . + ///
+t /// + + [l]. + + [r]ma + + + + .. [l]. + ///
+u /// .ā iti ka[sy-ai]sa .. + + .. [ṇasya] .. ā + ///
+v /// [ta]tra yo yogācārah [p]r[th]agjanah śaikṣa .. ///
+w /// + ḥ ādi[ka](rma)[ka]ḥ tat-prathama .. + .. ///
+x /// paśyane punaḥ kiṃ sāmartha yāva .. + ///
+y /// (niru)pādiśeṣanirvanādhigamārtham .. + + ///
+z /// + .. cchindrakāriṇa sama[tha] . . . . . + + ///
+a /// [s]u[śarat]. n. kṣ. . . ///
+b /// .. [ha]prayuktatā .. ///
+c /// + . . . [ay]o . . . ///
+d /// + + ḥ sau[vacasy]. ///
+e /// + + bh[y]aḥ apra[m]ā + ///
+f /// + + + .[ā] i + + ///
+y /// + [ry]. + + ///
+z /// .. dhiga .. ///
+a /// + + + .. [dhara] + + ///
+b /// + + ś[ai]kṣa i + + ///
+c /// + .. t-prati tāvaṃ .. ///
+d /// + + [dhiga]tā . . . ///
+e /// (ni)[rupā]diśeṣanir[va] ///
+f /// śc .. [v]ayi[na] . e ///
+1 /// ṇa saṃ .. ///
+2 /// + [g]o .. + ///</pre>
 </article>
 <article class="ev" id="sht-1127">
   <h3><span class="sht">SHT 1127</span> · Saṃyuktāgama, the connected discourses on the faculties (雜阿含經, T 99, 183a–c) <span class="tag">already identified</span></h3>
-  <div class="meta">SHT V. <a href="https://idp.bl.uk/collection/?term=SHT+1127">Images (IDP)</a>. IDP: Sūtra-Fragment. “As the faculty of faith, so the faculty of energy …”; the origin and cessation of the faculty of faith (<i>yathā śraddhendriyam evaṃ vīryendriyam; śraddhendriyanirodham</i>; 如信根，如是精進根; 信根集、信根滅). <a href="https://dharmamitra.org/nexus/db//zh/ZH_T02_0099_026/text?active_segment=ZH_T02_0099_026:0183c06_2">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> SHT X, Ergänzungen: identified by J. Chung.</p>
+  <div class="meta">SHT V. <a href="https://idp.bl.uk/collection/?term=SHT+1127">Images (IDP)</a>. IDP: Sūtra-Fragment. “As the faculty of faith, so the faculty of energy …”; the origin and cessation of the faculty of faith (<i>yathā śraddhendriyam evaṃ vīryendriyam; śraddhendriyanirodham</i>; 如信根，如是精進根; 信根集、信根滅). Place: T 99, 183a1–24.</div>
   <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">yam\ yathā śraddhendriyaṁ evaṁ viryendriyaṁ
-yathā śraddhendriyaṁevaṁ vīryendriyaṁ
-yathā śraddhendriyaṁevaṁ vīryendriya
-śraddhendriyanirodhaṁ śraddhendriya</pre><pre class="frag">1. 如信根，精進根亦如是。
-2. 如信根，精進根亦如是。
-3. 如信根，精進根亦如是。
-4. 信根滅、信根……</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T02_0099_026:0183c06_2</code> 
-何等為五？
-信根、精進根、念根、定根、慧根。
-若聖弟子成就慧根者，能修信根，依離、依無欲、依滅、向於捨，是名信根成就，信根成就，即是慧根。
-<mark>如信根</mark>，<mark>如是精進根</mark>、念根、定根、慧根亦如是說。
-是故就此五根，慧根為其首，以攝持故。<br><br><code>ZH_T02_0099_026:0183a04_17</code> 婆羅門中，為出為離，心離顛倒，亦不得成阿耨多羅三藐三菩提。
-如信根，精進根、念根、定根、慧根亦如是說。
-「諸比丘！
-我於此<mark>信根正智如實觀察故</mark>，<mark>信根集</mark>、<mark>信根滅</mark>、<mark>信根滅</mark>道跡正智如實觀察故，我於諸天、魔、梵、沙門、婆羅門眾中，為出為離，心離顛倒，成阿耨多羅三藐三菩提。</p></div>
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + + + + [s]u draṣṭavya[m] pūrvavat=<mark>prajñe(nd)</mark>[<mark>r]i</mark> + + ///
+2 /// + + + .. <mark>ndriyaṁ smṛtindriyaṁ</mark> samā .. + ///
+3 /// + + + + .. <mark>pratipadam yathābhūtaṁ</mark> nā + + ///
+4 /// + + .. yā | <mark>mukto niḥśrto visamyuk[t]o</mark> vi ///
+5 /// + yam\* <mark>yathā śraddhendriyaṁ</mark> evaṁ (<mark>v)i(ry)e(ndriyaṁ</mark>) + ///
+6 /// (<mark>śra)ddhendriyanirodhaṁ śrad(dh)e(ndr)i(ya</mark>) + + + + + + ///
+1 /// .. sa devamānuṣ[ā]y(a) [b]u(d)[dh]. + + + + + + + ///
+2 /// (<mark>ya)thā śraddhendriyaṁ</mark>=evaṁ <mark>vīryendriya</mark> + + + + + ///
+3 /// + + .. yaṁ <mark>v=āstagamaṁ v=āsvādam v=ādīna</mark> + + ///
+4 /// + + + <mark>yathā śraddhendriyaṁ</mark>=evaṁ <mark>vīryendriyaṁ</mark> .. ///
+5 /// + + + + + ga <mark>yathābhūtaṁ=adhyajñā</mark> + + ///
+6 /// + + + + [<mark>p]</mark>(<mark>r)ajñendriyaṁ vācyam</mark> || <mark>śrāva[s]</mark>(<mark>ty)ām</mark> + ///</pre></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 99, 182c28–183a22</code> （六五〇）如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘……如上說。差別者：「諸比丘！若我於此信根、<mark>信根集、信根</mark><mark>滅、信根滅道跡不如實知者</mark>，我終不得於諸天、魔、梵、沙門、婆羅門中，<mark>為出為離，心</mark><mark>離顛倒</mark>，亦不得成阿耨多羅三藐三菩提。<mark>如信根，精進根、念根、定根、慧根</mark>亦如是說。「諸比丘！我於此信根正智如實觀察故，信根集、信根滅、信根滅道跡正智如實觀察故，我於諸天、魔、梵、沙門、婆羅門眾中，為出為離，心離顛倒，成阿耨多羅三藐三菩提。如信根，精進、念、定、慧根亦如是說。」佛說此經已，諸比丘聞佛所說，歡喜奉行。（六五一）如是我聞：一時，<mark>佛住舍衛國祇樹給</mark><mark>孤獨園</mark>。爾時，世尊告諸比丘……如上說。差別者：「諸比丘！我此<mark>信根集、信根沒、信根味、信</mark><mark>根患、信根離</mark>不如實知者，我不得於諸天、魔、梵、沙門、婆羅門眾中，為解脫，為出為離，心離顛倒，成阿耨多羅三藐三菩提。如是精進根、念根、定根、慧根亦如是說。「諸比丘！我於信根、信根集、信根沒、信根味、信根患、信根離<mark>如實知故</mark>，於諸天、魔、梵、沙門、婆羅門眾中，為解脫，為出為離，心離顛倒，得成阿耨多羅三藐三菩提。」佛說此經已，諸</p></div>
   </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording) · the passage</div>
+<div class="ln">A2</div><div class="frag">(vīrye)ndriyaṁ smṛtindriyaṁ samā(dhīndriyaṁ)</div><div class="lib par">精進根、念根、定根、慧根</div>
+<div class="ln">A3</div><div class="frag">pratipadam yathābhūtaṁ nā(dhyajñāsiṣam)</div><div class="lib par">信根滅道跡不如實知者</div>
+<div class="ln">A4</div><div class="frag">mukto niḥśrto visamyukto</div><div class="lib par">為出為離，心離顛倒</div>
+<div class="ln">A5</div><div class="frag">yathā śraddhendriyaṁ evaṁ viryendriyaṁ</div><div class="lib par">如信根，精進根</div>
+<div class="ln">A6</div><div class="frag">(śra)ddhendriyanirodhaṁ</div><div class="lib par">信根集、信根滅</div>
+<div class="ln">B3</div><div class="frag">(samuda)yaṁ vāstagamaṁ vāsvādam vādīna(vaṁ)</div><div class="lib par">信根集、信根沒、信根味、信根患、信根離</div>
+<div class="ln">B5</div><div class="frag">yathābhūtam adhyajñā(siṣam)</div><div class="lib par">如實知故</div>
+<div class="ln">B6</div><div class="frag">prajñendriyaṁ vācyam || śrāvastyām</div><div class="lib par">佛住舍衛國祇樹給孤獨園</div>
+  </div>
+  <p class="fig">SHT X, Ergänzungen: identified by J. Chung.</p>
 </article>
 <article class="ev" id="sht-1161">
   <h3><span class="sht">SHT 1161</span> · Saṃyuktāgama: Śakra&#x27;s verse “badly spoken” (雜阿含經, T 99, 296a; AN 3.37) <span class="tag">already identified</span></h3>
-  <div class="meta">SHT V. <a href="https://idp.bl.uk/collection/?term=SHT+1161%2F1">Images (IDP)</a>. IDP: Sūtra-Fragment. Śakra's verse on keeping the fast is badly spoken because Śakra is not free of passion, hatred and delusion; spoken by an arhat monk it would be well spoken (<i>devendreṇa gāthā durbhāṣitā … sa hi bhikṣur vigatarāgo</i>). <a href="https://dharmamitra.org/nexus/db//zh/ZH_T02_0099_040/text?active_segment=ZH_T02_0099_040:0296a11_13">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> SHT V: Saṃyuktāgama 1117 (≈ AN 3.37), Waldschmidt; Enomoto 1994 also lists SĀ 1325.</p>
+  <div class="meta">SHT V. <a href="https://idp.bl.uk/collection/?term=SHT+1161%2F1">Images (IDP)</a>. IDP: Sūtra-Fragment. Śakra's verse on keeping the fast is badly spoken because Śakra is not free of passion, hatred and delusion; spoken by an arhat monk it would be well spoken (<i>devendreṇa gāthā durbhāṣitā … sa hi bhikṣur vigatarāgo</i>). Place: T 99, 296a5–22.</div>
   <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">sa hi śakro devendrah sarāgah sadveśah samohaḥ aparimukto jātiḥ ja-
-devendrena gāthā durbhāsitā na subhāsitāḥ durgitā na sugitā ya e
-tatkasmāddhetoh sa hi bhiksuh vigatarāgo vigatadveso vigatamohah
-yastu sa bhiksuḥ syādarhā ksiñāsraḥ tṛta krtya kr̥takaraniyah</pre><pre class="frag">1. 彼帝釋天主，實有貪欲、瞋恚、愚癡，未得解脫生老病死憂悲苦惱。
-2. 帝釋天主所說偈頌，非善宣說亦非妙語，乃是惡說而非美言，所謂：
-3. 何以故？彼比丘已離貪欲、瞋恚、愚癡，得解脫生老病死憂悲苦惱。
-4. 若有比丘是阿羅漢，漏盡無餘，所作已辦，梵行已立。</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T02_0099_040:0296a11_13</code> 變之月，　　受持八支齋。
-如我所修行，　　彼亦如是修。
-』「<mark>此非善說</mark>。
-<mark>所以者何</mark>？
-<mark>彼天帝釋自有貪</mark>、恚、癡患，不脫生、老、病、死、憂、悲、惱、苦故。
-「若阿羅漢比丘！
-諸漏已盡，所作已作，離諸重擔，斷諸有結，心善解脫，說此偈言：</p></div>
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// (<mark>pa)</mark>[<mark>kša]sy=eh=āṣṭamīm </mark>[<mark>ta]thā</mark> | <mark>prāti[hār]</mark>(<mark>i)</mark>[<mark>ka]pak[s]aṁ</mark> [ca] po[s]a + + + + +
+2 /// + <mark>devendrena gāthā durbhāsitā</mark> na <mark>subhāsitāḥ</mark> durgitā na sugitā ya [e] + +
+3 /// + [sa] hi <mark>śak[r]o devendrah sarāgah sadveśah sam(o)haḥ aparimukto</mark> jātiḥ ja-
+4 /// + [ya]s=[tu] sa <mark>bhik[s]</mark>(<mark>u)ḥ</mark> syā[d=a]rhā <mark>k[s]iñāsraḥ </mark>t<mark>ṛta krtya kr̥takara[n]iyah</mark>
+1 /// + + <mark>suvimuktacittāḥ ten=eyam gāthā subhāsitā</mark> syān=na <mark>durbhāsitā</mark> | sugitā
+2 /// (ta)t=<mark>kasmād=dhetoh</mark> sa hi <mark>bhiksu[h]</mark> <mark>vigatarāgo vigatadv[e]s[o]</mark> <mark>vigatamo[h]</mark>(<mark>ah</mark>)
+3 /// (<mark>o)pāyāsebhya[h]</mark> <mark>parimukto </mark>[<mark>duhkhā]t</mark>=iti <mark>vadāmi</mark> | na sā [<mark>t]e[n]</mark>=<mark>e[ya]ṁ</mark> + +
+4 /// (pa)ñcadaśim pūrvavat\* <mark>gāthā</mark> . . . mah yā[va](t\*) + + + + + + + + + +</pre></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 99, 296a04–a23</code> 阿修羅眾減，諸天眾增廣。』「時，天帝釋知諸天眾皆歡喜已。即說偈言：「『<mark>若人月八日，十四十五日</mark>，<mark>及神變之月</mark>，受持八支齋。如我所修行，彼亦如是修。』」爾時，世尊告諸比丘：「彼天帝釋所說偈言：「『若人月八日，十四十五日，及神變之月，受持八支齋。如我所修行，彼亦如是修。』「<mark>此非善說</mark>。所以者何？<mark>彼天帝釋自有貪、恚、癡</mark><mark>患，不脫生、老、病、死</mark>、憂、悲、惱、苦故。「<mark>若阿羅漢</mark><mark>比丘！諸漏已盡，所作已作</mark>，離諸重擔，斷諸有結，<mark>心善解脫</mark>，說此偈言：「『若人月八日，十四十五日，及神變之月，受持八支齋。如我所修行，彼亦如是修。』「<mark>如是說者，則為善說。所以者何？阿羅漢比</mark><mark>丘離貪、恚、癡，已脫生、老、病、死、憂、悲、惱、苦</mark>，是故此偈則為善說。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p></div>
   </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording) · the passage</div>
+<div class="ln">A1</div><div class="frag">(pa)kṣasyehāṣṭamīṁ tathā | prātihārikapakṣaṁ ca</div><div class="lib par">若人月八日，十四十五日，及神變之月</div>
+<div class="ln">A2</div><div class="frag">devendrena gāthā durbhāsitā na subhāsitāḥ</div><div class="lib par">此非善說</div>
+<div class="ln">A3</div><div class="frag">sa hi śakro devendrah sarāgah sadveśah samohaḥ aparimukto jāti-</div><div class="lib par">彼天帝釋自有貪、恚、癡患，不脫生、老、病、死</div>
+<div class="ln">A4</div><div class="frag">sa bhikṣuḥ syād arhā kṣīṇāsraḥ kṛtakṛtya kṛtakaraṇīyah</div><div class="lib par">若阿羅漢比丘！諸漏已盡，所作已作</div>
+<div class="ln">B1</div><div class="frag">suvimuktacittāḥ teneyam gāthā subhāsitā syān na durbhāsitā</div><div class="lib par">心善解脫 … 如是說者，則為善說</div>
+<div class="ln">B2</div><div class="frag">tat kasmād dhetoh sa hi bhikṣuh vigatarāgo vigatadveṣo vigatamohah</div><div class="lib par">所以者何？阿羅漢比丘離貪、恚、癡</div>
+<div class="ln">B3</div><div class="frag">(o)pāyāsebhyah parimukto duhkhāt iti vadāmi</div><div class="lib par">已脫生、老、病、死、憂、悲、惱、苦</div>
+  </div>
+  <p class="fig">SHT V: Saṃyuktāgama 1117 (≈ AN 3.37), Waldschmidt; Enomoto 1994 also lists SĀ 1325.</p>
 </article>
 <article class="ev" id="sht-1164">
   <h3><span class="sht">SHT 1164</span> · Saṃyuktāgama 355 and 356 (雜阿含經, T 99, 99c) <span class="tag">identified</span></h3>
-  <div class="meta">SHT V. <a href="https://idp.bl.uk/collection/?term=SHT+1164">Images (IDP)</a>. IDP: Sūtra-Fragment. Knowing ageing-and-death, its origin, its cessation and the path, down to the formations; then the forty-four cases of knowledge (<i>catuścatvāriṃśad</i>). <a href="https://dharmamitra.org/nexus/db//zh/ZH_T02_0099_014/text?active_segment=ZH_T02_0099_014:0099c13_7">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> Two sūtras in order. One side: <i>jarāmaraṇasamudayo vedi(tavyaḥ)</i> = 老死集覺知; <i>(ja)rāmaraṇanirodha</i> = 老死滅. The other: <i>(saṃs)kāranirodho ve(ditavyaḥ)</i> = 行滅覺知; <i>(ār)yāṣṭāṅgo mārgo</i> = 八聖道是行滅道跡, the end of 355; <i>(jñānava)stu catuścatvāriṃśad vo</i> = 有四十四種智, the opening of 356. So the side printed second is the recto. Not compared: the Sanskrit Nidānasaṃyukta (Tripāṭhī 1962). No addendum in SHT VII–XI names a text; SHT XII and XIII checked by K. Kano. Found by translating the fragment into Chinese.</p>
+  <div class="meta">SHT V. <a href="https://idp.bl.uk/collection/?term=SHT+1164">Images (IDP)</a>. IDP: Sūtra-Fragment. Knowing ageing-and-death, its origin, its cessation and the path, down to the formations; then the forty-four cases of knowledge (<i>catuścatvāriṃśad</i>). Place: T 99, 99c5–26.</div>
   <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">jñātaṃ jarāmaraṇasamudayo
-jarāmaraṇasamudayo vedi
-stu catuṣcatvārimṣadvo
-idaṃ jarāmaraṇaṃ evaṃ</pre><pre class="frag">1. 已知老死集，
-2. 已知老死集，
-3. 四十四億人，
-4. 此是老死法。</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T02_0099_014:0099c13_7</code> 道跡，如是老死滅道跡覺知，乃至云何行覺知？
-謂三行，身行、口行、意行，如是行覺知。
-云何行集覺知？
-謂無明集是行集，如是行集覺知。
-云何行滅覺知？
-無明滅是行滅，如是行滅覺知。
-云何<mark>行滅道跡覺知</mark>？
-謂八聖道是行滅道跡，如是<mark>行滅道跡覺知</mark>。<br><br><code>ZH_T02_0099_014:0099c19_12</code> 356（三五六）如是我聞：
-一時，佛住舍衛國祇樹給孤獨園。
-爾時，世尊告諸比丘：
-「<mark>有四十四種智</mark>。
-諦聽，善思，當為汝說。
-何等為四十四種智？
-謂老死智、老死集智、老死滅智、老死滅道跡智。
-如是生、有、取、愛、受、觸、六入處、名色、識、行智，行集智、行滅智、行滅道跡智，是名四十四種智。</p></div>
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">v /// + + + + + + + + .. . ///
+w /// + + + + + (<mark>saṃs)k(ā)ranīrodho</mark> ve ///
+x /// + + + + (<mark>ār)</mark>[<mark>y]āṣṭāṅgo mārgo</mark> yā ///
+y /// + + stu <mark>catuṣcatvārimṣad</mark>=vo [y]. ///
+z /// (<mark>j)ñ(ā)taṃ jarāmaraṇasamu(dayo</mark>) + ///
+1 /// [i]daṃ <mark>jarāmaraṇaṃ</mark> evaṃ + + + ///
+2 /// (<mark>jar)āmaraṇasamudayo</mark> ve[d]i ///
+3 /// + + + (<mark>ja)rāmaraṇanīrodha</mark> ///
+4 /// + + + + + <mark>jarāmara[n]a</mark> ///
+5 /// + + + + + + + + .. ā .. ///</pre></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 99, 99c06–c24</code> 覺知老死集、老死滅、老死滅道跡。如是，乃至當覺知行、行集、行滅、行滅道跡。「云何當覺知老死？覺知緣生故有老死，<mark>如是老死覺</mark><mark>知</mark>。云何老死集？生集是老死集，<mark>如是老死集</mark><mark>覺知</mark>。云何老死滅覺知？謂生滅是老死滅，<mark>如</mark><mark>是老死滅覺知</mark>。云何老死滅道跡覺知？謂八聖道是老死滅道跡，如是老死滅道跡覺知。乃至云何行覺知？謂三行，身行、口行、意行，如是行覺知。云何行集覺知？謂無明集是行集，如是行集覺知。云何行滅覺知？無明滅是行滅，<mark>如是行滅覺知</mark>。云何行滅道跡覺知？謂<mark>八</mark><mark>聖道是行滅道跡</mark>，如是行滅道跡覺知。」佛說是經已，諸比丘聞佛所說，歡喜奉行。（三五六）如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「<mark>有四十四種</mark><mark>智</mark>。諦聽，善思，當為汝說。何等為四十四種智？謂<mark>老死智、老死集智</mark>、老死滅智、老死滅道跡智。如是生、有、取、愛、受、觸、六入處、名色、識、行智，行集智、行滅智、行滅道跡智，是名四十</p></div>
   </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording) · the passage</div>
+<div class="ln">1</div><div class="frag">idaṁ jarāmaraṇaṁ evaṁ</div><div class="lib par">如是老死覺知</div>
+<div class="ln">2</div><div class="frag">(jar)āmaraṇasamudayo vedi(tavyaḥ)</div><div class="lib par">如是老死集覺知</div>
+<div class="ln">3</div><div class="frag">(ja)rāmaraṇanīrodha</div><div class="lib par">如是老死滅覺知</div>
+<div class="ln">w</div><div class="frag">(saṁs)kāranīrodho ve(ditavyaḥ)</div><div class="lib par">如是行滅覺知</div>
+<div class="ln">x</div><div class="frag">(ār)yāṣṭāṅgo mārgo</div><div class="lib par">八聖道是行滅道跡</div>
+<div class="ln">y</div><div class="frag">(jñānava)stu catuṣcatvārimṣad vo</div><div class="lib par">有四十四種智</div>
+<div class="ln">z</div><div class="frag">(j)ñātaṁ jarāmaraṇasamu(dayo)</div><div class="lib par">老死智、老死集智</div>
+  </div>
+  <p class="fig">Two sūtras in order. One side: <i>jarāmaraṇasamudayo vedi(tavyaḥ)</i> = 老死集覺知; <i>(ja)rāmaraṇanirodha</i> = 老死滅. The other: <i>(saṃs)kāranirodho ve(ditavyaḥ)</i> = 行滅覺知; <i>(ār)yāṣṭāṅgo mārgo</i> = 八聖道是行滅道跡, the end of 355; <i>(jñānava)stu catuścatvāriṃśad vo</i> = 有四十四種智, the opening of 356. So the side printed second is the recto. Not compared: the Sanskrit Nidānasaṃyukta (Tripāṭhī 1962). No addendum in SHT VII–XI names a text; SHT XII and XIII checked by K. Kano. Found by translating the fragment into Chinese.</p>
 </article>
 <article class="ev" id="sht-1176">
   <h3><span class="sht">SHT 1176</span> · Jñānaprasthāna, the section on knowledge (阿毘達磨發智論, T 1544, 963c–964a) <span class="tag">plausible</span></h3>
-  <div class="meta">SHT V. <a href="https://idp.bl.uk/collection/?term=SHT+1176">Images (IDP)</a>. IDP: Abhidharma-Text. Which of the ten knowledges know each item: “… known by these knowledges, except the knowledge of cessation and of the path” (<i>nirodhajñānaṃ mārgajñānaṃ ca sthāpayitvā</i>; 除滅、道智), including the cravings born of contact (<i>sparśajā tṛṣṇā</i>; 觸所生愛身). Also in the older translation, T 1543, 830a. The items of side A come as one abridged run at T 1544, 964a3–7: the cravings born of contact, “the last four latent defilements” (<i>mānānuśaya avidyānuśaya dṛṣṭyanuśaya</i> …; 後四隨眠), then the fetters of conceit, ignorance, clinging to views and doubt (<i>mānāvidyādṛṣṭiparāmarśavicikitsā</i>; 慢、無明、見取、疑結), each “likewise” (K. Kano). The Prakaraṇapāda has the same exclusion formulas (T 1542, 727c–733a) but adds to every item the consciousnesses that know it and the latent defilements that grow in it, of which the fragment has nothing. Line A3 (<i>samudayajñānaṃ nirodhajñānaṃ mārgajñānaṃ ca sthāpayitvā</i>) has no counterpart at this place of the Chinese: open. <a href="https://dharmamitra.org/nexus/db//zh/ZH_T26_1544_009/text?active_segment=ZH_T26_1544_009:0964a03_8">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> Chinese route. Side A has the abridged run of T 1544, 964a3–7 in order (the cravings born of contact, the last four latent defilements, the fetters of conceit, ignorance, clinging to views and doubt; K. Kano). The Prakaraṇapāda has the same formulas (T 1542, 727c–733a; SHT VIII compares 1176 with VII 1697, Prakaraṇapāda ch. 6) but adds the consciousnesses and latent defilements for every item, which the fragment lacks. Line A3 is not at this place of the Chinese: open.</p>
+  <div class="meta">SHT V. <a href="https://idp.bl.uk/collection/?term=SHT+1176">Images (IDP)</a>. IDP: Abhidharma-Text. Which of the ten knowledges know each item: “… known by these knowledges, except the knowledge of cessation and of the path” (<i>nirodhajñānaṃ mārgajñānaṃ ca sthāpayitvā</i>; 除滅、道智), including the cravings born of contact (<i>sparśajā tṛṣṇā</i>; 觸所生愛身). Also in the older translation, T 1543, 830a. The items of side A come as one abridged run at T 1544, 964a3–7: the cravings born of contact, “the last four latent defilements” (<i>mānānuśaya avidyānuśaya dṛṣṭyanuśaya</i> …; 後四隨眠), then the fetters of conceit, ignorance, clinging to views and doubt (<i>mānāvidyādṛṣṭiparāmarśavicikitsā</i>; 慢、無明、見取、疑結), each “likewise” (K. Kano). The Prakaraṇapāda has the same exclusion formulas (T 1542, 727c–733a) but adds to every item the consciousnesses that know it and the latent defilements that grow in it, of which the fragment has nothing. Line A3 (<i>samudayajñānaṃ nirodhajñānaṃ mārgajñānaṃ ca sthāpayitvā</i>) has no counterpart at this place of the Chinese: open. Place: T 1544, 964a3–11.</div>
   <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">samudajajñānam nirodhajñānam mārgajñānaṃ ca sthāpayitvā
-dharmajñānam nirodhajñānam mārgajñānaṃ ca sthāpayitvā
-sparśajā trśnā apyebhirjñānairjñeyā nirodhajñānam
-nirodhajñānam mārgajñānaṃ ca sthāpayitvā</pre><pre class="frag">1. 除集智、滅智及道智。
-2. 除法智、滅智及道智。
-3. 觸所生愛，亦以此等諸智所知；除滅智。
-4. 除滅智及道智。</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T26_1544_009:0964a03_8</code> 、苦、集、滅智。
-類智——六智知。
-除法、苦、集、滅智。
-三結——<mark>八智知</mark>。
-除滅、道智。
-無明漏，見、無明瀑流、軛，見、戒禁取，後二身繫，貪、慢結，後三順下分結，五見，眼、耳、身、意觸所生愛身，後四隨眠，愛、慢、無明、見取、疑結——亦爾。<br><br><code>ZH_T26_1544_009:0964a03_8</code> 、苦、集、滅智。
-類智——六智知。
-除法、苦、集、滅智。
-三結——八智知。
-除滅、道智。
-無明漏，見、無明瀑流、軛，見、戒禁取，後二身繫，貪、慢結，後三順下分結，五見，眼、耳、身、意<mark>觸所生愛身</mark>，<mark>後四隨眠</mark>，愛、慢、無明、見取、疑結——亦爾。<br><br><code>ZH_T26_1544_009:0963c12_8</code> 處——亦爾。
-眼、耳、身、識界——<mark>八智知</mark>。
-除滅、道智。
-後四取蘊、識界、有漏法、無記、見修所斷法——亦爾。
-鼻、舌識界——七智知。
-除類、滅、道智。
-不善、欲界繫法——亦爾。
-意界、意識界——九智知。<br><br><code>ZH_T26_1543_012:0830a29_4</code> 智、盡智、道智。
-餘殘八智知，除盡智、道智。
-下分中貪欲、瞋恚七智知，除未知智、盡智、道智。
-餘殘及五見八智知，除盡智、道智。
-<mark>愛身中鼻舌更愛七智知</mark>，除未知智、盡智、道智。
-餘殘八智知，除盡智、道智。
-使中貪欲使、瞋恚使七智知，除未知智、盡智、道智。</p></div>
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// ++++++++ ++++++
+2 /// (<mark>s)</mark>[<mark>p]</mark>(<mark>a)rśajā trśnā</mark> a[py=<mark>e]</mark>(<mark>bhi)r=jñānair=jñ[e]</mark>(<mark>yā</mark> ) [<mark>nirodhajñ]</mark>(<mark>ā)</mark>[<mark>na]</mark>(<mark>m</mark>) + ///
+3 /// (sa)[mudaj<mark>ajñānam nirodhajñānam mārgajñ[ā]naṃ</mark> ca [<mark>sthā]payi[tv]</mark>(<mark>ā</mark>) ///
+4 /// + .. <mark>mānānusāya avidyānusā drśtyanusāya</mark> ///
+5 /// + + <mark>mā[nā]vidyādrśtiparāmarśa[v]</mark>(<mark>i)cikit(s)ā</mark> + + ///
+1 /// + + [py]=(<mark>e)bhir=jñānair=jñeyāni</mark> | anvaj<mark>ajñāna(m)</mark> <mark>nir[o]dha(j)</mark>[<mark>ñ]</mark>(<mark>ānaṃ</mark>) ///
+2 /// (p)[y]=(<mark>e)bhir=jñānair=jñeyā</mark> | anvaj<mark>ajñānam nirodhajñā[na]m</mark> + ///
+3 /// [<mark>dha]rmajñānam nirodhajñānam mārgajñā(naṃ</mark>) ca <mark>sthāpayi[tv]</mark>(<mark>ā</mark>) + ///
+4 /// (<mark>nir)</mark>[<mark>o]dhajñāna[m]</mark> <mark>mā[rga]</mark>(<mark>jñā)naṃ</mark> ca <mark>sthā[pay]</mark>(<mark>i)tvā</mark> || . . . + # ///
+5 /// ++++++++ <mark>jñā(na)ṃ</mark> ++++++ ///</pre></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 1544, 964a04–a13</code> 結——八智知。除滅、道智。無明漏，見、無明瀑流、軛，見、戒禁取，後二身繫，貪、慢結，後三順下分結，五見，眼、耳、身、意<mark>觸所生愛身，後四隨眠，愛、慢</mark>、<mark>無明、見取、疑結</mark>——亦爾。三不善根——<mark>七智知。除類</mark>、<mark>滅、道智</mark>。欲漏、瀑流、軛、取，前二身繫，五蓋，瞋、嫉、慳結，前二順下分結。鼻舌觸所生愛身，欲貪、瞋恚隨眠，恚、嫉、慳結——亦爾。有漏——<mark>七智知。除法</mark>、<mark>滅、道智</mark>。有瀑流、軛，我語取，除無色貪餘四順上分結，有貪隨眠，亦爾。無色貪——六智知。除法、他心、滅、道智。欲界三十六隨眠——七智知。除</p></div>
   </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording) · the passage</div>
+<div class="ln">A2</div><div class="frag">(s)parśajā tṛśnā apy ebhir jñānair jñeyā | nirodhajñānam</div><div class="lib par">觸所生愛身</div>
+<div class="ln">A4</div><div class="frag">mānānusāya avidyānusā(ya) dṛśtyanusāya</div><div class="lib par">後四隨眠</div>
+<div class="ln">A5</div><div class="frag">mānāvidyādṛśtiparāmarśavicikitsā</div><div class="lib par">愛、慢、無明、見取、疑結</div>
+<div class="ln">B1</div><div class="frag">(a)py ebhir jñānair jñeyāni | anvayajñānam nirodha(jñānam)</div><div class="lib par">七智知。除類、滅、道智</div>
+<div class="ln">B3</div><div class="frag">dharmajñānam nirodhajñānam mārgajñānaṁ ca sthāpayitvā</div><div class="lib par">七智知。除法、滅、道智</div>
+  </div>
+  <p class="fig">Chinese route. Side A has the abridged run of T 1544, 964a3–7 in order (the cravings born of contact, the last four latent defilements, the fetters of conceit, ignorance, clinging to views and doubt; K. Kano). The Prakaraṇapāda has the same formulas (T 1542, 727c–733a; SHT VIII compares 1176 with VII 1697, Prakaraṇapāda ch. 6) but adds the consciousnesses and latent defilements for every item, which the fragment lacks. Line A3 is not at this place of the Chinese: open.</p>
 </article>
 <article class="ev" id="sht-1389">
   <h3><span class="sht">SHT 1389</span> · Jñānaprasthāna (阿毘達磨發智論, T 1544, 927c) <span class="tag">already identified</span></h3>
-  <div class="meta">SHT VI. <a href="https://idp.bl.uk/collection/?term=SHT+1389">Images (IDP)</a>. IDP: Noch nicht bestimmt. Whether one can lie deliberately with full awareness (<i>saṃprajānan mṛṣāvādaṃ bhāṣate</i>; 有正知而妄語耶 … 無有正知而妄語). <a href="https://dharmamitra.org/nexus/db//zh/ZH_T26_1544_002/text?active_segment=ZH_T26_1544_002:0927c07_18">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> Chinese route; SHT XII, Ergänzungen p. 470: Jñānaprasthāna, T 1543, 782b–c / T 1544, 927b–c (J. Chung), per K. Kano’s check of SHT XII (2017) and XIII (2026).</p>
+  <div class="meta">SHT VI. <a href="https://idp.bl.uk/collection/?term=SHT+1389">Images (IDP)</a>. IDP: Noch nicht bestimmt. Whether one can lie deliberately with full awareness (<i>saṃprajānan mṛṣāvādaṃ bhāṣate</i>; 有正知而妄語耶 … 無有正知而妄語). Place: T 1544, 927b27–c16.</div>
   <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">saṁprajānaṁ mrśāvādaṁ bhāṣate sarvāsa
-prajānaṁ mrśāvādaṁ bhāṣate sa
-samprajānaṁ mrśāvādaṁ bhāṣate
-mprajānaṁ mrśāvādo nāsti ca</pre><pre class="frag">1. 於一切處，正知而說妄語。
-2. 正知而說妄語，彼（人）……
-3. 正知而說妄語。
-4. ……正知而無妄語。</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T26_1544_002:0927c07_18</code> 皆不正知相應耶？
-答：
-如是。
-汝何所欲？
-諸有正知而妄語者，皆無明趣，無明所纏，失念不正知故而妄語耶？
-答：
-如是。
-又！
-何所欲？
-無「有正知而妄語」耶？
-答：
-不爾。
-應聽我說：
-若言：
-「<mark>一切無明皆不正知相應</mark>。<br><br><code>ZH_T26_1544_002:0927c01_12</code> 。
-應聽我語。
-若言：
-「<mark>不正知是非理所引慧</mark>。
-諸有正知而妄語，彼皆失念不正知故而妄語」者；
-則應說：
-「無有正知而妄語」。
-若不說：
-「無有正知而妄語」者；
-則不應言：
-「<mark>不正知是非理所引慧</mark>；
-諸有正知而妄語，彼皆失念不正知故而妄語。</p></div>
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + .. <mark>prajā(n)am</mark> + [<mark>pra]jānaṁ mrśāvādaṁ bhāṣate</mark> sa ///
+2 /// [<mark>bhā]ṣate</mark> tu .. + .. | kiñ=ca <mark>punar=icchasi sampra</mark> ///
+3 /// + [<mark>saṁ]pra[jāna]ṁ mrśāvādaṁ bhāṣate sarvā</mark>sa + ///
+4 /// + + .. m .. <mark>m[pra]jānaṁ mrśāvādo n=āsti</mark> ca + ///
+5 /// + + + [<mark>sa]</mark>(<mark>m)pra[jāna]ṁ m[r]śāvādaṁ bhāṣa[te</mark>] + ///</pre></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 1544, 927b26–c14</code> 云何無明？答：三界無智。云何不正知？答：非理所引慧。汝說「不正知是非理所引慧」耶？答：如是。汝何所欲？<mark>諸有正知而妄語者</mark>，彼皆失念、不正知故而妄語耶？答：如是。又！<mark>何所欲？無「有</mark><mark>正知而妄語」耶</mark>？答：不爾。應聽我語。若言：「不正知是非理所引慧。諸有正知而妄語，彼皆失念不正知故而妄語」者；則應說：「無有正知 <span class="cut">…</span> 明趣，無明所纏，失念不正知故而妄語耶？答：如是。又！何所欲？無「有正知而妄語」耶？答：不爾。應聽我說：若言：「一切無明皆不正知相應。<mark>諸</mark><mark>有正知而妄語，皆無明趣</mark>，無明所纏，失念、不正知故而妄語」者；則應說：「無有正知而妄語。」若不說：「無有正知而妄語者」；則不應言：「一切</p></div>
   </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording) · the passage</div>
+<div class="ln">1</div><div class="frag">prajānaṁ mṛśāvādaṁ bhāṣate</div><div class="lib par">諸有正知而妄語者</div>
+<div class="ln">2</div><div class="frag">kiñ ca punar icchasi saṁpra(jānaṁ)</div><div class="lib par">何所欲？無「有正知而妄語」耶</div>
+<div class="ln">3</div><div class="frag">saṁprajānaṁ mṛśāvādaṁ bhāṣate sarvā</div><div class="lib par">諸有正知而妄語，皆無明趣</div>
+<div class="ln">4</div><div class="frag">saṁprajānaṁ mṛśāvādo nāsti</div><div class="lib par">無有正知而妄語</div>
+  </div>
+  <p class="fig">Chinese route; SHT XII, Ergänzungen p. 470: Jñānaprasthāna, T 1543, 782b–c / T 1544, 927b–c (J. Chung), per K. Kano’s check of SHT XII (2017) and XIII (2026).</p>
 </article>
 <article class="ev" id="sht-1404-1411">
   <h3><span class="sht">SHT 1404+1411</span> · Saṃyuktāgama: the monks ask Ānanda to explain a brief saying on “the world” (雜阿含經, T 99, 56c; SN 35.116) <span class="tag">already identified</span></h3>
-  <div class="meta">SHT VI. <a href="https://idp.bl.uk/collection/?term=SHT+1404">Images (IDP)</a>. IDP: Sūtra-Fragment. The monks cannot understand what the Buddha said in brief and turn to Ānanda (<i>ko nv asmākaṃ pratibalaḥ … ayam āyuṣmān Ānandaḥ</i>); the eye … mind as “the world”. <a href="https://dharmamitra.org/nexus/db//zh/ZH_T02_0099_008/text?active_segment=ZH_T02_0099_008:0053b21_3">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> SHT VI: SĀ 234, Wille; Enomoto 1994 also lists SĀ 1307.</p>
+  <div class="meta">SHT VI. <a href="https://idp.bl.uk/collection/?term=SHT+1404">Images (IDP)</a>. IDP: Sūtra-Fragment. The monks cannot understand what the Buddha said in brief and turn to Ānanda (<i>ko nv asmākaṃ pratibalaḥ … ayam āyuṣmān Ānandaḥ</i>); the eye … mind as “the world”. Place: T 99, 56c14–57a4.</div>
   <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">O sya bhagavatā samkṣiptena bhāṣitasyaavibhaktasya vistareṇārthamājānīmāh athja ko nvasmākam pratibalaḥ sya
-Otasya avibhaktasya vistareṇārthaṁ vibhaktuṁ atha saṁbahulānāṁ bhikṣūnāṁetadabhavat\ ayam āyuṣmānāna
-loko loka iti saṁkhyāṁ gacchati śrotraṁ ghrāṇaṁ jihvā kāya manasaṁ lokasya lokasaṁjñā bhavati lo
-ta loko loka iti saṁkhyāṁ gacchati yata āryaśravakaḥ saṁnāṁ sparśāyatanānāṁ samudayaṁ cā</pre><pre class="frag">1. 世尊所說略義，未廣分別。我等云何能知？誰有堪能，為我開演？
-2. 於此未廣分別之義，欲令分別。時諸比丘作如是念：「此具壽阿那律陀……」
-3. ……名為世間。耳、鼻、舌、身、意亦復如是，皆名世間。於此世間想中，生起種種……
-4. ……名為世間。若聖弟子能知六觸處集、滅、味、患、離……</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T02_0099_008:0053b21_3</code> 猶故不解，今此眾中，誰有慧力，能為我等於世尊略說法中廣為我等演說其義？
-」復作是念：
-「唯有尊者阿難，常侍世尊，常為大師之所讚歎，聰慧梵行。
-<mark>唯有尊者阿難堪能</mark>為我等於世尊略說法中演說其義，我等今日皆共往詣尊者阿難所，問其要義，如阿難所說，悉當奉持。<br><br><code>ZH_T02_0099_009:0056c29_16</code> 世間言辭、世間語說，此等皆入世間數。
-諸尊！
-<mark>謂眼是世間</mark>、<mark>世間名</mark>、世間覺、世間言辭、世間語說，是等悉入世間數。
-耳、鼻、舌、身、意亦復如是。
-多聞聖弟子於六入處集、滅、味、患、離如實知，是名聖弟子到世界邊、知世間、世間所重、度世間。</p></div>
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + [t]. .. <mark>bhikṣū[n]āṁ</mark> [acira](prakṛan<mark>tasya</mark>) + + + .. [etad=<mark>abha]</mark>(<mark>vat</mark>\*) <mark>ih=āsmākam bhagavāṁ samkṣipten=oddeśam=uddiṣya avibhajya</mark>
+2 /// (O)raṁ <mark>prāviśat=pratisaṁla[ya]</mark>(<mark>nā)</mark>[<mark>y]a</mark> l. <mark>n=ā[haṁ]</mark> <mark>gama[n]e[na]</mark> <mark>lo[kasya]</mark>=<mark>āṁtama</mark>=<mark>anuprāptavyaṁ va[d]āmi</mark> pūrvavad=yāvat=<mark>pratisaṁla</mark>
+3 /// O sya <mark>bhagavat[ā]</mark> <mark>sam[kṣipt]</mark>(<mark>e)</mark>[<mark>na bhāṣi]tasya=avibhaktasya v[i]stareṇ=ārtham=ājānīmāh</mark> a[th]ja ko nv=<mark>asmākam pratibalaḥ</mark> sya
+4 /// (O)<mark>tasya=avibhaktas[ya</mark>] (<mark>v)</mark>[<mark>i]stareṇ=</mark>[<mark>ā]rthaṁ vibhakt</mark>uṁ atha [<mark>saṁbahu]lānāṁ bhikṣūnāṁ</mark>=eta[d=<mark>a]bhavat</mark>\* <mark>a</mark>yam=<mark>āyuṣmān=āna</mark>
+5 /// + + (<mark>āyu)</mark>[<mark>s]mān=āna[nd]aḥ</mark> eta[m]=. .. [<mark>rtha]m</mark>=aguru[bh](ū)tvā | tena hy=<mark>āyuṣmaṁtaḥ</mark> śr[ī]nu]ta ye[na] + [lo] + + lo + + +
+1 /// + + + .. [y]. t. [loko <mark>loka</mark>] .. . <mark>samkhyāṁ ga[cch</mark>].[t]. .. . [yā] <mark>āyuṣmaṁt</mark>o [<mark>lo]kasya</mark> lo[k]. .. + + + + +
+2 /// (O).[y]. .. . [loko lo]ka i<mark>ti </mark>[<mark>saṁkhyāṁ ga[ccha]ti śrotraṁ ghrāṇaṁ jih[v]ā</mark> kāya <mark>manasa[ṁ</mark>] [<mark>lo]kasya lokas</mark>aṁjñ<mark>ā bha[va]</mark>(<mark>t</mark>i) lo
+3 /// O.y. .. . [y]. [ta] loko [loka] i<mark>ti saṁkhyāṁ ga[ccha]ti</mark> yata [<mark>ā]ryaśravakaḥ</mark> saṁnāṁ <mark>spa[rś]āyatanānāṁ samudayaṁ</mark> c=ā
+4 /// (O) [ca niḥsa<mark>raṇaṁ</mark>] ca yathā[bh](ūtaṁ) praj<mark>ānā</mark> .. <mark>ya</mark>ṁ=ucya]te <mark>ā[rya]śravako lokāṁtago lokavid</mark>=amte <mark>lokasya</mark> īrya</pre></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 99, 56c13–57a07</code> 孤獨園。爾時，世尊告諸比丘：「我不說有人行到世界邊者，我亦不說不行到世界邊而究竟苦邊者。」如是說已，<mark>入室坐禪</mark>。時，眾多比丘，世尊去後，<mark>即共議言</mark>：「<mark>世尊向者略</mark><mark>說法言</mark>：『<mark>我不說有人行到世界邊者</mark>，我亦不說不行到世界邊而得究竟苦邊者。』如是說已，入室坐禪。<mark>我等今於世尊略說</mark><mark>法中未解其義，是中諸尊，誰有堪能</mark>於世尊略說法中，廣為我等說其義者。」復作是言：「<mark>唯有尊者阿難</mark>，聰慧總持，而常給侍世尊左右，世尊讚歎多聞梵行，堪為我等於世尊略說法中廣說其義，今當往詣尊者阿難所，請求令說。」時，眾多比丘往詣尊者阿難所，共相問訊已，於一面坐。具以上事廣問阿難！爾時，阿難告諸比丘：「<mark>諦聽，善</mark><mark>思，今當為說</mark>。若世間、世間名、世間覺、世間言辭、世間語說，此等皆入世間數。諸尊！謂眼是世間、世間名、世間覺、世間言辭、世間語說，<mark>是等悉入世間數。耳、鼻、舌、身、意</mark><mark>亦復如是。多聞聖弟子於六入處集、滅、味</mark>、<mark>患、離如實知，是名聖弟子到世界邊、知世</mark><mark>間</mark>、世間所重、度世間。」爾時，尊者阿難復說偈言：「非是遊步者，能到世界邊，</p></div>
   </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording) · the passage</div>
+<div class="ln">A1</div><div class="frag">etad abhavat ihāsmākam bhagavāṁ saṁkṣiptenoddeśam uddiṣya avibhajya</div><div class="lib par">即共議言：「世尊向者略說法言</div>
+<div class="ln">A2</div><div class="frag">prāviśat pratisaṁlayanāya | nāhaṁ gamanena lokasyāṁtam anuprāptavyaṁ vadāmi</div><div class="lib par">我不說有人行到世界邊者 … 入室坐禪</div>
+<div class="ln">A3</div><div class="frag">bhagavatā saṁkṣiptena bhāṣitasyāvibhaktasya vistareṇārtham ājānīmāh atha ko nv asmākam pratibalaḥ</div><div class="lib par">我等今於世尊略說法中未解其義，是中諸尊，誰有堪能</div>
+<div class="ln">A4</div><div class="frag">atha saṁbahulānāṁ bhikṣūnāṁ etad abhavat ayam āyuṣmān āna(ndaḥ)</div><div class="lib par">唯有尊者阿難</div>
+<div class="ln">A5</div><div class="frag">tena hy āyuṣmaṁtaḥ śṛṇuta</div><div class="lib par">諦聽，善思，今當為說</div>
+<div class="ln">B2</div><div class="frag">loko loka iti saṁkhyāṁ gacchati śrotraṁ ghrāṇaṁ jihvā kāya manasaṁ</div><div class="lib par">是等悉入世間數。耳、鼻、舌、身、意亦復如是</div>
+<div class="ln">B3</div><div class="frag">āryaśravakaḥ ṣaṇṇāṁ sparśāyatanānāṁ samudayaṁ ca</div><div class="lib par">多聞聖弟子於六入處集、滅、味、患、離如實知</div>
+<div class="ln">B4</div><div class="frag">āryaśravako lokāṁtago lokavid</div><div class="lib par">是名聖弟子到世界邊、知世間</div>
+  </div>
+  <p class="fig">SHT VI: SĀ 234, Wille; Enomoto 1994 also lists SĀ 1307.</p>
 </article>
 <article class="ev" id="sht-1410">
-  <h3><span class="sht">SHT 1410</span> · Saṃyuktāgama 418 and 419 (雜阿含經, T 99, 110c–111a) <span class="tag">identified</span></h3>
-  <div class="meta">SHT VI. <a href="https://idp.bl.uk/collection/?term=SHT+1410">Images (IDP)</a>. IDP: Noch nicht bestimmt. Whoever has no doubt about the saṅgha has none about suffering, its cessation and the path (<i>saṃghe nāsti kāṅkṣā … duḥkhe ’pi tasya nāsti kāṅkṣā</i>). <a href="https://dharmamitra.org/nexus/db//zh/ZH_T02_0099_016/text?active_segment=ZH_T02_0099_016:0110c20_14">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> Two sūtras in order. Side A: <i>yaḥ (kaś)cic chramaṇo vā br(āhmaṇo vā)</i> = 若沙門、婆羅門作如是說; <i>saṃmoham āpadyeta yathāpi tad a(viṣaya-)</i> = 增其疑惑，以非其境界故; <i>sādhu bhikṣo sādhu khalu tvaṃ … catvāry āryasatyāni</i> = 善哉！善哉！…四聖諦，汝悉持之 (in the Chinese before the other two); <i>idam avocat</i>, the end of the sūtra. Side B: <i>asti kāṅkṣā asti vicikitsā … duḥkhe ’pi</i> = 於佛有疑者，則於苦聖諦有疑, then the same with <i>nāsti</i> for the Buddha and the community = 不疑惑. No addendum in SHT VII–XI names a text; SHT XII and XIII checked by K. Kano. Found by translating the fragment into Chinese.</p>
+  <h3><span class="sht">SHT 1410</span> · Saṃyuktāgama 418 to 420 (雜阿含經, T 99, 110c–111a) <span class="tag">identified</span></h3>
+  <div class="meta">SHT VI. <a href="https://idp.bl.uk/collection/?term=SHT+1410">Images (IDP)</a>. IDP: Noch nicht bestimmt. Whoever has no doubt about the saṅgha has none about suffering, its cessation and the path (<i>saṃghe nāsti kāṅkṣā … duḥkhe ’pi tasya nāsti kāṅkṣā</i>). Place: T 99, 110c20–111a16.</div>
   <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">samghe nāsti kāmksā nāsti vicikitsā duhkhepi tasya nāsti kāmksā nāsti vicikitsā m
-dduḥkhanirodhagāminī pratipadārya-satyaṁ
-ye nirodhe mārgepi tasya nāsti kāmksā
-duhkhe asti kāmksā asti vicikitsā</pre><pre class="frag">1. 於僧伽中無有疑惑，對於苦諦亦無疑惑。
-2. 苦滅道跡聖諦。
-3. 若於滅諦與道諦中，彼人亦無疑惑。
-4. 於苦諦中若有疑惑，則亦有猶豫不決之心。</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T02_0099_016:0110c20_14</code> ！
-<mark>若沙門</mark>、<mark>婆羅門作如是說</mark>，<mark>如沙門瞿曇所說苦聖諦</mark>，我當捨，更立苦聖諦者，但有言數，問已不知，增其疑惑，以非其境界故。
-苦集聖諦、苦滅聖諦、苦滅道跡聖諦，我今當捨，更立餘四聖諦者，彼但有言數，問已不知，增其疑惑，以非其境界故。<br><br><code>ZH_T02_0099_016:0111a04_10</code> 丘於佛有疑者，則於苦聖諦有疑，苦集聖諦、苦滅聖諦、苦滅道跡聖諦則有疑惑；
-<mark>若於法</mark>、<mark>僧有疑者</mark>，<mark>則於苦聖諦疑惑</mark>，苦集聖諦、苦滅聖諦、苦滅道跡聖諦疑惑；
-若於佛不疑惑者，則於苦聖諦不疑惑，苦集聖諦、苦滅聖諦、苦滅道跡聖諦不疑惑；</p></div>
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// [nī <mark>pra]tipad=ā(ryasatyaṁ</mark>) . . . . . deśita [ta] . . . . + . . + + + yah . . . . . c=<mark>chra[maṇo</mark>] vā [br] . . . + + + . . . . e [ta<mark>d]duḥkhani[ro]</mark>(<mark>dha</mark>) ///
+2 /// ○ [ś<mark>ra]man[o</mark>] . . . . . [n]. pra[ñapt]. [ma] . . . . . <mark>dduḥkhanirodhagāminī pratipad=ārya-satyaṁ</mark> . . . . . + + (<mark>saṁ)</mark>[<mark>ghe</mark> ta<mark>dduḥkha]nirodha</mark> ///
+3 /// + . . . . . [śv]as=tv=c[va] . . . [s]yā[n=m] . . . vā . . . . . pra[ñā]yād=u[ttare] . . . [<mark>saṁ]moham=ā[pa-dyeta]</mark> <mark>yath=āpī</mark> tad=a . i [payatv] . . . + ///
+4 /// + + + + + . . . . . [sa] . . . . . [<mark>sādhv bhī]kṣo sādhv</mark> kha[u tvaṁ] . . . . . + + + + + . . . . . [t]ā[nī] <mark>ca[tvāry=ārya]</mark>(<mark>sa)</mark>[<mark>ty]āni</mark> + + ///
+5 /// + + + + + . . . . . + + + + + . . . . . + + + + + . . . . . + + + + + . . . . . [d]ānim=i[dani]=a[v](o)[cat\*] ///
+1 /// + + + + + . . . . . + + + + + . . . . . + + + + + . . . . . + + + + + . . . . . sti (<mark>vici)</mark>[<mark>k]i[ts]ā</mark> [ya] + ///
+2 /// + + + + + . r. (<mark>d)</mark>[<mark>u]</mark>(<mark>h)khe</mark> [pa] . . . . . [sti] (<mark>vi)</mark>[<mark>cik</mark>]jits(ā) . . . . . + + + + + . . . . . [sti <mark>kā]</mark>(<mark>m)</mark>[<mark>kṣā</mark> asti] [<mark>vi]ci[kī</mark>] + ///
+3 /// + [kṣā <mark>n</mark>]=(<mark>ā)</mark>[<mark>sti vi]cikitsā </mark>[<mark>duḥkh</mark>] . . . . . sy . . . . . <mark>n=āsti vi[c]</mark>(<mark>iki)</mark>[<mark>tsā</mark>] . . . . . ye [<mark>ni]rodhe </mark>[<mark>mārg]e</mark>=[pi <mark>tasya n=āsti]</mark> <mark>kāmksā</mark> . . . ///
+4 /// ○ [ddh] . . . <mark>samghe </mark>[<mark>n=āsti k]āmksā n=āsti vi(ci)</mark>[<mark>ki]</mark>(<mark>tsā duh)</mark>[<mark>kh]e</mark>=[pi <mark>ta]sya n=āsti </mark>[<mark>kāmks]ā n=ā[sti</mark>] (<mark>vic)</mark>[<mark>i]kitsā</mark> [m] . . . . . [<mark>nirodhe]</mark> <mark>mārge</mark> ta[sy] . [n] . ///
+5 /// . . . . . [s] . . . (<mark>d)</mark>[<mark>u]</mark>(<mark>h)</mark>[<mark>kh]e</mark> [as](t)[i] <mark>k[ā]</mark>(<mark>m)ksā</mark> [a]s[t]i [<mark>vici]</mark>(<mark>kitsā</mark>) . . . . . [a] . . . . . + + + + + <mark>sa[m]gh</mark>[c]=pi [<mark>tasy]</mark>=<mark>ā[s]</mark>(<mark>t)</mark>[<mark>i</mark>] ///</pre></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 99, 110c17–111a17</code> 悉持之。云何四諦？世尊說苦聖諦，我悉持之，苦集聖諦、苦滅聖諦、苦滅道跡聖諦，我悉持之。」佛告彼比丘：「<mark>善哉！善哉！如我</mark><mark>所說四聖諦，汝悉持之</mark>。諸比丘！<mark>若沙門、婆</mark><mark>羅門作如是說</mark>，如沙門瞿曇所說苦聖諦，我當捨，更立苦聖諦者，但有言數，問已不知，<mark>增其疑惑，以非其境界故</mark>。苦集聖諦、苦滅聖諦、<mark>苦滅道跡聖諦，我今當捨</mark>，更立餘四聖諦者，彼但有言數，問已不知，增其疑惑，以非其境界故。是故，比丘！於四聖諦未無間等者，當勤方便，起增上欲，學無間等。」佛說此經已，諸比丘聞佛所說，歡喜奉行。（四一九）如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，世尊告諸比丘：「若比丘<mark>於佛有疑</mark><mark>者，則於苦聖諦有疑</mark>，苦集聖諦、苦滅聖諦、苦滅道跡聖諦則有疑惑；若於法、僧有疑者，則於苦聖諦疑惑，苦集聖諦、苦滅聖諦、苦滅道跡聖諦疑惑；<mark>若於佛不疑惑者，則於</mark><mark>苦聖諦不疑惑</mark>，苦集聖諦、苦滅聖諦、苦滅道跡聖諦不疑惑；<mark>若於法、僧不疑惑者，則於</mark><mark>苦聖諦不疑惑</mark>，苦集聖諦、苦滅聖諦、苦滅道跡聖諦不疑惑。」佛說此經已，諸比丘聞佛所說，歡喜奉行。（四二〇）如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，世尊告諸比丘：「若沙門、婆羅門<mark>於</mark><mark>苦聖諦有疑者，則於佛有疑，於法、僧有</mark><mark>疑</mark>；若於集、滅、道疑者，則於佛有疑，於法、僧有疑。若於苦聖諦無疑者，則於佛無疑，於法、僧無疑；於集、滅、道聖諦無疑者，</p></div>
   </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording) · the passage</div>
+<div class="ln">A1</div><div class="frag">yaḥ … c chramaṇo vā br(āhmaṇo vā)</div><div class="lib par">若沙門、婆羅門作如是說</div>
+<div class="ln">A2</div><div class="frag">dduḥkhanirodhagāminī pratipad āryasatyaṁ</div><div class="lib par">苦滅道跡聖諦，我今當捨</div>
+<div class="ln">A3</div><div class="frag">saṁmoham āpadyeta yathāpī tad</div><div class="lib par">增其疑惑，以非其境界故</div>
+<div class="ln">A4</div><div class="frag">sādhv bhīkṣo sādhv khalu tvaṁ … catvāry āryasatyāni</div><div class="lib par">善哉！善哉！如我所說四聖諦，汝悉持之</div>
+<div class="ln">B2</div><div class="frag">duḥkhe … (a)sti vicikitsā</div><div class="lib par">於佛有疑者，則於苦聖諦有疑</div>
+<div class="ln">B3</div><div class="frag">nāsti vicikitsā … nirodhe mārge ’pi tasya nāsti kāṁkṣā</div><div class="lib par">若於佛不疑惑者，則於苦聖諦不疑惑</div>
+<div class="ln">B4</div><div class="frag">saṁghe nāsti kāṁkṣā nāsti vicikitsā duḥkhe ’pi tasya nāsti kāṁkṣā</div><div class="lib par">若於法、僧不疑惑者，則於苦聖諦不疑惑</div>
+<div class="ln">B5</div><div class="frag">duḥkhe asti kāṁkṣā asti vicikitsā … saṁghe ’pi tasyāsti</div><div class="lib par">於苦聖諦有疑者，則於佛有疑，於法、僧有疑</div>
+  </div>
+  <p class="fig">Three sūtras in order. Side A: <i>yaḥ (kaś)cic chramaṇo vā br(āhmaṇo vā)</i> = 若沙門、婆羅門作如是說; <i>saṃmoham āpadyeta yathāpi tad a(viṣaya-)</i> = 增其疑惑，以非其境界故; <i>sādhu bhikṣo sādhu khalu tvaṃ … catvāry āryasatyāni</i> = 善哉！善哉！…四聖諦，汝悉持之 (in the Chinese before the other two); <i>idam avocat</i>, the end of the sūtra. Side B: <i>asti kāṅkṣā asti vicikitsā … duḥkhe ’pi</i> = 於佛有疑者，則於苦聖諦有疑, then the same with <i>nāsti</i> for the Buddha and the community = 不疑惑; B5 <i>duḥkhe asti kāṅkṣā … saṃghe ’pi tasyāsti</i> = 於苦聖諦有疑者，則於佛有疑，於法、僧有疑, the opening of 420. No addendum in SHT VII–XI names a text; SHT XII and XIII checked by K. Kano. Found by translating the fragment into Chinese.</p>
 </article>
 <article class="ev" id="sht-1433">
   <h3><span class="sht">SHT 1433</span> · Jñānaprasthāna (阿毘曇八犍度論, T 1543, 800b) <span class="tag">identified</span></h3>
-  <div class="meta">SHT VI. <a href="https://idp.bl.uk/collection/?term=SHT+1433">Images (IDP)</a>. IDP: Noch nicht bestimmt. Whether the dharmas an arhat possesses are included in arhatship, a stream-enterer's in the fruit, and whether they are pure; the fragment's <i>om iti</i> answers as the Chinese 答曰：如是. <a href="https://dharmamitra.org/nexus/db//zh/ZH_T26_1543_007/text?active_segment=ZH_T26_1543_007:0800b06_15">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> Three questions in the order of the Chinese: <i>katame saṃgṛhītāḥ yad arha(t-)</i> = 云何攝…得阿羅漢果不失; <i>anāsravās te dharmāḥ om ity</i> = 彼法是無漏耶？答曰：如是; <i>(yai)r dharmaiḥ samanvāga(taḥ) srotaāpanno na ca te dharmāḥ sro(taāpatti-)</i> = 或有法成就須陀洹，彼法非須陀洹果所攝; then the same for the arhat. No addendum in SHT VII–XI names a text; SHT XII and XIII checked by K. Kano. Found by translating the fragment into Chinese.</p>
+  <div class="meta">SHT VI. <a href="https://idp.bl.uk/collection/?term=SHT+1433">Images (IDP)</a>. IDP: Noch nicht bestimmt. Whether the dharmas an arhat possesses are included in arhatship, a stream-enterer's in the fruit, and whether they are pure; the fragment's <i>om iti</i> answers as the Chinese 答曰：如是. Place: T 1543, 800b6–26.</div>
   <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">dharmaih samanvāgatorhāṁ arhatvenā
-srotaāpanno na ca te dharmāḥ sro
-katame samgrhītāḥ yadarha
-anāsravāste dharmāḥ omity</pre><pre class="frag">1. 具足諸法，阿羅漢者，以阿羅漢性故。
-2. 須陀洹者，彼等諸法非是須陀洹。
-3. 何者所攝？若阿羅漢。
-4. 無漏諸法，如是。</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T26_1543_007:0800b06_15</code> 諸無漏法成就阿羅漢，彼法阿羅漢所攝耶？
-答曰：
-或攝或不攝。
-云何攝？
-答曰：
-得阿羅漢果不失，是謂攝。
-云何不攝？
-答曰：
-非數緣盡成就阿羅漢，是謂不攝。
-<mark>設諸法阿羅漢所攝</mark>，<mark>彼法是無漏耶</mark>？
-答曰：
-如是。<br><br><code>ZH_T26_1543_007:0800b29_13</code> 羅漢所攝。
-<mark>云何諸法阿羅漢所攝</mark>，<mark>此法不成就阿羅漢</mark>？
-答曰：
-若未得阿羅漢、得已便失，是謂諸法阿羅漢所攝，<mark>此法不成就阿羅漢</mark>。
-云何諸法成就阿羅漢，是阿羅漢所攝法？
-答曰：
-得阿羅漢不失，是謂諸法成就阿羅漢，是阿羅漢所攝法。</p></div>
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// [<mark>ka]tame samgrhītāḥ</mark> yad=ar[ha] .. ///
+2 /// [<mark>a]nāsravās</mark>=te <mark>dharmāḥ</mark> om=i[ty]= .. ///
+3 /// [iyam] ca te <mark>dharmā</mark> sro ++ + ///
+4 /// ++ + .. ++ + + + ///
+w /// + + + + + .. + + + + + ///
+x /// + + .. [r=<mark>dharm]</mark>(<mark>ai)</mark>[<mark>h]</mark> <mark>samanvāga</mark> ++ + + ///
+y /// + + <mark>srotaāpanno</mark> na ca te <mark>dharmāḥ</mark> [sro] ///
+z /// (<mark>dha)</mark>[<mark>rmaih]</mark> <mark>samanvāgato</mark>=rhāṁ <mark>arhatve[n=ā</mark>] + ///</pre></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 1543, 800b05–b28</code> 答曰：如是。斯陀含、阿那含亦復如是。諸無漏法成就阿羅漢，彼法阿羅漢所攝耶？答曰：或攝或不攝。<mark>云何攝？答曰：得阿羅漢果不失</mark>，是謂攝。云何不攝？答曰：非數緣盡成就阿羅漢，是謂不攝。設諸法阿羅漢所攝，<mark>彼法是無漏</mark><mark>耶？答曰：如是。諸法成就須陀洹，彼法須陀</mark><mark>洹所攝耶</mark>？答曰：<mark>或有法成就須陀洹，彼法</mark><mark>非須陀洹果所攝</mark>。云何諸法成就須陀洹，彼法非須陀洹果所攝？答曰：須陀洹增益進得無漏微妙根，得已結盡受證，亦諸非數緣盡 <span class="cut">…</span> 陀洹果所攝法？答曰：除上爾所事。斯陀含、阿那含亦復如是。諸法成就阿羅漢，是阿羅漢所攝法耶？答曰：<mark>或有諸法成就阿羅漢，此法</mark><mark>非阿羅漢所攝</mark>。云何諸法成就阿羅漢，此法非阿羅漢法所攝？答曰：亦非數緣盡成就阿羅漢及有漏法成就阿羅漢，是謂諸法成</p></div>
   </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording) · the passage</div>
+<div class="ln">A1</div><div class="frag">katame saṁgṛhītāḥ yad arha-</div><div class="lib par">云何攝？答曰：得阿羅漢果不失</div>
+<div class="ln">A2</div><div class="frag">anāsravās te dharmāḥ om ity</div><div class="lib par">彼法是無漏耶？答曰：如是</div>
+<div class="ln">A3</div><div class="frag">iyam ca te dharmā sro(taāpanna-)</div><div class="lib par">諸法成就須陀洹，彼法須陀洹所攝耶</div>
+<div class="ln">y</div><div class="frag">srotaāpanno na ca te dharmāḥ sro(taāpatti-)</div><div class="lib par">或有法成就須陀洹，彼法非須陀洹果所攝</div>
+<div class="ln">z</div><div class="frag">(dha)rmaih samanvāgato ’rhāṁ arhatvenā-</div><div class="lib par">或有諸法成就阿羅漢，此法非阿羅漢所攝</div>
+  </div>
+  <p class="fig">Three questions in the order of the Chinese: <i>katame saṃgṛhītāḥ yad arha(t-)</i> = 云何攝…得阿羅漢果不失; <i>anāsravās te dharmāḥ om ity</i> = 彼法是無漏耶？答曰：如是; <i>(yai)r dharmaiḥ samanvāga(taḥ) srotaāpanno na ca te dharmāḥ sro(taāpatti-)</i> = 或有法成就須陀洹，彼法非須陀洹果所攝; then the same for the arhat. No addendum in SHT VII–XI names a text; SHT XII and XIII checked by K. Kano. Found by translating the fragment into Chinese.</p>
 </article>
 <article class="ev" id="sht-1660">
   <h3><span class="sht">SHT 1660</span> · Abhidharmahṛdaya (法勝, 阿毘曇心論, T 1550, 811a28–b16) — identified by K. Kano (2026); verified here <span class="tag">identified</span></h3>
-  <div class="meta">SHT VII. <a href="https://idp.bl.uk/collection/?term=SHT+1660">Images (IDP)</a>. IDP: Abhidharma-Text. Leaf 36 of a manuscript in early Turkestan Brāhmī from Šorčuq. The catalogue's reverse comes first. Ten lines follow the Chinese in order: the eighteen associates of an <i>āveṇika</i> mind (<i>āveṇike aṣṭādaśa bhavanti</i>; 不共有十八); no <i>vitarka</i> in the intermediate dhyāna and no <i>vicāra</i> above it; the atom of ten substances in the eye, of nine in the body-faculty, of eight in matter without faculty (<i>nirindriyeṣu rūpeṣu</i>; 非根色中); atoms of the realm of desire have smell; then the passage to the formations dissociated from mind (<i>idānīṃ cittaviprayuktasaṃskārā vācyāḥ</i>; 心不相應行云何). Two verse quarters stand in the prose as in the Chinese: <i>dhyānāntarād apanayed vitarkam … ūrdhvaṃ vicāraṃ ca</i> (禪中間除覺，於上觀亦然) and <i>(catu)rindriyagato daśadravyako nibodhavyaḥ</i> (極微在四根，十種應當知; the first word restored here). Of the three Chinese versions T 1550 is nearest: T 1551 has no 不共有十八 and reads 非根法中 and 餘如前說 (K. Kano). <a href="https://dharmamitra.org/nexus/db//zh/ZH_T28_1550_001/text?active_segment=ZH_T28_1550_001:0811a27_21">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> identified by Kazuo Kano (17 Nov 2026); checked here on the Chinese: ten lines in order, the catalogue’s reverse first, two verse quarters included; nearest to T 1550 of the three Chinese versions. Leaf 36, early Turkestan Brāhmī, Šorčuq. Wille’s survey (2014) and the index of SHT XIII have it among the undetermined Abhidharma texts.</p>
+  <div class="meta">SHT VII. <a href="https://idp.bl.uk/collection/?term=SHT+1660">Images (IDP)</a>. IDP: Abhidharma-Text. Leaf 36 of a manuscript in early Turkestan Brāhmī from Šorčuq. The catalogue's reverse comes first. Ten lines follow the Chinese in order: the eighteen associates of an <i>āveṇika</i> mind (<i>āveṇike aṣṭādaśa bhavanti</i>; 不共有十八); no <i>vitarka</i> in the intermediate dhyāna and no <i>vicāra</i> above it; the atom of ten substances in the eye, of nine in the body-faculty, of eight in matter without faculty (<i>nirindriyeṣu rūpeṣu</i>; 非根色中); atoms of the realm of desire have smell; then the passage to the formations dissociated from mind (<i>idānīṃ cittaviprayuktasaṃskārā vācyāḥ</i>; 心不相應行云何). Two verse quarters stand in the prose as in the Chinese: <i>dhyānāntarād apanayed vitarkam … ūrdhvaṃ vicāraṃ ca</i> (禪中間除覺，於上觀亦然) and <i>(catu)rindriyagato daśadravyako nibodhavyaḥ</i> (極微在四根，十種應當知; the first word restored here). Of the three Chinese versions T 1550 is nearest: T 1551 has no 不共有十八 and reads 非根法中 and 餘如前說 (K. Kano). Place: T 1550, 811a29–b16.</div>
   <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">ekāntākuśalatvāt ataḥ āveṇike aṣṭādaśa bhavanti dhyānāntarād apanayed vitarkam
-sarvatas tu vitarko &#x27;paneyaḥ ūrdhvaṃ vicāraṃ ca dvitīyatṛtīyacaturthe dhyāne &#x27;vicāra
-uktaṃ cittacetasikānāṃ dharmāṇāṃ sahāya
-caturindriyagato daśadravyako nibodhavyaḥ yaś cakṣuṣi paramāṇuḥ sa daśadravyakaḥ
-varṇadravyaṃ gandhadravyaṃ rasadravyaṃ spraṣṭavyadravyaṃ cakṣurindriyadravyaṃ kāyendriyadravyam
-kāyendriye navavidhaḥ yo &#x27;nyatra kāyendriyapradeśe paramāṇuḥ sa navavidhaḥ
-paramāṇur aṣṭavidho nirindriyeṣu rūpeṣu atrāha atha katameṣāṃ paramāṇūnām eṣo nirdeśaḥ
-kāmāvacarā hi sagandhāḥ rūpāvacarās tu paramāṇavaḥ
-aśeṣāṇi yathoktāni atrāha yat purastād uktaṃ yatra cittam utpadyate tatra niyamena
-tatra nirdiṣṭāś caitasikā dharmā idānīṃ cittaviprayuktasaṃskārā vācyāḥ atra brūmaḥ</pre><pre class="frag">1. 以一向不善故，是故不共中十八。除中間禪覺觀。
-2. 一切處應除覺，上地及二三四禪中亦無觀。
-3. 已說心心數法共行。
-4. 若眼根極微，必與九物共合而生。
-5. 色法、香法、味法、觸法，眼根法、身根法。
-6. 身根有九種。所謂在餘處的身根極微，共有九種。
-7. 極微有八種， 無根諸色聚。 問曰： 此中為說何等極微？
-8. 欲界諸物皆有香，色界諸物無香。
-9. 如先所說，一切皆盡。問曰：前已說過，若心生處，彼決定有；
-10. 已說心數法，今當說諸不相應行。</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T28_1550_001:0811a27_21</code> 、穢污、不共、無記，是如欲界說。
-善中二十、無記十二、穢污十九。
-已離不善，當知亦離無慚、無愧，<mark>一向不善故</mark>。
-<mark>不共有十八</mark>。
-禪中間除覺者，中間禪無覺，彼一向除覺，餘如初禪說。
-於上觀亦然者，第二第三第四禪亦復無觀，及無色界於中一切除觀，覺前已除。<br><br><code>ZH_T28_1550_001:0811b02_3</code> 間禪無覺，彼一向除覺，餘如初禪說。
-於上觀亦然者，第二第三第四禪亦復無觀，及無色界於中一切除觀，覺前已除。
-<mark>已說心數法由伴生</mark>，色今當說。
-極微在四根，　　十種應當知，
-身根有九種，　　餘八種謂香。
-極微在四根十種應當知者，謂極微在眼中，是知有十種：<br><br><code>ZH_T28_1550_001:0811b05_0</code> 微在四根，　　十種應當知，
-身根有九種，　　餘八種謂香。
-極微在四根十種應當知者，謂極微在眼中，是知有十種：
-地種、水火風種，色種、香味細滑種，眼根種、身根種。
-耳、鼻、舌極微亦如是。
-身根有九種者，謂餘身根極微九種，彼有一根種，餘如上說。<br><br><code>ZH_T28_1550_001:0811b09_9</code> 種，眼根種、身根種。
-耳、鼻、舌極微亦如是。
-身根有九種者，謂餘身根極微九種，彼有一根種，餘如上說。
-餘八種者，於中<mark>餘非根色中極微有八種</mark>。
-問：
-此極微何界說？
-答：
-謂香，欲界中有香；
-色界中離香，彼一切除香味種。<br><br><code>ZH_T28_1550_001:0811b12_6</code> 問：
-此極微何界說？
-答：
-謂香，欲界中有香；
-色界中離香，彼一切除香味種。
-餘種如欲界說。
-問：
-<mark>前已說若心生彼中必心數法生及心不相應行</mark>。
-於中已說心數法，心不相應行云何？
-答：
-一切有為法，　　生住變異壞。</p></div>
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 <mark>yindriye navavid</mark>ah yo &#x27;n<mark>yatra k(ā)yindr[i]yapradeśe paramānu</mark> sa <mark>navavidhaḥ</mark> ekat. .. ///
+2 <mark>māṇur=aṣṭa[v]idho nirindri[y]</mark>(<mark>e)</mark>[<mark>ṣ]u rūp(e)</mark>[<mark>ṣ]u</mark> · <mark>atr=āha</mark> atha <mark>katameṣām paramānūnām</mark>=e(ṣ)[o] ///
+3 ni <mark>paramānūnām</mark>=eṣo <mark>nirdiṣ</mark>aḥ ○ <mark>kāmāvacarā</mark> hi <mark>sagandhaḥ rūpāvacarās</mark>=tu <mark>paramā</mark> .. ///
+4 [s]thā[n]y=aṣeṣāni yathoktāni · <mark>atr=āha ya</mark> p[a]rastrī <mark>uktam yatra cittaṁm</mark>=<mark>utpadyate</mark> tatr=āniya ///
+5 iti : · tatra <mark>nirdiṣṭā cetasikā dharmā idāni cittaviprayu[k]t[asa]ṁskārāḥ vācya</mark> · atra brū ///
+1 latvāt\* atah <mark>ā[v]enike aṣṭādaśa bhavanti dhyān[ā]ntarād=apanayed=vitarkkaṁ</mark> · <mark>dhyānāntar</mark>e [v]it. ///
+2 vyam [s]arvvatas=t[u] <mark>vitarkk</mark>o &#x27;pane[y]a]ḥ <mark>urddhvaṁ vicāraṁ</mark> ca · <mark>dvitīyatrī</mark>t<mark>yacaturthe dhyāne</mark> &#x27;vicā .. ///
+3 yo <mark>vitarkka</mark>sy=[ā]pi [g]raha[nā] .. ○ cakāra <mark>uktam cittacetasikānām dharmānām sahāya</mark> + ///
+4 re[<mark>nd]r[i]ya</mark> ga(t)[o] <mark>da[śa]dra[v]yako ni[b]odha[vya]ḥ</mark> [y]. [<mark>ca]kṣuṣi pa[ra]mānuḥ </mark>s<mark>a daśadra-vyakas=</mark>t<mark>atra h</mark>y=a .. ///
+5 rṇ<mark>adravyaṁ gandhadravyaṁ rasadravyaṁ spraṣṭavyadravyaṁ </mark>[<mark>cakṣindri]yadravyaṁ kāyindriya-dravyaṁ</mark> dha .. ///</pre></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 1550, 811a27–b18</code> 中有四品，善、穢污、不共、無記，是如欲界說。善中二十、無記十二、穢污十九。已離不善，當知亦離無慚、無愧，一向不善故。<mark>不共有十八。禪</mark><mark>中間除覺者</mark>，中間禪無覺，彼一向除覺，餘如初禪說。<mark>於上觀亦然者，第二第三第四禪亦</mark><mark>復無觀</mark>，及無色界於中一切除觀，覺前已除。<mark>已說心數法由伴生</mark>，色今當說。極微在四根，十種應當知，身根有九種，餘八種謂香。極微在四根<mark>十種應當知者，謂極微在眼中</mark>，<mark>是知有十種</mark>：地種、水火風種，色種、<mark>香味細滑</mark><mark>種，眼根種、身根種</mark>。耳、鼻、舌極微亦如是。身根有九種者，<mark>謂餘身根極微九種</mark>，彼有一根種，餘如上說。餘八種者，於中<mark>餘非根色中極</mark><mark>微有八種。問：此極微何界說</mark>？答：謂香，<mark>欲界中</mark><mark>有香；色界中離香</mark>，彼一切除香味種。餘種如欲界說。<mark>問：前已說若心生彼中必心數法生</mark>及心不相應行。<mark>於中已說心數法，心不相應</mark><mark>行云何</mark>？答：一切有為法，生住變異壞。一切有為法各各有四相：生、住、異、壞。世中起</p></div>
   </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording) · the passage</div>
+<div class="ln">R1</div><div class="frag">āveṇike aṣṭādaśa bhavanti dhyānāntarād apanayed vitarkkaṁ</div><div class="lib par">不共有十八。禪中間除覺者</div>
+<div class="ln">R2</div><div class="frag">urddhvaṁ vicāraṁ ca · dvitīyatṛtīyacaturthe dhyāne ’vicā(ra-)</div><div class="lib par">於上觀亦然者，第二第三第四禪亦復無觀</div>
+<div class="ln">R3</div><div class="frag">uktam cittacetasikānām dharmānām sahāya-</div><div class="lib par">已說心數法由伴生</div>
+<div class="ln">R4</div><div class="frag">daśadravyako nibodhavyaḥ … cakṣuṣi paramānuḥ sa daśadravyakas</div><div class="lib par">十種應當知者，謂極微在眼中，是知有十種</div>
+<div class="ln">R5</div><div class="frag">gandhadravyaṁ rasadravyaṁ spraṣṭavyadravyaṁ cakṣindriyadravyaṁ kāyindriyadravyaṁ</div><div class="lib par">香味細滑種，眼根種、身根種</div>
+<div class="ln">V1</div><div class="frag">kāyindriyapradeśe paramānu sa navavidhaḥ</div><div class="lib par">謂餘身根極微九種</div>
+<div class="ln">V2</div><div class="frag">(para)māṇur aṣṭavidho nirindriyeṣu rūpeṣu · atrāha atha katameṣām paramānūnām</div><div class="lib par">餘非根色中極微有八種。問：此極微何界說</div>
+<div class="ln">V3</div><div class="frag">kāmāvacarā hi sagandhaḥ rūpāvacarās tu</div><div class="lib par">欲界中有香；色界中離香</div>
+<div class="ln">V4</div><div class="frag">atrāha … uktam yatra cittaṁ utpadyate</div><div class="lib par">問：前已說若心生彼中必心數法生</div>
+<div class="ln">V5</div><div class="frag">nirdiṣṭā cetasikā dharmā idāni cittaviprayuktasaṁskārāḥ vācya</div><div class="lib par">於中已說心數法，心不相應行云何</div>
+  </div>
+  <p class="fig">identified by Kazuo Kano (17 Nov 2026); checked here on the Chinese: ten lines in order, the catalogue’s reverse first, two verse quarters included; nearest to T 1550 of the three Chinese versions. Leaf 36, early Turkestan Brāhmī, Šorčuq. Wille’s survey (2014) and the index of SHT XIII have it among the undetermined Abhidharma texts.</p>
 </article>
 <article class="ev" id="sht-1670">
   <h3><span class="sht">SHT 1670</span> · The Nāga king&#x27;s verses of the Zabaozang jing (雜寶藏經, T 203, 463a); two quoted in the Tattvasiddhi (成實論, T 1646, 337a) <span class="tag">identified</span></h3>
-  <div class="meta">SHT VII. <a href="https://idp.bl.uk/collection/?term=SHT+1670a">Images (IDP)</a>. IDP: Noch nicht bestimmt. Abuse and harsh words are hard to bear for the weak, “like a rain of stones”, but the great bear them “as an elephant a rain of flowers” (<i>aśmavṛṣṭir iva … ākrośaś cātivākyaṃ ca durvacanāni ca duḥsahāny alpatejobhiḥ</i>; 惡口罵詈 … 小人不堪，如石雨鳥 … 大人堪受，如花雨象).  <a href="https://dharmamitra.org/nexus/db//zh/ZH_T04_0203_003/text?active_segment=ZH_T04_0203_003:0463a02_17">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> Fragment c: <i>yathā sumeru</i> = 或現高大如須彌; <i>sukhaduḥkham</i> = 或時堪忍苦樂事; <i>kāle mṛgava(t)</i> = 或時恐怖猶如鹿; <i>bhayāt kṣamed dhi</i> = 忍勝己者名怖忍. Fragment a, verses 69–70: <i>duḥsahāny alpatejobhir aśmavṛṣṭir iva … (pu)ṣpavṛṣṭir iva hastinā</i> = 惡罵誹謗愚不忍…智者能忍花雨象; the Tattvasiddhi quotes these two (小人不堪，如石雨鳥…大人堪受，如花雨象). In order. That 1670 has the text of SHT 1601 and 1778 is J.-U. Hartmann’s (SHT VII); the Chinese text was found for SHT 1601 (see that row). The row named only the quotation in the Tattvasiddhi until 8 Dec 2026. No addendum in SHT VII–XI names a text; SHT XII and XIII checked by K. Kano. Found by translating the fragment into Chinese.</p>
+  <div class="meta">SHT VII. <a href="https://idp.bl.uk/collection/?term=SHT+1670a">Images (IDP)</a>. IDP: Noch nicht bestimmt. Abuse and harsh words are hard to bear for the weak, “like a rain of stones”, but the great bear them “as an elephant a rain of flowers” (<i>aśmavṛṣṭir iva … ākrośaś cātivākyaṃ ca durvacanāni ca duḥsahāny alpatejobhiḥ</i>; 惡口罵詈 … 小人不堪，如石雨鳥 … 大人堪受，如花雨象).  Place: T 203, 463a1–19; T 1646, 337a3–5.</div>
   <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">śpavṛṣtiriva hastina ākrośaś cātivākyam ca duru
-canāni ca duṣaḥāny alpatejobhiraśmavṛṣthiri
-tāṁ kṣameddhi sādhu na hi
-kyāni bhayātkṣameddhi saṁ</pre><pre class="frag">1. 譬如暴雨擊象，惡言與毀罵，難調之惡人，如雹雨下。
-2. 若人少威德，受此苦惱事，應當修忍辱，不應生瞋恚。
-3. 若能忍受者，是為善丈夫，非因恐懼故，而能行忍辱。
-4. 若有畏懼心，雖忍亦無益，唯有具智慧，能於怖中安。</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T04_0203_003:0463a02_17</code> ，　　去其兩邊處中行。
-或時默然如瘂者，　　或時言教如王者，
-或時作寒猶如雪，　　或時現熱如熾火。
-<mark>或現高大如須彌</mark>，　　或時現卑如臥草，
-或時顯現猛如王，　　或時寂滅如解脫。
-或時能忍飢渴苦，　　或時堪忍苦樂事，<br><br><code>ZH_T04_0203_003:0463a17_0</code> 誹謗愚不忍，　　如似兩石著眼中，
-能受惡罵重誹謗，　　<mark>智者能忍花雨象</mark>。
-若於惡罵重誹謗，　　明智能忍有慧眼，
-猶如降雨於大石，　　石無損壞不消滅，
-惡言善語苦樂事，　　智者能忍亦如石。
-若以實事見罵辱，　　此人實語不足瞋，<br><br><code>ZH_T32_1646_012:0337a01_1</code> 行者生念：
-我若瞋他即為凡鄙，與彼無異，是故應忍。
-如佛說偈：
-譬如調象，能堪刀箭，我亦如是，能忍諸惡。
-又偈說：
-<mark>惡口罵詈</mark>，<mark>毀辱瞋恚</mark>，<mark>小人不堪</mark>，如石雨鳥；
-<mark>惡口罵詈</mark>，<mark>毀辱瞋恚</mark>，大人堪受，如花雨象。
-是故應忍。</p></div>
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">a /// .. .. ā [gar]. + + .. + + + + + .. .. m. .... ///
+b /// .. kh[ena sa]d=ārthadharm[o] + .. + [5]6 na hi ki[l]. ///
+c /// + .. + + .. .. . i .. .. ā .. i [para]s[ya p]. [ś]. mā[s]. ///
+a /// [c]anāni ca <mark>duṣaḥ[ā]ny=a[l]pat[e]j(o)bh[i]r=a[śm]</mark>(<mark>a)</mark>[<mark>vṛṣ]t</mark>h[ir=i] .. ///
+b /// [<mark>ś]pav[ṛṣ]ti[r</mark>]=iva <mark>hasti[na</mark> 70 <mark>ā]k(r)o[śaś</mark>]= (<mark>c)</mark>=<mark>āti[vākyam</mark> ca duru] + ///
+c /// .. [lati] .. .. + .. + + + + + .. .. + ///
+a /// [s](a)tkāra ///
+b /// .ūḥ sa .. ///
+c /// .. m hy=a .. ///
+d /// + .o .. ///
+a /// + .. + ///
+b /// .. [ti] .. ///
+c /// [prakāśye] ///
+d /// + .. .. ///
+1 /// .. muḍh. .y. .. .. [gaṭā] + ///
+2 /// .. <mark>seveta ma[dhya]māvasthā</mark> ///
+3 /// bhajet\* 59 [kā]le na bha + ///
+4 /// [n]a <mark>bhaved=yathā sumeru</mark> k. ///
+5 /// + kāle vai [<mark>s]</mark>(<mark>u)</mark>[<mark>kha]d(u)</mark>[<mark>h]kha[m</mark>]=u ///R
+1 /// d. d. t. [k](ā)[l](e) [<mark>m]r[g]</mark>(<mark>a)</mark>[<mark>v]</mark>(<mark>a</mark>) .. ///
+2 /// [ta]th=ātmāni niyojayet[\*] ///
+3 /// tāṁ <mark>kṣamed</mark>=dhi sādhu na hi [v]. ///
+4 /// <mark>kyāni bhayā[t=kṣa]m[e]d</mark>=dhi saṁ ///
+a /// [kṣān]tyuttam(ām) [tām pra] .. .. . ///
+b /// kṣibhi [<mark>a]k[r]o[śaś=c]</mark>=<mark>ātivā</mark> ///
+c /// + + .. ca [prajñā sa]ha ///
+d /// + + + śī + [nti pa](ṇḍ)[i] ///
+a /// + + [ti] .r šya .. + + ///
+b /// paṇḍ[i]ta sāha[s]ikā[bh]. ///
+c /// ṇḍita jīvitamātrahe[to] ///
+d /// .. + + .. .. + + + + ///</pre></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 203, 462c29–463a20</code> 終不為利讒搆人。亦不威猛不怯弱。又不下劣正處中，如此諸事智者相，威猛生嫌懦他輕，<mark>去其兩邊處中行</mark>。或時默然如瘂者，或時言教如王者，或時作寒猶如雪，或時現熱如熾火。<mark>或現高大如須彌</mark>，或時現卑如臥草，或時顯現猛如王，或時寂滅如解脫。或時能忍飢渴苦，<mark>或時堪忍苦樂事</mark>，於諸財寶如糞穢，自在能調諸瞋恚。或時安樂縱伎樂，<mark>或時恐怖猶如鹿</mark>，或時威猛如虎狼，觀時非時力無力。能觀富貴及衰滅，忍不可忍是真忍，忍者應忍是常忍，於羸弱者亦應忍。富貴強盛常謙忍，不可忍忍是名忍，嫌恨者所不嫌恨，於瞋人中常心淨。見人為惡自不作，<mark>忍勝己者名怖忍</mark>，忍等己者畏鬪諍，忍下劣者名盛忍。<mark>惡罵誹謗愚不忍</mark>，如似兩石著眼中，能受惡罵重誹謗，<mark>智者能忍花雨象</mark>。若於惡罵重誹謗，明智能忍有慧眼，猶如降雨於大石，石無損壞不消滅，</p></div>
   </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording) · the passage</div>
+<div class="ln">c V2</div><div class="frag">seveta madhyamāvasthā</div><div class="lib par">去其兩邊處中行</div>
+<div class="ln">c V4</div><div class="frag">na bhaved yathā sumeru</div><div class="lib par">或現高大如須彌</div>
+<div class="ln">c V5</div><div class="frag">kāle vai sukhaduhkham</div><div class="lib par">或時堪忍苦樂事</div>
+<div class="ln">c R1</div><div class="frag">kāle mṛgava(t)</div><div class="lib par">或時恐怖猶如鹿</div>
+<div class="ln">c R4</div><div class="frag">(vā)kyāni bhayāt kṣamed dhi</div><div class="lib par">忍勝己者名怖忍</div>
+<div class="ln">a R a</div><div class="frag">duṣahāny alpatejobhir aśmavṛṣṭir iva</div><div class="lib par">惡罵誹謗愚不忍 (T 1646: 小人不堪，如石雨鳥)</div>
+<div class="ln">a R b</div><div class="frag">(pu)śpavṛṣṭir iva hastina 70 ākrośaś cātivākyam ca</div><div class="lib par">智者能忍花雨象 (T 1646: 大人堪受，如花雨象)</div>
+  </div>
+  <p class="fig">Fragment c: <i>yathā sumeru</i> = 或現高大如須彌; <i>sukhaduḥkham</i> = 或時堪忍苦樂事; <i>kāle mṛgava(t)</i> = 或時恐怖猶如鹿; <i>bhayāt kṣamed dhi</i> = 忍勝己者名怖忍. Fragment a, verses 69–70: <i>duḥsahāny alpatejobhir aśmavṛṣṭir iva … (pu)ṣpavṛṣṭir iva hastinā</i> = 惡罵誹謗愚不忍…智者能忍花雨象; the Tattvasiddhi quotes these two (小人不堪，如石雨鳥…大人堪受，如花雨象). In order. That 1670 has the text of SHT 1601 and 1778 is J.-U. Hartmann’s (SHT VII); the Chinese text was found for SHT 1601 (see that row). The row named only the quotation in the Tattvasiddhi until 8 Dec 2026. No addendum in SHT VII–XI names a text; SHT XII and XIII checked by K. Kano. Found by translating the fragment into Chinese.</p>
 </article>
 <article class="ev" id="sht-1685">
   <h3><span class="sht">SHT 1685</span> · Prakaraṇapāda (阿毘達磨品類足論, T 1542, 743b) <span class="tag">identified</span></h3>
-  <div class="meta">SHT VII. <a href="https://idp.bl.uk/collection/?term=SHT+1685">Images (IDP)</a>. IDP: Abhidharma-Text. The four-way analysis of the feeling-aggregate as immediately preceding and as immediately preceding condition (<i>samanantara</i> / <i>samanantarapratyaya</i>; 等無間 / 等無間緣). <a href="https://dharmamitra.org/nexus/db//zh/ZH_T26_1542_012/text?active_segment=ZH_T26_1542_012:0743b10_5">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> The three alternatives in order: <i>samanantaraś ca samanantarapratyayatayā</i> … <i>vedanāskandhaḥ</i> = 或等無間亦等無間緣…受蘊; <i>naiva samanantaro na samanantarapratyayaḥ … yas tato ’nyaḥ anāgato vedanāska(ndhaḥ)</i> = 或非等無間非等無間緣，謂…諸餘未來受蘊. The chapter asks the same of other lists, so the same wording may stand at another of its places. No addendum in SHT VII–XI names a text; SHT XII and XIII checked by K. Kano. Found by translating the fragment into Chinese.</p>
+  <div class="meta">SHT VII. <a href="https://idp.bl.uk/collection/?term=SHT+1685">Images (IDP)</a>. IDP: Abhidharma-Text. The four-way analysis of the feeling-aggregate as immediately preceding and as immediately preceding condition (<i>samanantara</i> / <i>samanantarapratyaya</i>; 等無間 / 等無間緣). Place: T 1542, 743b14–19.</div>
   <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">nāntiko vedanāśkandhah samanamtaraśca samanamtarapratyayatayā
-nai ○ va samanamtaro na samanamtarapratyayah
-namtarapratyayatayā pratyayaḥ samanamtara
-yastato &#x27;nyaḥ anāgato vedanāśka</pre><pre class="frag">1. 非等無間受蘊，亦非等無間緣。
-2. 非等無間，亦非等無間緣。
-3. 以等無間緣為緣，是等無間。
-4. 若異此者，未來受蘊</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T26_1542_012:0743b10_5</code> 記為因，謂善想行蘊及擇滅。
-幾因緣非有因等者，三是因緣亦有因，一應分別。
-謂法念住，若有為是因緣亦有因，若無為非因緣非有因。
-幾等無間非等無間緣等者，一非等無間非等無間緣，三應分別。
-<mark>謂受念住有三句</mark>。
-或等無間非等無間緣，謂未來現前正起受蘊，及過去現在阿羅漢命終時受蘊。<br><br><code>ZH_T26_1542_011:0735b12_3</code> 。
-幾無記非無記為因等者，一切非無記非無記為因。
-幾因幾非有因等者，一切是因緣亦有因。
-<mark>幾等無間非等無間緣等者</mark>，一非等無間非等無間緣，三應分別，謂佛證淨或是等無間非等無間緣、或是等無間亦等無間緣、或非等無間非等無間緣。</p></div>
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 <mark>na(m)tarapratyayatayā </mark>[<mark>pra]</mark>(<mark>tya)</mark>[<mark>ya]ḥ samanamta[ra</mark>] + + + [<mark>saman]</mark>(<mark>aṁ)</mark>[<mark>t]</mark>(<mark>ara)</mark>[<mark>pratya</mark>] .. + + ///
+2 nāntiko <mark>veda[n]āś[k]a[n]dhah sa[m]a[nam]taraś</mark>=[c]a <mark>samanamtarapratyayatayā</mark> + . . . . . ///
+3 [ta] .r. + . . . + + + . . . [ ] <mark>n=ai</mark> ○ <mark>va samanamtaro</mark> na <mark>sama(nam)ta[ra]</mark>(<mark>pratya)</mark>(<mark>yah</mark>) ///
+4 yas=tato &#x27;n[y]aḥ <mark>a[n]āgat[o]</mark> <mark>vedanāśka</mark></pre></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 1542, 743b14–b21</code> 應分別。謂受念住有三句。或等無間非等無間緣，謂未來現前正起受蘊，及過去現在阿羅漢命終時受蘊。<mark>或等無間亦等無間緣</mark>，謂除過去現在阿羅漢命終時受蘊，<mark>諸餘過</mark><mark>去現在受蘊。或非等無間非等無間緣</mark>，謂除未來現前正起受蘊，<mark>諸餘未來受蘊</mark>。心念住亦爾。法念住，有三句。或等無間非等無間緣，謂未來現前正起非受心所，及過去現在阿</p></div>
   </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording) · the passage</div>
+<div class="ln">1</div><div class="frag">(sama)naṁtarapratyayatayā pratyayaḥ samanaṁtara(ś ca)</div><div class="lib par">或等無間亦等無間緣</div>
+<div class="ln">2</div><div class="frag">vedanāskandhaḥ samanaṁtaraś ca samanaṁtarapratyayatayā</div><div class="lib par">諸餘過去現在受蘊</div>
+<div class="ln">3</div><div class="frag">naiva samanaṁtaro na samanaṁtarapratyayaḥ</div><div class="lib par">或非等無間非等無間緣</div>
+<div class="ln">4</div><div class="frag">yas tato ’nyaḥ anāgato vedanāska(ndhaḥ)</div><div class="lib par">諸餘未來受蘊</div>
+  </div>
+  <p class="fig">The three alternatives in order: <i>samanantaraś ca samanantarapratyayatayā</i> … <i>vedanāskandhaḥ</i> = 或等無間亦等無間緣…受蘊; <i>naiva samanantaro na samanantarapratyayaḥ … yas tato ’nyaḥ anāgato vedanāska(ndhaḥ)</i> = 或非等無間非等無間緣，謂…諸餘未來受蘊. The chapter asks the same of other lists, so the same wording may stand at another of its places. No addendum in SHT VII–XI names a text; SHT XII and XIII checked by K. Kano. Found by translating the fragment into Chinese.</p>
 </article>
 <article class="ev" id="sht-1686">
   <h3><span class="sht">SHT 1686</span> · Upāli&#x27;s question on who can split the community, as in the Sarvāstivāda Vinaya (十誦律, T 1435, 267a) <span class="tag">editors’ lead</span></h3>
-  <div class="meta">SHT VII. <a href="https://idp.bl.uk/collection/?term=SHT+1686">Images (IDP)</a>. IDP: Adhikaraṇavastu oder Prātimokṣavibhaṅga der Sarvāstivādin (?). The expelled monk (<i>utkṣiptaka</i>), his followers, and the followers of his followers, each asked in turn (<i>… anuvartakānuvartakaiḥ saṃgho bhidyeta</i>; 擯比丘、隨順擯比丘、助隨順擯比丘 … 皆能破僧不). IDP: “Adhikaraṇavastu oder Prātimokṣavibhaṅga der Sarvāstivādin (?)”. <a href="https://dharmamitra.org/nexus/db//zh/ZH_T23_1435_037/text?active_segment=ZH_T23_1435_037:0267a14_11">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> The editors (SHT VII): probably Vinaya, on who splits the community; they compare the Saṅghabhedavastu (SBV II 272), which has the expelled and the expellers only. Added here: the Chinese Sarvāstivāda Vinaya asks the question of three groups of three, 擯比丘、隨順擯比丘、助隨順擯比丘 (<i>utkṣiptaka</i>, <i>-anuvartaka</i>, <i>-anuvartakānuvartaka</i>), 作擯比丘 (<i>utkṣepaka</i>) and 大長老, where the fragment has the <i>sthalastha</i>, each with its followers. T 1435 has one sentence; the fragment runs through the combinations one by one, as the Mūlasarvāstivāda text does, so it is a fuller wording than the one translated. No addendum in SHT VII–XI names a text; SHT XII and XIII checked by K. Kano. Found by translating the fragment into Chinese.</p>
+  <div class="meta">SHT VII. <a href="https://idp.bl.uk/collection/?term=SHT+1686">Images (IDP)</a>. IDP: Adhikaraṇavastu oder Prātimokṣavibhaṅga der Sarvāstivādin (?). The expelled monk (<i>utkṣiptaka</i>), his followers, and the followers of his followers, each asked in turn (<i>… anuvartakānuvartakaiḥ saṃgho bhidyeta</i>; 擯比丘、隨順擯比丘、助隨順擯比丘 … 皆能破僧不). IDP: “Adhikaraṇavastu oder Prātimokṣavibhaṅga der Sarvāstivādin (?)”. Place: T 1435, 267a15–21.</div>
   <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">samgho bidyeta atha sthalasthā ○ nuvartakaiḥ atha sthalasthānuvartakānuvartakānuvartakaiḥ atha sthalasthānuvartakānuvartakaiḥ atha ukśiptakena atha ukśi-
-kiṁ bhadanta utkśepakānuvartartakaiḥ samgho bhidyeta atha ukśepakānuvartakaiḥ atha utkśiptakena atha ukśiptakānuvartakaiḥ atha ukśiptakānuvartakaiḥ atha
-kānuvartakaiḥ atha ukśiptakānuvartakānuvartakaiḥ samgho bhidyeta atha ukśiptakena atha ukśiptakānuvartakaiḥ atha ukśiptakānuvartakānuvartakaiḥ atha
-rtakaiḥ atha ukśepakānuvarta ○ kānuvartakaiḥ atha sthalasthaiḥ atha sthalasthāānuvartakaiḥ atha sthalasthānuvartakānuvartakaiḥ atha ukśiptakena</pre><pre class="frag">1. 僧伽若因隨順陸地者而破，或因隨順陸地者之隨順者而破，或因隨順陸地者之隨順者之隨順者而破，或因被擯棄者（被舉）而破，或因被擯棄者之隨順者而破。
-2. 世尊！若因隨順擯棄者而僧伽破，或因擯棄者之隨順者而破，或因擯棄者本身而破，或因擯棄者之隨順者而破，或因擯棄者之隨順者之隨順者而破。
-3. 若因隨順擯棄者之隨順者而僧伽破，或因擯棄者本身而破，或因擯棄者之隨順者而破，或因擯棄者之隨順者之隨順者而破。
-4. 若因隨順擯棄者之隨順者之隨順者而破，或因擯棄者之隨順者之隨順者而破，或因陸地者（住於陸地者）而破，或因隨順陸地者而破，或因隨順陸地者之隨順者而破。</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T23_1435_037:0267a14_11</code> 達於僧中乃至第二、第三唱言：
-『我調達作是語。
-』取籌者，如調達初唱竟共四伴取籌。
-」長老優波離問佛言：
-「世尊！
-<mark>擯比丘能破僧不</mark>？
-及隨順擯比丘、助隨順擯比丘，若作擯比丘及隨順作擯比丘、助隨順作擯比丘，若大長老及隨順大長老比丘、助隨順大長老比丘，皆能破僧不？<br><br><code>ZH_T23_1435_037:0267a20_1</code> 擯比丘、助隨順擯比丘，若作擯比丘及隨順作擯比丘、助隨順作擯比丘，若大長老及隨順大長老比丘、助隨順大長老比丘，皆能破僧不？
-」佛言：
-「<mark>一切比丘皆能破僧</mark>，<mark>唯除擯人不能破僧</mark>。
-」佛在王舍城。
-爾時六群比丘，以木棒自打治身。</p></div>
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 + + + + + [a]th<mark>a stha[la]sthānu[va]r[tak]ānuvartakaiḥ</mark> [atha] <mark>utk[śi]ptak[e]na</mark> atha <mark>utk[śi]ptakānuvartakai</mark> || [ | ] kiṁ <mark>bhadanta </mark>u<mark>k[śepak]ai[ḥ sam]gho bhidyeta</mark> atha <mark>utk[śepakānuvartakai</mark> || [ | ] kiṁ <mark>bhadanta </mark>u<mark>k[śepakai]ḥ sam[gho]</mark> <mark>bhidyeta</mark> atha <mark>utk[śepakānuvartakai</mark>
+2 (<mark>rtakaiḥ</mark> a)[th](a) u<mark>k[śepakā(nu)</mark>]<mark>va[r]ta</mark> ○ <mark>kānuvartakaiḥ</mark> ath<mark>a sthalasthaiḥ</mark> [ath<mark>a stha]la[sthā]ā[nu]var[tak]aiḥ</mark> ath<mark>a sthalasthānuvartakānuvartakaiḥ</mark> [atha] u<mark>k[śi]ptakena</mark> | atha [u]-
+3 (<mark>tk[śiptakā]n)uvartakai[ḥ</mark> atha <mark>utk[śi</mark>] ○ <mark>ptakānuvartakānuvartakai</mark> || [ | ] kiṁ [<mark>bhada]</mark>(<mark>nta utk[śe]pa)kānuvarta[rta]k[ai]ḥ samgh[o]</mark> <mark>bhidyeta</mark>] atha [u<mark>k[śepakānuvarta]k[ai]ḥ</mark> a[th]a <mark>utk[śi]ptak[e]na</mark> atha u<mark>k[śiptakānuvar]ta[kai]ḥ</mark> atha u<mark>k[śi]ptak[ā]nuvarta[kai]ḥ</mark> atha
+4 + + + + ath<mark>a sthalasthānuva</mark> ○ <mark>rtakaiḥ</mark> ath<mark>a stha[la]sthanuvartakānuvartakaiḥ</mark> a[th]a u<mark>k[śiptak[e]na</mark> atha u<mark>k[śiptakānuvar]ta[kai]ḥ</mark> atha u<mark>k[śi]ptak[ā]nuvarta[kai]ḥ</mark> atha
+5 + + + + [ | ] kiṁ [<mark>bha]danta</mark> | u<mark>k[śiptakānuvartakānuva]r[tak]ai[ḥ sam]gho bhidyeta</mark> [a]th<mark>a </mark>[<mark>stha]lasthaiḥ</mark> ath<mark>a s[tha]lasthā[nu]vartakaiḥ</mark> ath<mark>a sthalasthānuvartakānuvartakaiḥ</mark> atha
+1 + + + + + atha <mark>utk[śi]ptakānuvartakaiḥ</mark> atha u<mark>k[śiptakānuvartakānuvartakaiḥ</mark> atha [u<mark>k[ś]</mark>(<mark>e)</mark>-<mark>pakai]ḥ</mark> atha u<mark>k[śepakai]ḥ</mark> atha u<mark>k[śe]pak[ā]nuvartakai</mark> || [ | ] kiṁ <mark>bhadanta sthalasth[ai</mark>]
+2 (<mark>samgho </mark>b<mark>i)</mark>[<mark>dye]ta</mark> ath<mark>a </mark>[<mark>stha]lasthā</mark> ○ <mark>nuvartakaiḥ</mark> ath<mark>a sthalasthānuvartakānuvartakānuvartakaiḥ</mark> ath<mark>a sthalasthānuvartakānuvartakaiḥ</mark> atha u<mark>k[śiptakena</mark> atha uk[śi]-
+3 (<mark>ptakena</mark>) [a]tha u<mark>k[śiptakānuva</mark> ○ <mark>rtakaiḥ</mark> atha u<mark>k[śiptakānuvartakānuvartakaiḥ</mark> atha u<mark>k[śepakai]ḥ</mark> atha u<mark>k[śepakai]ḥ</mark> atha u<mark>k[śepakā]nuvarta[kai]ḥ</mark> atha uk[śe-
+4 (<mark>pakānuva)rtakānuvartakai</mark> || ○ [ | ] kiṁ <mark>bhadanta sthalasthānuvartakaiḥ samgho bhidyeta</mark> ath<mark>a sthalasthānuvartakānuvartakaiḥ</mark> atha <mark>utk[śi]ptakena</mark> atha u<mark>k[śi]pta</mark>-
+5 (<mark>kānuvartakaiḥ</mark>) atha u<mark>k[śiptakānuvartakānuvartakaiḥ samgho bhidyeta</mark> atha u<mark>k[śiptakena</mark> atha u<mark>k[śiptakānuvartakai]ḥ</mark> atha u<mark>k[śiptakānuva]r[tak]ā[nu]vartakaiḥ</mark> atha u</pre></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 1435, 267a14–a21</code> 僧中乃至第二、第三唱言：『我調達作是語。』取籌者，如調達初唱竟共四伴取籌。」長老優波離問佛言：「世尊！<mark>擯比丘能破僧不？及隨順擯</mark><mark>比丘、助隨順擯比丘，若作擯比丘及隨順作</mark><mark>擯比丘、助隨順作擯比丘，若大長老及隨順</mark><mark>大長老比丘、助隨順大長老比丘</mark>，皆能破僧不？」佛言：「一切比丘皆能破僧，唯除擯人不能破僧。」</p></div>
   </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording) · the passage</div>
+<div class="ln"></div><div class="frag">utkṣiptakena atha utkṣiptakānuvartakaiḥ atha utkṣiptakānuvartakānuvartakaiḥ</div><div class="lib par">擯比丘能破僧不？及隨順擯比丘、助隨順擯比丘</div>
+<div class="ln"></div><div class="frag">kiṁ bhadanta utkṣepakaiḥ saṁgho bhidyeta atha utkṣepakānuvartakaiḥ</div><div class="lib par">若作擯比丘及隨順作擯比丘、助隨順作擯比丘</div>
+<div class="ln"></div><div class="frag">atha sthalasthaiḥ atha sthalasthānuvartakaiḥ atha sthalasthānuvartakānuvartakaiḥ</div><div class="lib par">若大長老及隨順大長老比丘、助隨順大長老比丘 (that 大長老 stands for sthalastha is a guess)</div>
+  </div>
+  <p class="fig">The editors (SHT VII): probably Vinaya, on who splits the community; they compare the Saṅghabhedavastu (SBV II 272), which has the expelled and the expellers only. Added here: the Chinese Sarvāstivāda Vinaya asks the question of three groups of three, 擯比丘、隨順擯比丘、助隨順擯比丘 (<i>utkṣiptaka</i>, <i>-anuvartaka</i>, <i>-anuvartakānuvartaka</i>), 作擯比丘 (<i>utkṣepaka</i>) and 大長老, where the fragment has the <i>sthalastha</i>, each with its followers. T 1435 has one sentence; the fragment runs through the combinations one by one, as the Mūlasarvāstivāda text does, so it is a fuller wording than the one translated. No addendum in SHT VII–XI names a text; SHT XII and XIII checked by K. Kano. Found by translating the fragment into Chinese.</p>
 </article>
 <article class="ev" id="sht-1706">
   <h3><span class="sht">SHT 1706</span> · A commentary that follows the Nyāyānusāra on whether the eye or consciousness sees (阿毘達磨順正理論, T 1562, 366c–367a) — found by K. Kano (2026); plausible, the work itself open <span class="tag">plausible</span></h3>
-  <div class="meta">SHT VII. <a href="https://idp.bl.uk/collection/?term=SHT+1706">Images (IDP)</a>. IDP: Abhidharma-Text. With SHT X 4150 (the piece that has the akṣaras once known only from Lüders's copy). The fragment glosses another text: it cites words with <i>iti</i>, explains with <i>ity arthaḥ</i>, and names the speakers, <i>sūtrakāra</i> and <i>śāstrakāraḥ</i>. The points come in Saṃghabhadra's order in his dispute with the <i>sūtrakāra</i> (經主, Vasubandhu) on Kośa I.42: “there is no such fault here” (<i>na cātraiṣa doṣa iti</i>; 而無斯過); <i>manas</i> as the consciousness just past (<i>samanantarātītam</i>; 以過去故); “showing the proof that consciousness is called <i>manas</i>” (<i>vijñānasya manastvenābhidhāne jñāpakapradarśanam</i>), where Saṃghabhadra quotes sūtras that say <i>manas</i> for consciousness (由意暴惡 …); “because it is not established” (<i>asiddhatvād iti</i>; 此不成因 … 非極成故); the figure “the benches cry out” (<i>(mañcāḥ) kro(śantīty) upacāraḥ</i>; 如世間說床座言聲) with the answer <i>na tu tat siddham iti</i> (非有識見彼此極成). Whether the text commented on is the Nyāyānusāra itself is open. <a href="https://dharmamitra.org/nexus/db//zh/ZH_T29_1562_007/text?active_segment=ZH_T29_1562_007:0366b28_15">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> found by Kazuo Kano (17 Nov 2026); checked here on the Chinese: the points in Saṃghabhadra’s order (而無斯過; the sūtras that say <i>manas</i> for consciousness; 此不成因; 床座言聲 = <i>(mañcāḥ) kro(śanti)</i>). Whether it comments on the Nyāyānusāra itself is open. Wille’s survey (2014) and the index of SHT XIII: Abhidharma, undetermined.</p>
+  <div class="meta">SHT VII. <a href="https://idp.bl.uk/collection/?term=SHT+1706">Images (IDP)</a>. IDP: Abhidharma-Text. With SHT X 4150 (the piece that has the akṣaras once known only from Lüders's copy). The fragment glosses another text: it cites words with <i>iti</i>, explains with <i>ity arthaḥ</i>, and names the speakers, <i>sūtrakāra</i> and <i>śāstrakāraḥ</i>. The points come in Saṃghabhadra's order in his dispute with the <i>sūtrakāra</i> (經主, Vasubandhu) on Kośa I.42: “there is no such fault here” (<i>na cātraiṣa doṣa iti</i>; 而無斯過); <i>manas</i> as the consciousness just past (<i>samanantarātītam</i>; 以過去故); “showing the proof that consciousness is called <i>manas</i>” (<i>vijñānasya manastvenābhidhāne jñāpakapradarśanam</i>), where Saṃghabhadra quotes sūtras that say <i>manas</i> for consciousness (由意暴惡 …); “because it is not established” (<i>asiddhatvād iti</i>; 此不成因 … 非極成故); the figure “the benches cry out” (<i>(mañcāḥ) kro(śantīty) upacāraḥ</i>; 如世間說床座言聲) with the answer <i>na tu tat siddham iti</i> (非有識見彼此極成). Whether the text commented on is the Nyāyānusāra itself is open. Place: T 1562, 366c15–367a14.</div>
   <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">prasajyata ity āha na cātraiṣa doṣa iti
-manaḥśabdena samanantarātītam avasthāntaraparicchinnam
-vijñānasya manastvenābhidhāne jñāpakapradarśanam
-cakṣuṣaiva tasya darśanasya
-sūtrakāraḥ asiddhatvād iti śāstrakāraḥ
-mañcāḥ krośantīty upacāraḥ na tu tat siddham iti vijñānaṃ darśana
-na hi jagati sakale kaścit padārtho &#x27;bhidh</pre><pre class="frag">1. 此中無過。
-2. 意聲者，謂次第滅心。
-3. —
-4. 眼見色，耳聞聲，鼻嗅香，舌甞味，身覺觸，意知法。
-5. 論師說「不成」，經主說「非成」。
-6. 如言「床座啼哭」，此是假名施設，非實成就。識即是見，亦復如是。
-7. 一切世間無有物， 不為名字所分別。</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T29_1562_007:0366b28_15</code> 以即意識能了諸法，非餘意了識為方便。
-豈不說意亦有斯過，謂如說眼為門，即知是眼識為見方便。
-如是說意為門，亦知是意識為了方便。
-<mark>雖復說意</mark>，<mark>而無斯過</mark>。
-由聞意名，唯作意解，非謂意識。
-所以者何？
-眼根有用，識俱生故。<br><br><code>ZH_T29_1562_007:0366c19_8</code> 。
-何緣經主起此執耶？
-由彼經言：
-<mark>意能識法</mark>，<mark>非意能識</mark>，<mark>以過去故</mark>。
-意是識依，故說能識，眼亦爾者。
-此不成證，意與意識種類一故。
-以意識相即是意故，說意能識於相無違。
-如契經言：
-由意暴惡，所作所說無非不善。<br><br><code>ZH_T29_1562_007:0367a06_14</code> 識法言，可就所依說識無過，有處定說識能識故，無處定說意能識故，於此義中無異執故。
-又經主說：
-或就所依說能依業，<mark>如世間說床座言聲</mark>。
-經主何因起斯定執？
-餘言餘解，不可無因。
-若謂有因所依眼力識見色故，此不成因，識見色因非極成故。<br><br><code>ZH_T29_1562_007:0367a08_7</code> 起斯定執？
-餘言餘解，不可無因。
-若謂有因所依眼力識見色故，<mark>此不成因</mark>，<mark>識見色因非極成故</mark>。
-我等宗說，識能住持所依眼根令能見色，故言識見因不極成。
-又無餘經定說識見。
-豈不如說床座言聲，此說可然，以極成故。</p></div>
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + + + sajyata ity=āha | na <mark>c=ātr=aīṣa</mark> doṣa iti | <mark>ma[n]as</mark>o ma + ///
+2 /// + + + .. <mark>jñānakāyasvābhāvyān=manasaṁ manovijñānatvaṁ</mark> | katham ///
+3 /// ○ saṁbhedaḥ syāt=tataś=c=āvaśyaṁ bhedaḥ pradarśayita[vyo] yo ///
+4 /// ○ dhuḥ atr=āpy=āhuḥ na pūrvoktam=eva sādhu | paścād=a[p]i + ///
+5 /// ○ tena manodar[s]<mark>ānatvaṁ</mark>=asy=āsi <mark>siddhaṁ</mark> | nanu <mark>sūtrā</mark> .. + ///
+6 /// ○ dasya | atr=āpy=āhuḥ yadi sūtroktam | cakṣuṣo [y]. + ///
+7 /// [hr]tya kalpayati | aśr[ut]aparikalpaś=ca na jyāyā ni .i + + ///
+8 /// [<mark>manāḥ]</mark> <mark>śabdena samanantarātītam</mark>=avasthāṁtaraparicchi[nna]m + + . + ///
+1 /// <mark>vijñānas</mark>y<mark>a manas</mark>tven=ābhidhāne jñāpakapradarśanaṁ | mana + + + ///
+2 /// ś=aiva tatkalpaṇād=iti | cakṣuṣ=aiva tasya darśanasya saṁpā + + + ///
+3 /// ○ sy=<mark>āsiddhaṁ</mark> | nanu <mark>sūtrā</mark>ntaka ity=arthah ca masya .. + + ///
+4 /// ○ | <mark>sūtrakāra</mark> || <mark>asiddhatvād</mark>=iti | <mark>śāstrakāraḥ</mark> ka + + + ///
+5 /// ○ kro<mark>pacāraḥ</mark> na tu tat=<mark>siddham</mark>=iti | <mark>vijñāna</mark>ṁ darśana + + ///
+6 /// ○ sy=ākriyāyām padārth<mark>āntara</mark>sācivyaniṣaṁsā[s]=ca]kṣu + ///
+7 /// + + + sy=eti | tad=[g]amayati | n=āsyā darśanaṁ kad=eti | syād=etat=tam ///
+8 /// + + + nām=eva | na hi jagati sakale kaścit=padā[rtho] &#x27;bhi[dh]. ///</pre></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 1562, 366c14–367a11</code> 二種，一者無用、二者有用。雖無用意不能了法，而能為門引有用意令生了法。意識即意故，意即意識故，<mark>說意能了，無有過失</mark>。如是等義辯釋此經，是故不應引為定證，遮見是眼、成見是識。又經主言：<mark>然經說眼能見色者</mark>，是見所依故說能見。何緣經主起此執耶？由彼經言：意能識法，<mark>非意能識，以過去故</mark>。意是識依，故說能識，眼亦爾者。此不成證，<mark>意與意</mark><mark>識種類一故</mark>。以意識相即是意故，說意能識於相無違。如契經言：由意暴惡，所作所說無非不善。不應說言由過去意，能起如是身語 <span class="cut">…</span> 所依說識無過，有處定說識能識故，無處定說意能識故，於此義中無異執故。又經主說：或就所依說能依業，<mark>如世間說床座言聲</mark>。經主何因起斯定執？餘言餘解，不可無因。若謂有因所依眼力識見色故，<mark>此不成因</mark>，識見色因非極成故。我等宗說，識能住持所依眼根令能見色，故言識見因不極成。又無餘經</p></div>
   </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording) · the passage</div>
+<div class="ln">A1</div><div class="frag">na cātraiṣa doṣa iti</div><div class="lib par">說意能了，無有過失</div>
+<div class="ln">A2</div><div class="frag">(vi)jñānakāyasvābhāvyān manasaṁ manovijñānatvaṁ</div><div class="lib par">意與意識種類一故</div>
+<div class="ln">A5</div><div class="frag">nanu sūtrā-</div><div class="lib par">然經說眼能見色者</div>
+<div class="ln">A8</div><div class="frag">manāḥ śabdena samanantarātītam</div><div class="lib par">非意能識，以過去故</div>
+<div class="ln">B4</div><div class="frag">sūtrakāra || asiddhatvād iti | śāstrakāraḥ</div><div class="lib par">此不成因</div>
+<div class="ln">B5</div><div class="frag">(mañcāḥ) kro(śantīty u)pacāraḥ na tu tat siddham iti</div><div class="lib par">如世間說床座言聲</div>
+  </div>
+  <p class="fig">found by Kazuo Kano (17 Nov 2026); checked here on the Chinese: the points in Saṃghabhadra’s order (而無斯過; the sūtras that say <i>manas</i> for consciousness; 此不成因; 床座言聲 = <i>(mañcāḥ) kro(śanti)</i>). Whether it comments on the Nyāyānusāra itself is open. Wille’s survey (2014) and the index of SHT XIII: Abhidharma, undetermined.</p>
 </article>
 <article class="ev" id="sht-1732">
   <h3><span class="sht">SHT 1732</span> · Commentary on the Jñānaprasthāna: hrī and apatrāpya (阿毘達磨大毘婆沙論, T 1545, 180a28–c12; 阿毘曇毘婆沙論, T 1546, 136b) <span class="tag">identified</span></h3>
-  <div class="meta">SHT VII. <a href="https://idp.bl.uk/collection/?term=SHT+1732">Images (IDP)</a>. IDP: Abhidharma-Text. A commentary on the Jñānaprasthāna's definitions of shame (<i>hrī</i>) and dread of blame (<i>apatrāpya</i>; T 1544, 925a: <i>… sapratīśatā sabhayavaśavartitā iyam ucyate hrīḥ</i>), in the manner of T 1545 and T 1546. The catalogue's reverse comes first: why the question is raised (<i>praśnaḥ kimartham ārabdhaḥ</i>): the sūtra does not explain the two, people take one for the other (<i>hrīmantaṃ dṛṣṭvā vaktāro bhavanti …</i>), so the treatise <i>svabhāvanirdeśaṃ kurute nānākaraṇaṃ codbhāvayati</i>; the sūtra of the two white dharmas that guard the world (<i>bhrātā vā bhaginī vā putro vā duhitā vā</i>). Then the obverse: the definition, the views that it states the nature (<i>svabhāvanirdeśa</i>) or the aspect (<i>ākāranirdeśa</i>, with the four alternatives, <i>catuṣkoṭika</i>), and the definition of <i>apatrāpya</i>. The order of the reasons and views is that of T 1545; <i>jugupsā</i> agrees with 惡賤 of T 1546 against 羞 of T 1545: a Sanskrit commentary of its own wording. Not identified in SHT XII or XIII (index of XIII: Abhidharma text, undetermined; checked by K. Kano). <a href="https://dharmamitra.org/nexus/db//zh/ZH_T27_1545_035/text?active_segment=ZH_T27_1545_035:0180a29_8">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> Chinese: ten lines in the order of T 1545, the catalogue’s reverse first; <i>jugupsā</i> with T 1546 (惡賤). A commentary of its own wording. Not identified in SHT XII or XIII (index of XIII: Abhidharma text, undetermined; checked by K. Kano). Not a piece of the Vibhāṣā leaf Pelliot Bleu 333 (F. Enomoto 1993), which has another script and passage; whether it is of that recension is open.</p>
+  <div class="meta">SHT VII. <a href="https://idp.bl.uk/collection/?term=SHT+1732">Images (IDP)</a>. IDP: Abhidharma-Text. A commentary on the Jñānaprasthāna's definitions of shame (<i>hrī</i>) and dread of blame (<i>apatrāpya</i>; T 1544, 925a: <i>… sapratīśatā sabhayavaśavartitā iyam ucyate hrīḥ</i>), in the manner of T 1545 and T 1546. The catalogue's reverse comes first: why the question is raised (<i>praśnaḥ kimartham ārabdhaḥ</i>): the sūtra does not explain the two, people take one for the other (<i>hrīmantaṃ dṛṣṭvā vaktāro bhavanti …</i>), so the treatise <i>svabhāvanirdeśaṃ kurute nānākaraṇaṃ codbhāvayati</i>; the sūtra of the two white dharmas that guard the world (<i>bhrātā vā bhaginī vā putro vā duhitā vā</i>). Then the obverse: the definition, the views that it states the nature (<i>svabhāvanirdeśa</i>) or the aspect (<i>ākāranirdeśa</i>, with the four alternatives, <i>catuṣkoṭika</i>), and the definition of <i>apatrāpya</i>. The order of the reasons and views is that of T 1545; <i>jugupsā</i> agrees with 惡賤 of T 1546 against 羞 of T 1545: a Sanskrit commentary of its own wording. Not identified in SHT XII or XIII (index of XIII: Abhidharma text, undetermined; checked by K. Kano). Place: T 1545, 180a28–c12.</div>
   <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">hrīḥ katarad avatrāpyam praśnaḥ kimartham ārabdho buddhasūtre
-hrīmantaṃ dṛṣṭvā vaktāro bhavanti kīdṛśo &#x27;yam anavatrāpī
-svabhāvanirdeśaṃ kurute nānākaraṇaṃ codbhāvayati
-yasmād anayoḥ satoḥ prajā saṃbhedaṃ na gacchanti bhrātā vā bhaginī vā putro vā duhitā vā
-imau dvau śuklau dharmau lokaṃ pālayatas tasmān mātrādayaḥ prajñāyante
-sapratīśatā sabhayavaśavartiteyam ucyate hrīḥ vyañjanavaicitryam
-kecid āhuḥ svabhāvanirdeśo yady evaṃ kīdṛkṣair ākārair vartate
-ākāranirdeśas te tataḥ catuṣkoṭikaṃ kurvanti vistareṇa pūrvavat
-svabhāvākārau pūrvavat āvatrāpyaṃ katarat</pre><pre class="frag">1. 此二法有何差別？問曰：佛經中何故說此二法？
-2. 若見慚者，人皆謂言：「此是何等無羞恥人？」
-3. 此中自說其相，亦顯差別。
-4. 若父母在，兄弟姊妹、兒子孫息不相離別。
-5. 此二白法能護世間，是故知有父母等。
-6. 所謂「愧」，是指對他人有所顧慮、心存敬畏。這種因畏懼而受他力支配的心理狀態，在文字上被稱為「愧」。
-7. 若爾，自性既已說竟，以何行相而轉？
-8. 彼人以此四句廣說，如先所說。
-9. 自性、行相如前所說。云何名為愧？</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T27_1545_035:0180a29_8</code> 答為廣分別契經義故。
-謂契經說有慚有愧。
-雖作是說而不廣辨。
-云何為慚云何為愧。
-經是此論所依根本彼所不分別者今應廣分別之。
-復次欲令疑者得決定故。
-謂此二法展轉相似。
-<mark>世間有情見有慚者言是有愧</mark>。
-見有愧者言是有慚。<br><br><code>ZH_T27_1545_035:0180b22_5</code> 雖差別而體無異。
-問此中所說差別名言。
-為顯自性。
-為顯行相。
-為顯所緣。
-<mark>有作是說</mark>。
-<mark>此顯慚自性</mark>。
-<mark>問若爾慚行相云何</mark>。
-答如一切善心心所法行相此行相亦爾。
-所以者何。
-彼相應故。
-問慚所緣云何。
-答一切法。<br><br><code>ZH_T28_1546_019:0136b13_1</code> 差別故，而作此論。
-復有說者，慚愧是無慚無愧近對治，先說無慚無愧，今說慚愧是彼近對治。
-復有說者，此是佛經。
-佛經中說：
-<mark>有二白法守護世人</mark>，<mark>所謂慚</mark>、愧。
-若世人無此二法，則謂不施設父母兄弟姊妹男女眷屬，有眾生種種形差別，謂猪羊雞犬驢馬狐狼等禽狩。</p></div>
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// .ā <mark>sapratīśatā sabhayavaśavartit=eyam=ucyate</mark> hrīvyamjanavaici[try]. + ///
+2 /// + + vid=āhuḥ <mark>svabhāvanirdeśo</mark> yady=evaṃ <mark>kīdrkṣair=ākārair=vartate</mark> | [ye] ///
+3 /// + + [<mark>k]āranirdeśas</mark>=te <mark>tataḥ catuskoṭikam kurvaṃti</mark> vistareṇa pūrvava[kt]. ///
+4 /// + + + [na]t<mark>ā prati</mark>hrīyamānatā jugupsā jugupsanā jugupsamā ///
+5 /// + + + <mark>bhāvākāra</mark>u pūrvavat\* || <mark>āvatrāpyam katarat</mark>\* yad=<mark>āvatrap[ya</mark>] ///
+6 /// + + + .. pūrvavat\* : || atr=āha kim=atra <mark>svabhāvanirdeśa</mark>ḥ kṛto vi ///R
+1 /// + + + + [rā] hrīh <mark>katarad=avatrāpyam</mark>\* <mark>praśnaḥ</mark> kim=<mark>artham=ārabdho buddhasū[tr</mark>]. ///
+2 /// + + + + šau <mark>hrīmaṇt[am]</mark> <mark>drśtvā vaktāro bhavaṁti</mark> kiḍṣo &#x27;yam=an<mark>avatrāp</mark>ī a + ///
+3 /// + + + + <mark>svabhāvanirdeśam kurute nānākaraṇaṁ c=odbhāvyati</mark> apa .. ///
+4 /// + + + + pya <mark>apare yasmād=anayoḥ satoḥ prajā saṁbhedam</mark> na <mark>gacchaṁti</mark> ya + ///
+5 /// + + <mark>bhrātā vā bhagini</mark> vā <mark>putro</mark> vā <mark>duhitā</mark> v=āny<mark>atarā</mark>nyatare vā + ///
+6 /// .=[ta]rh=īmau dvau <mark>śuklau dharmau lokaṁ pālayatas</mark>=tasmān=mātrādayaḥ prajñā + ///</pre></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 1545, 180a26–b29</code> 三藏法師玄奘奉　詔譯雜蘊第一中無慚愧納息第五之二<mark>云何慚云何愧乃至廣說。問何故作此論。答</mark><mark>為廣分別契經義故</mark>。謂契經說有慚有愧。雖作是說而不廣辨。云何為慚云何為愧。經是此論所依根本彼所不分別者今應廣分別之。復次欲令疑者得決定故。謂此二法展轉相似。世間有情<mark>見有慚者言是</mark><mark>有愧</mark>。見有愧者言是有慚。勿謂此二其體是一。<mark>今欲顯示性相差別</mark>令彼疑者得決定解。復次前雖已說無慚無愧而未說彼近對治法。今欲說彼近對治法所謂慚愧。復次如是二法唯是善性亦是施設善法勝因。如說何法相應心品一向是善。謂慚與愧欲顯其相令勤修習。復次如是二法守護世間。如世尊說<mark>有二白法能護世間</mark>。謂慚與愧。若無此二是則應無善趣解脫。欲顯其相令勤修習。復次<mark>如是二法能令有</mark><mark>情種種差別</mark>。所謂<mark>父母兄弟姊妹男女眷屬</mark>尊卑長幼。若無此二如牛羊等。便無尊卑長幼差別。欲顯其相令勤修習故作斯論。云何慚。答諸有慚有所慚有異慚。有羞有所羞有異羞。有敬有敬性。有自在有自在性。<mark>於自在者有怖畏轉。是謂慚</mark>。此本論主於異名義得善巧故作種種說。文雖差別而體無異。問此中所說差別名言。為顯自性。為顯行相。為顯所緣。<mark>有作是說。此</mark><mark>顯慚自性。問若爾慚行相云何</mark>。答如一切善心心所法行相此行相亦爾。所以者何。彼相應故。問慚所緣云何。答一切法。有餘師說。<mark>此</mark><mark>顯慚行相。此行相對餘應作四句</mark>。有慚非慚行相轉。謂慚作餘行相轉。有慚行相轉非慚謂慚相應法作慚行相轉。有慚亦慚行相</p></div>
   </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording) · the passage</div>
+<div class="ln">R1</div><div class="frag">hrīh katarad avatrāpyam praśnaḥ kim artham ārabdho buddhasūtr(a-)</div><div class="lib par">云何慚云何愧乃至廣說。問何故作此論。答為廣分別契經義故</div>
+<div class="ln">R2</div><div class="frag">hrīmaṇtam dṛśtvā vaktāro bhavaṁti</div><div class="lib par">見有慚者言是有愧</div>
+<div class="ln">R3</div><div class="frag">svabhāvanirdeśam kurute nānākaraṇaṁ codbhāvyati</div><div class="lib par">今欲顯示性相差別</div>
+<div class="ln">R4</div><div class="frag">apare yasmād anayoḥ satoḥ prajā saṁbhedam na gacchaṁti</div><div class="lib par">如是二法能令有情種種差別</div>
+<div class="ln">R5</div><div class="frag">bhrātā vā bhagini vā putro vā duhitā vā</div><div class="lib par">父母兄弟姊妹男女眷屬</div>
+<div class="ln">R6</div><div class="frag">dvau śuklau dharmau lokaṁ pālayatas</div><div class="lib par">有二白法能護世間</div>
+<div class="ln">V1</div><div class="frag">sapratīśatā sabhayavaśavartiteyam ucyate hrī</div><div class="lib par">於自在者有怖畏轉。是謂慚</div>
+<div class="ln">V2</div><div class="frag">āhuḥ svabhāvanirdeśo yady evaṁ kīdṛkṣair ākārair vartate</div><div class="lib par">有作是說。此顯慚自性。問若爾慚行相云何</div>
+<div class="ln">V3</div><div class="frag">(ā)kāranirdeśas te tataḥ catuskoṭikam kurvaṁti</div><div class="lib par">此顯慚行相。此行相對餘應作四句</div>
+<div class="ln">V5</div><div class="frag">āvatrāpyam katarat</div><div class="lib par">云何愧</div>
+  </div>
+  <p class="fig">Chinese: ten lines in the order of T 1545, the catalogue’s reverse first; <i>jugupsā</i> with T 1546 (惡賤). A commentary of its own wording. Not identified in SHT XII or XIII (index of XIII: Abhidharma text, undetermined; checked by K. Kano). Not a piece of the Vibhāṣā leaf Pelliot Bleu 333 (F. Enomoto 1993), which has another script and passage; whether it is of that recension is open.</p>
 </article>
 <article class="ev" id="sht-1736">
   <h3><span class="sht">SHT 1736</span> · The four persons; not the wording of the Saṅgītiparyāya (阿毘達磨集異門足論, T 1536, 404c) <span class="tag">type of text only</span></h3>
-  <div class="meta">SHT VII. <a href="https://idp.bl.uk/collection/?term=SHT+1736">Images (IDP)</a>. IDP: Sūtra-Fragment. The person who acts for his own good and for others' (<i>ātmahitāya pratipannaḥ parahitāya ca</i>; 有自利行亦有利他行). <a href="https://dharmamitra.org/nexus/db//zh/ZH_T26_1536_009/text?active_segment=ZH_T26_1536_009:0404c15_4">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> an exposition of the four persons who act for their own good, for that of others, for both or for neither (Saṅgītisūtra IV.42): the one who sees the dharmas as they are, the one who recites and explains to others what he has learnt. The wording is not that of the Saṅgītiparyāya (T 1536, 404c–405a), which explains the four by quickness of understanding and skill in speech, as the editors of SHT VII already say; the row stood among the editors’ leads until 8 Dec 2026.</p>
+  <div class="meta">SHT VII. <a href="https://idp.bl.uk/collection/?term=SHT+1736">Images (IDP)</a>. IDP: Sūtra-Fragment. The person who acts for his own good and for others' (<i>ātmahitāya pratipannaḥ parahitāya ca</i>; 有自利行亦有利他行). Place: T 1536, 404c13–405a6.</div>
   <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">yati ayam pudgala ātmahitāya pratipanna parahitāya
-hitāya pratipanno parahittāya ca iha pudgalo
-nadhividhya adhividhya yathābhūtām samya
-vat\ na tu tāṃ dharmām yathābhūtam samya</pre><pre class="frag">1. 若此補特伽羅，為自利益而行正行，亦為他利而修正行。
-2. 在此補特伽羅之中，既修自利之行，亦修利他之業。
-3. 於諸法中未能如實通達，亦未能如實了知。
-4. 對於那些法，無法依照其真實本相進行正確的認知與理解。</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T26_1536_009:0404c15_4</code> 、有補特伽羅有利他行無自利行；
-三、<mark>有補特伽羅有自利行亦有利他行</mark>；
-四、有補特伽羅無自利行亦無利他行。
-云何有補特伽羅有自利行無利他行？
-答：
-如世尊說：
-苾芻當知，世有一類補特伽羅，自於諸善法有速諦察忍。</p></div>
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 yati ayam pudgala ātmahitāya pratipanna parahit[ā](ya) ///
+2 pratipanno [na] parahitāya iha pu ○ ///
+3 n=adhivi[dh]y(a) adhividhya yathābh[ū]tām samya ○ ///
+4 + vat\* katama pudgala ā[tma](h)i[tā]ya ○ ///
+5 + .āri[n]i ayam pudgala āt[m]ah[i]tāya pratipanno [bh]. + ///
+1 + [pa]rebhya samprakāśaya[ti] a]yam pudgala ātmahi[t]. ///
+2 + vat\* na tu tāṃ dharmām yathābhū[tam] samya ○ ///
+3 [nno] n=āt[m]a[hi]tāya katamaṃ pudgalo n=aiv=ā ○ ///
+4 śyati n=āpi yathāśrutām yath(ā)panyāptām ○ ///
+5 hitāya pratipanno parahit[t]āya ca iha pudgalo ///</pre></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 1536, 404c13–405a06</code> 自利行等四補特伽羅者，一、有補特伽羅有自利行無利他行；二、有補特伽羅有利他行無自利行；三、有補特伽羅有自利行亦有利他行；四、有補特伽羅無自利行亦無利他行。云何有補特伽羅有自利行無利他行？答：如世尊說：苾芻當知，世有一類補特伽羅，自於諸善法有速諦察忍。彼於諸法為知義故、為知法故，精勤修習法隨法行、和敬行、隨法行，而言詞不調善語具不圓滿，亦不成就上首語、美妙語、顯了語、易解語、無依語、無盡語，乃至於義為令他知，不能示現、不能教導、不能讚勵、不能慶慰、不能讚歎，示現教導讚勵慶慰修善者者，不能勤為四眾說法，是名有補特伽羅有自利行無利他行。云何有補特伽羅有利他行無自利行？答：如世尊說：苾芻當知，世有一類補特伽羅，自於諸善法無速諦察忍。彼於諸法不為知義、不為知法，不勤修習法隨法行、和敬行、隨法行，而言詞調善語具圓滿，亦成就上首語、美妙語、顯了語、易解語、無依語、無盡語，乃至於義為令他知，能示現能教導能讚勵能慶慰亦能讚歎，示現教導讚勵慶慰修善者者，亦能勤為四眾說法，是名有補特伽羅有利他行無自利行。云</p></div>
   </div>
+  
+  <p class="fig">an exposition of the four persons who act for their own good, for that of others, for both or for neither (Saṅgītisūtra IV.42): the one who sees the dharmas as they are, the one who recites and explains to others what he has learnt. The wording is not that of the Saṅgītiparyāya (T 1536, 404c–405a), which explains the four by quickness of understanding and skill in speech, as the editors of SHT VII already say; the row stood among the editors’ leads until 8 Dec 2026.</p>
 </article>
 <article class="ev" id="sht-1746">
   <h3><span class="sht">SHT 1746</span> · Nyāyānusāra (阿毘達磨順正理論, T 1562, 571a–b) — so IDP; verified here <span class="tag">already identified</span></h3>
-  <div class="meta">SHT VII. <a href="https://idp.bl.uk/collection/?term=SHT+1746">Images (IDP)</a>. IDP: Saṃghabhadra, Nyāyānusāra. On Kośa IV.51–53, in which realms the four kinds of karma are produced. The printed entry (SHT VII) calls it an unknown commentary on the Kośa; IDP gives the Nyāyānusāra. Four consecutive lines agree with it: the general rule (<i>ākṣepa ity ayam utsargaḥ</i>; 總開如是), the view of some that there is no karma to be experienced in this life in the two upper realms (<i>na rūpārūpyadhātvor dṛṣṭadharmavedanīyam</i>; 色無色界決定無有順現受業), <i>tīvrābhiniveśataś cānyebhyo 'pi</i> (於餘境發起猛利堅執加行), and the proof from the latent defilements (<i>kāmāvacarāḥ sarve rūpārūpyāvacarāś ca sarvatragā bhāvanāprahātavyāḥ</i>; 皆欲界一切色無色遍行修所斷隨眠之所隨增). This passage is not in the Kośabhāṣya nor in the Samayapradīpikā (T 1563, 876a). <a href="https://dharmamitra.org/nexus/db//zh/ZH_T29_1562_040/text?active_segment=ZH_T29_1562_040:0571a15_2">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> Identified in SHT VIII (Ergänzungen, pp. 214 f.); SHT X 3534 is the left edge of the same leaf (K. Wille), compared there with T 1562, 571a28–b2. The printed entry in SHT VII says unknown Kośa commentary. Read here against the Chinese: four consecutive lines, in a passage absent from the Kośabhāṣya and the Samayapradīpikā.</p>
+  <div class="meta">SHT VII. <a href="https://idp.bl.uk/collection/?term=SHT+1746">Images (IDP)</a>. IDP: Saṃghabhadra, Nyāyānusāra. On Kośa IV.51–53, in which realms the four kinds of karma are produced. The printed entry (SHT VII) calls it an unknown commentary on the Kośa; IDP gives the Nyāyānusāra. Four consecutive lines agree with it: the general rule (<i>ākṣepa ity ayam utsargaḥ</i>; 總開如是), the view of some that there is no karma to be experienced in this life in the two upper realms (<i>na rūpārūpyadhātvor dṛṣṭadharmavedanīyam</i>; 色無色界決定無有順現受業), <i>tīvrābhiniveśataś cānyebhyo 'pi</i> (於餘境發起猛利堅執加行), and the proof from the latent defilements (<i>kāmāvacarāḥ sarve rūpārūpyāvacarāś ca sarvatragā bhāvanāprahātavyāḥ</i>; 皆欲界一切色無色遍行修所斷隨眠之所隨增). This passage is not in the Kośabhāṣya nor in the Samayapradīpikā (T 1563, 876a). Place: T 1562, 571a17–b8.</div>
   <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">ākṣepa ity ayam utsargaḥ
-na rūpārūpyadhātvor dṛṣṭadharmavedanīyam asti
-pravṛttis tīvrābhiniveśataś cānyebhyo &#x27;pi sarvaṃ caitad rūpārūpyadhātvor nāsti
-dṛṣṭadharmavedanīyādiṣu kāmāvacarāḥ sarve rūpārūpyāvacarāś ca sarvatragā bhāvanāprahātavyāś cānuśayā anuśerate
-pṛthagjano &#x27;parihāṇidharmā yato bhūmer viraktas tatra nopapadyavedanīyaṃ karoti
-āryapudgalas tv aparihāṇadharmā yato bhūmer vītarāgas tatra</pre><pre class="frag">1. 是名通法。
-2. 色無色界中，無現報業。
-3. 由猛利執著故，及於餘處亦起。此一切色無色界中皆悉不有。
-4. 於現報等業中，欲界一切使、色無色界遍行及修斷使皆隨增。
-5. 凡夫不壞法，隨地離欲，於彼不生報。
-6. 聖人若於此地中離欲，則不復退墮。</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T29_1562_040:0571a15_2</code> 故。
-何界何趣能造幾業？
-諸界諸趣或善或惡，隨其所應皆容造四。
-總開如是，若就別遮，捺落迦中善除順現，無愛果故，餘皆得造。
-有餘師說：
-<mark>色無色界決定無有順現受業</mark>，以順現業必依殊勝境界加行方可成立。
-謂於父母、佛、阿羅漢，及餘勝德所熏修身，為損益事能招現果。<br><br><code>ZH_T29_1562_040:0571a22_4</code> 行亦招現果。
-如是類業，上界俱無，故二界中無順現業。
-彼執非理，餘容起故。
-謂上二界亦有勝業，勢力速疾能招現果，故上二界雖無如前緣勝境等順現受業，而有勝定能招現果，順現受業類非一故。
-由是攝中作如是說，<mark>順現等四業皆欲界</mark>，<mark>一切色無色遍行修所斷隨眠之所隨增</mark>故。</p></div>
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// .. . . . t[īś]v=ākṣeṣa ity=aya[m=utsarg]. yaṁ tv=a[ty]. [pa] .. . . . ///
+2 /// .. [s]. .. [vo] &#x27;sti na <mark>rūpārūpyadhātvor=dṛṣṭadhar[mavedan]</mark>(<mark>ī)</mark>[<mark>ya</mark>] .. [s]t. tye .. . . ///
+3 /// [ttis=<mark>tī]vrābhīniveśataś=c=ānye</mark>ḥyo &#x27;pi <mark>sarvaṁ c=aitad=rūpārūpyadhā[tvor</mark>]=n. .. . . ///
+4 /// .. [<mark>da]nīyādiṣu kāmāvacarāḥ sarve rūpārūpyavacaraś</mark>=ca <mark>sarvatraḡā</mark> bhā[v]. ///
+5 /// vedyakṛt\* <mark>pṛthagjana parihānidharmā</mark> yato <mark>bhūmer=viraktas=tatra n=opapa[dya</mark>] ///
+1 /// iti va(r)tate <mark>āryapudgalas</mark>=tv=<mark>apari[hā]ṇadharmā</mark> yato <mark>bhūmer=vītarāḡas</mark>=ta .. ///
+2 /// [<mark>ve]danīyaṁ</mark>=tu <mark>kuryād=dṛṣṭadharmavedanīyaṁ</mark> ca dī <mark>tatr=a</mark>iv=<mark>opapa</mark>nnaḥ syān=na tv=ā[rya] ///
+3 /// [tv]ān=<mark>n=opapadyavedanīya</mark> || kāme &#x27;gre v=āsthīro &#x27;pi n<mark>a</mark> | <mark>parihā[ni]dharm=ā</mark>[p]y=ā + ///
+4 /// [lāḍ =dhi s<mark>a pa]rihīṇo </mark>[<mark>bhava]ti</mark> na <mark>c=āsti phalabhra[ṣṭa]sya kālakriyā</mark> puna .. ///
+5 /// .. . . . [da]śāvasthaṁ hi sakalaṁ janma pañca gar<mark>bhāva</mark>sthāḥ ka[lalā]rb[u] .. ///</pre></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 1562, 571a16–b10</code> 惡，隨其所應皆容造四。總開如是，若就別遮，捺落迦中善除順現，無愛果故，餘皆得造。有餘師說：<mark>色無色界決定無有順現受業</mark>，以順現業必依殊勝境界加行方可成立。謂於父母、佛、阿羅漢，及餘勝德所熏修身，為損益事能招現果。<mark>或於餘境發起猛利堅執加行</mark>亦招現果。<mark>如是類業，上界俱無</mark>，故二界中無順現業。彼執非理，餘容起故。謂上二界亦有勝業，勢力速疾能招現果，故上二界雖無如前緣勝境等順現受業，而有勝定能招現果，順現受業類非一故。由是攝中作如是說，<mark>順</mark><mark>現等四業皆欲界，一切色無色遍行修所斷</mark><mark>隨眠</mark>之所隨增故。一切處皆具能造如是四業。不退性名堅，彼於離染地。若異生類，除順生受，可造餘三。聖者雙除順生後受，可造餘二，<mark>異生不退若離彼染，無容於彼無間受</mark><mark>生</mark>，故彼應除順生受業；於上地歿必還生下，故容造彼順後受業。<mark>聖者不退若離彼染</mark>，必無容有於彼更生，故彼雙除順生順後。<mark>隨所</mark><mark>生地容造順現受</mark>，造不定業一切處無遮。然諸聖者若於欲界及有頂處已得離染，<mark>雖有</mark><mark>退墮，而亦不造順生後業</mark>。從彼退者必退果故，諸退果已必不命終還得本果。住中有位亦造業耶？亦造。云何？頌曰：</p></div>
   </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording) · the passage</div>
+<div class="ln">A2</div><div class="frag">na rūpārūpyadhātvor dṛṣṭadharmavedanīya-</div><div class="lib par">色無色界決定無有順現受業</div>
+<div class="ln">A3</div><div class="frag">tīvrābhīniveśataś cānyebhyo ’pi sarvaṁ caitad rūpārūpyadhātvor n(āsti)</div><div class="lib par">或於餘境發起猛利堅執加行 … 如是類業，上界俱無</div>
+<div class="ln">A4</div><div class="frag">(ve)danīyādiṣu kāmāvacarāḥ sarve rūpārūpyavacaraś ca sarvatragā</div><div class="lib par">順現等四業皆欲界，一切色無色遍行修所斷隨眠</div>
+<div class="ln">A5</div><div class="frag">pṛthagjana parihānidharmā yato bhūmer viraktas tatra nopapadya-</div><div class="lib par">異生不退若離彼染，無容於彼無間受生</div>
+<div class="ln">B1</div><div class="frag">āryapudgalas tv aparihāṇadharmā yato bhūmer vītarāgas</div><div class="lib par">聖者不退若離彼染</div>
+<div class="ln">B2</div><div class="frag">(…)vedanīyaṁ tu kuryād dṛṣṭadharmavedanīyaṁ ca</div><div class="lib par">隨所生地容造順現受</div>
+<div class="ln">B4</div><div class="frag">parihīṇo bhavati na cāsti phalabhraṣṭasya kālakriyā</div><div class="lib par">雖有退墮，而亦不造順生後業</div>
+  </div>
+  <p class="fig">Identified in SHT VIII (Ergänzungen, pp. 214 f.); SHT X 3534 is the left edge of the same leaf (K. Wille), compared there with T 1562, 571a28–b2. The printed entry in SHT VII says unknown Kośa commentary. Read here against the Chinese: four consecutive lines, in a passage absent from the Kośabhāṣya and the Samayapradīpikā.</p>
 </article>
 <article class="ev" id="sht-1841">
   <h3><span class="sht">SHT 1841</span> · Nyāyānusāra (阿毘達磨順正理論, T 1562, 586c27–587c14) — identified by K. Kano (2026), plausible <span class="tag">plausible</span></h3>
-  <div class="meta">SHT VIII. <a href="https://idp.bl.uk/collection/?term=SHT+1841">Images (IDP)</a>. IDP: Noch nicht bestimmt. What the ānantarya acts consist of: the Sthavira holds that bodily, vocal and mental karma each can be their substance; Saṃghabhadra answers that mental karma does not ripen as bodily karma does. The fragment argues the same point (<i>manaskarmaṇaḥ syād yathā manas… na tathā kāyakarma… vākkarmaṇo… manaskarmaṇo</i>). Identification: Kazuo Kano; checked here on the Chinese. <a href="https://dharmamitra.org/nexus/db//zh/ZH_T29_1562_043/text?active_segment=ZH_T29_1562_043:0586c26_6">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> identified by Kazuo Kano (2026); checked here on the Chinese (the Sthavira’s view and Saṃghabhadra’s reply at 586c26 ff.); perhaps the manuscript of 1885, 1897, 1917; 1897 has 586c29–587a21; whether 1841 is of that leaf or a later one is open.</p>
+  <div class="meta">SHT VIII. <a href="https://idp.bl.uk/collection/?term=SHT+1841">Images (IDP)</a>. IDP: Noch nicht bestimmt. What the ānantarya acts consist of: the Sthavira holds that bodily, vocal and mental karma each can be their substance; Saṃghabhadra answers that mental karma does not ripen as bodily karma does. The fragment argues the same point (<i>manaskarmaṇaḥ syād yathā manas… na tathā kāyakarma… vākkarmaṇo… manaskarmaṇo</i>). Identification: Kazuo Kano; checked here on the Chinese. Place: T 1562, 586c27–587a10.</div>
   <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">manaskarmaṇāḥ syādyathā mana
-kāyakarmaṇo vipāko vipacye
-tathā manaskarmanāḥ syā
-lamatitaṁ phalaṁ pratyu</pre><pre class="frag">1. 意業應如心，
-2. 身業報成熟。
-3. 如是意業應，
-4. 現前果報熟。</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T29_1562_043:0586c26_6</code> 處唯屬異生，餘處皆容與聖者共，故不說是異熟障攝。
-於前所辯三重障中，說五無間為業障體，五無間業其體是何？
-且上座言：
-三業為體，身業語業一一獨能招異熟果。
-理難成故，以但意業所作事重，故許能感殊勝異熟，此極疎怳。<br><br><code>ZH_T29_1562_043:0586c28_17</code> 獨能招異熟果。
-理難成故，<mark>以但意業所作事重</mark>，<mark>故許能感殊勝異熟</mark>，<mark>此極疎怳</mark>。
-疎怳者何？
-汝已許思依身語轉名身語業，今許意業為無間體，便應暫起欲造逆思即成無間。
-又言意業所作事重，許感殊勝異熟果者，此唯妄許，違自宗故。<br><br><code>ZH_T29_1562_043:0587a14_12</code> 果，果事重故亦應名事重，如是則應有大過失。
-又非意業與身語思因果性故共感異熟，勿彼意業與彼前思亦因果故同感異熟，如是則應有非愛過。
-又彼先說證此因言，身業語業獨招異熟難成故者，此言何義？
-豈與意業共招異熟，即令此彼體類是同？</p></div>
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// [n]. <mark>tathā manaskarmanāḥ</mark> syā .. ///
+2 /// .. <mark>cyeta</mark> na <mark>tathā kāyaka[r]m</mark>]. .. + ///
+3 /// + vāk<mark>karmaṇo</mark> .. m<mark>askarma[ṇo</mark>] + ///
+4 /// + + [ve]daniyas[y]=opapad[y](a) ///
+5 /// + + + ve[d](a)[n]. + + + ///
+v /// + + + ha . . . + + + ///
+w /// + [k]ṛtā vakta[v]yā syād=a[n]. ///
+x /// + .. lam=ati[t]aṁ [pha]laṁ pratyu ///
+y /// (<mark>kā)yakarmaṇo vipāko vipac[y]e</mark> ///
+z /// (<mark>mana)skarmaṇāḥ</mark> syād=yathā mana ///</pre></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 1562, 586c26–587a02</code> 說是異熟障攝。於前所辯三重障中，說五無間為業障體，五無間業其體是何？且上座言：三業為體，<mark>身業語業一一獨能招異熟果</mark>。理難成故，<mark>以但意業所作事重</mark>，故許能感殊勝異熟，此極疎怳。疎怳者何？汝已許思依身語轉名身語業，今許意業為無間體，便應暫起</p></div>
   </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording) · the passage</div>
+<div class="ln">1</div><div class="frag">tathā manaskarmanāḥ syā(t)</div><div class="lib par">以但意業所作事重</div>
+<div class="ln">y</div><div class="frag">(kā)yakarmaṇo vipāko vipacye(ta)</div><div class="lib par">身業語業一一獨能招異熟果</div>
+  </div>
+  <p class="fig">identified by Kazuo Kano (2026); checked here on the Chinese (the Sthavira’s view and Saṃghabhadra’s reply at 586c26 ff.); perhaps the manuscript of 1885, 1897, 1917; 1897 has 586c29–587a21; whether 1841 is of that leaf or a later one is open.</p>
 </article>
 <article class="ev" id="sht-1854-1861">
   <h3><span class="sht">SHT 1854+1861</span> · Jñānaprasthāna, on the state of an ordinary person (阿毘曇八犍度論, T 1543, 783c) <span class="tag">already identified</span></h3>
-  <div class="meta">SHT VIII. <a href="https://idp.bl.uk/collection/?term=SHT+1854">Images (IDP)</a>. IDP: Abhidharma-Text. Whether <i>pṛthagjanatva</i> is to be called good or bad, and of which realm: an ordinary person reborn in the formless realm (<i>ārūpyeṣūpapadyate pṛthagjanaḥ so ’pṛthag…</i>) “would not be an ordinary person” (彼諸凡夫生無色界者，彼非凡夫耶). The *Abhidharmavibhāṣā (T 1546, 178c–179a) comments on the same questions. <a href="https://dharmamitra.org/nexus/db//zh/ZH_T26_1543_003/text?active_segment=ZH_T26_1543_003:0783c10_15">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> Chinese route; SHT XII, Ergänzungen p. 474: Jñānaprasthāna, T 1544, 928c7–23 (J. Chung), per K. Kano’s check of SHT XII (2017) and XIII (2026).</p>
+  <div class="meta">SHT VIII. <a href="https://idp.bl.uk/collection/?term=SHT+1854">Images (IDP)</a>. IDP: Abhidharma-Text. Whether <i>pṛthagjanatva</i> is to be called good or bad, and of which realm: an ordinary person reborn in the formless realm (<i>ārūpyeṣūpapadyate pṛthagjanaḥ so ’pṛthag…</i>) “would not be an ordinary person” (彼諸凡夫生無色界者，彼非凡夫耶). The *Abhidharmavibhāṣā (T 1546, 178c–179a) comments on the same questions. Place: T 1544, 928c8–23.</div>
   <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">mapratisaṁyuktam vaktavyaṁ rūpapratisaṁuktam ca
-prthagjanatvaṁ na vaktavyam kuśalam āha · ku
-samanvāgamaṁ pratilahate a O kuśalairdha
-ārūpyeṣūpapadyate prthagjanah so &#x27;prtha</pre><pre class="frag">1. 應說與色界相應，亦與無色界相應。
-2. 凡夫性不應說為善，（論主）答：不。
-3. 獲得成就，即能受持不善之法。
-4. 凡夫生於無色界時，其凡夫性……</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T26_1543_003:0783c10_15</code> ？
-答曰：
-得欲愛盡，不善根永盡，不成就不善法。
-設凡夫性不善者，彼凡夫欲愛盡，彼非凡夫人耶？
-以是故，凡夫性不當言不善也。
-<mark>凡夫性當言欲界繫</mark>、<mark>當言色無色界繫</mark>？
-答曰：
-凡夫性，或欲界繫、或色無色界繫。<br><br><code>ZH_T26_1543_003:0783c14_10</code> 繫、當言色無色界繫？
-答曰：
-凡夫性，或欲界繫、或色無色界繫。
-以何等故凡夫性不定言欲界繫？
-答曰：
-欲界沒生色界，永滅欲界繫法，得不成就欲界繫法。
-若凡夫性定欲界繫者，<mark>彼諸凡夫生無色界者</mark>，<mark>彼非凡夫耶</mark>？<br><br><code>ZH_T28_1546_024:0179a13_6</code> 色界沒生欲界中成就色界法，生無色界悉不成就色界法，是以不說。
-<mark>何故凡夫性不當言定無色界繫</mark>？
-答曰：
-得正決定時，乃至廣說。
-法應如是，若成就彼地凡夫性，先見彼地苦。
-然聖道生，為凡夫性作對治故。
-若聖道生，先見無色界凡夫苦者，凡夫性當言定無色界繫；</p></div>
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 <mark>prthagjanatvaṁ</mark> na [<mark>vakta]vyam kuśalam</mark> āha · ku + + + + ///
+2 <mark>samucchi</mark>taṁ <mark>paryā[dā]ya kuśa</mark> O lām <mark>dha(rṁ</mark>). ///
+3 laḥ=<mark>prthagjanah</mark> so &#x27;pr] .. [<mark>gjana</mark>] syā O t=ke[na] + + ///
+4 <mark>samanvāgama(ṁ)</mark> <mark>pratila</mark>h(a)te [a] O <mark>kuśalair</mark>=dha .. /// (kā)-
+5 [<mark>ma]pratisaṁ[y]</mark>(<mark>u)ktam vakta[vya]ṁ </mark>[<mark>rūpapra]</mark>(<mark>ti)</mark>[<mark>saṁ]uktam</mark> ca + + + ///
+1 [<mark>pra]tisaṁyukta</mark> .. k[e]na <mark>kāraṇena </mark>[<mark>pr]</mark>(<mark>tha)gjanatvaṁ</mark> na [va] .. + + ///
+2 ti <mark>asamanvāgamam pratila</mark> O bhe kāma .. ///
+3 te <mark>prthagjanah</mark> so &#x27;<mark>pr[th]</mark>(<mark>a)</mark>[<mark>g]janah</mark> O syā .. + ///
+4 <mark>rūpapratisaṁyuktām dharman</mark>=vija O hāty=a + + ///
+5 <mark>ārūpyeṣ=ūpapad[y]ate prthagjanah</mark> so &#x27;<mark>pr[th]</mark>(<mark>a</mark>) + + + + + ///</pre></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 1544, 928c06–c25</code> 法、聖暖、聖見、聖忍、聖欲、聖慧，諸非得、已非得、當非得，是謂異生性。此異生性，當言善耶？不善耶？無記耶？答：應言無記。<mark>何故異生性非善</mark><mark>耶？答</mark>：善法或由加行故得，或由餘緣故得。無設加行，求作異生。又！<mark>斷善時，善法皆捨</mark>，得諸善法不成就性；若異生性是善性者，<mark>斷善根</mark><mark>者應非異生</mark>。何故異生性非不善耶？答：離欲染時，不善皆捨，<mark>得不善法不成就性</mark>；若異生性是不善者，諸異生離欲染，應非異生。此異生性當言欲界繫耶？色界繫耶？無色界繫耶？答：<mark>應言或欲界繫，或色界繫</mark>，或無色界繫。<mark>何</mark><mark>故異生性非唯欲界繫耶</mark>？答：欲界沒生無色界時，欲界法皆捨，<mark>得欲界法不成就性</mark>；若異生性唯欲界繫者，<mark>諸異生欲界沒生無色</mark><mark>界，應非異生</mark>。何故異生性非唯色界繫耶？答：色界沒生無色界時，<mark>色界法皆捨</mark>，得色界法不成就性；若異生性唯色界繫者，<mark>諸異生色</mark><mark>界沒生無色界，應非異生</mark>。何故異生性非唯無色界繫耶？答：入正性離生，先現觀欲界苦，後合現觀色、無色界苦。聖道起，先辦欲界事，</p></div>
   </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording) · the passage</div>
+<div class="ln">A1</div><div class="frag">pṛthagjanatvaṁ na vaktavyam kuśalam āha</div><div class="lib par">何故異生性非善耶？答</div>
+<div class="ln">A2</div><div class="frag">samucchi(n)naṁ paryādāya kuśalām dha(rmān)</div><div class="lib par">斷善時，善法皆捨</div>
+<div class="ln">A3</div><div class="frag">pṛthagjanah so ’pṛ(tha)gjana syāt</div><div class="lib par">斷善根者應非異生</div>
+<div class="ln">A4</div><div class="frag">(a)samanvāgamaṁ pratilabhate akuśalair dha(rmaiḥ)</div><div class="lib par">得不善法不成就性</div>
+<div class="ln">A5</div><div class="frag">(kā)mapratisaṁyuktam vaktavyaṁ rūpapratisaṁyuktam ca</div><div class="lib par">應言或欲界繫，或色界繫</div>
+<div class="ln">B1</div><div class="frag">kena kāraṇena pṛthagjanatvaṁ na va(ktavyam)</div><div class="lib par">何故異生性非唯欲界繫耶</div>
+<div class="ln">B2</div><div class="frag">asamanvāgamam pratilabhe kāma-</div><div class="lib par">得欲界法不成就性</div>
+<div class="ln">B3</div><div class="frag">pṛthagjanah so ’pṛthagjanah syā(t)</div><div class="lib par">諸異生欲界沒生無色界，應非異生</div>
+<div class="ln">B4</div><div class="frag">rūpapratisaṁyuktām dharmān vijahāty</div><div class="lib par">色界法皆捨</div>
+<div class="ln">B5</div><div class="frag">ārūpyeṣūpapadyate pṛthagjanah so ’pṛtha(gjanaḥ)</div><div class="lib par">諸異生色界沒生無色界，應非異生</div>
+  </div>
+  <p class="fig">Chinese route; SHT XII, Ergänzungen p. 474: Jñānaprasthāna, T 1544, 928c7–23 (J. Chung), per K. Kano’s check of SHT XII (2017) and XIII (2026).</p>
 </article>
 <article class="ev" id="sht-1897">
   <h3><span class="sht">SHT 1897</span> · Nyāyānusāra (阿毘達磨順正理論, T 1562, 586c29–587a21) — the manuscript suggested by the editors; the passage found by K. Kano (2026), verified here <span class="tag">editors’ lead</span></h3>
-  <div class="meta">SHT VIII. <a href="https://idp.bl.uk/collection/?term=SHT+1897">Images (IDP)</a>. IDP: Saṃghabhadra, Nyāyānusāra (?). SHT VIII takes 1897 as probably of the manuscript of 1885 (Nyāyānusāra) but could not find the passage. It is Saṃghabhadra's reply to the Sthavira, who makes mental karma the substance of the <i>ānantarya</i> acts: “but of the weighty mental karma” (<i>guruṇas tu manaskarmaṇo</i>; 以但意業所作事重), “having admitted …, not mental karma” (<i>abhyupagamya na manaska(rma)</i>; 汝已許 … 今許意業), “called bodily and vocal karma” (<i>kāyavākkarmākhyā</i>; 身語二業), “the upholder of [mental] <i>ānantarya</i> is to be asked” (<i>(āna)ntaryavādī praṣṭavyaḥ yo māna(sam)</i>; 又應推徵說有意業是無間者). SHT VIII 1917, of the same manuscript, has T 1562, 586c6–25: 1897 is the next leaf. <a href="https://dharmamitra.org/nexus/db//zh/ZH_T29_1562_043/text?active_segment=ZH_T29_1562_043:0586c28_17">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> SHT VIII: probably the manuscript of 1885 (Nyāyānusāra), passage not found; index of SHT XIII “1897(?)”. The passage found by Kazuo Kano (2026); checked here on the Chinese, both sides in order.</p>
+  <div class="meta">SHT VIII. <a href="https://idp.bl.uk/collection/?term=SHT+1897">Images (IDP)</a>. IDP: Saṃghabhadra, Nyāyānusāra (?). SHT VIII takes 1897 as probably of the manuscript of 1885 (Nyāyānusāra) but could not find the passage. It is Saṃghabhadra's reply to the Sthavira, who makes mental karma the substance of the <i>ānantarya</i> acts: “but of the weighty mental karma” (<i>guruṇas tu manaskarmaṇo</i>; 以但意業所作事重), “having admitted …, not mental karma” (<i>abhyupagamya na manaska(rma)</i>; 汝已許 … 今許意業), “called bodily and vocal karma” (<i>kāyavākkarmākhyā</i>; 身語二業), “the upholder of [mental] <i>ānantarya</i> is to be asked” (<i>(āna)ntaryavādī praṣṭavyaḥ yo māna(sam)</i>; 又應推徵說有意業是無間者). SHT VIII 1917, of the same manuscript, has T 1562, 586c6–25: 1897 is the next leaf. Place: T 1562, 586c29–587a21.</div>
   <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">guruṇas tu manaskarmaṇaḥ
-abhyupagamya na manaskarma
-guruṇo manaskarmaṇo vipākaḥ
-tac ca manaskarma tasyāḥ
-kāyavākkarmākhyā
-tathā vātiprasaṅgaḥ
-prasaṅgaḥ yaś ca hetuḥ
-ānantaryavādī praṣṭavyaḥ yo mānasam</pre><pre class="frag">1. 意業為重。
-2. 若人受此義，則無意業。
-3. 是意業重故，果報亦重。
-4. 是意業能起彼身口業。
-5. 身口業名。
-6. 若如是者，則有太過之失。
-7. 若因緣生法，即是無常。
-8. 應問無間論者，若意業是重罪。</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T29_1562_043:0586c28_17</code> 獨能招異熟果。
-理難成故，以但意業所作事重，故許能感殊勝異熟，此極疎怳。
-疎怳者何？
-<mark>汝已許思依身語轉名身語業</mark>，<mark>今許意業為無間體</mark>，便應暫起欲造逆思即成無間。
-又言意業所作事重，許感殊勝異熟果者，此唯妄許，違自宗故。<br><br><code>ZH_T29_1562_043:0587a06_14</code> 門轉故。
-若思不能動發身語，彼許是意業然所作非重，寧說意業所作事重？
-若謂動發身語二思是意業，思所作重事，故說意業所作重者，此亦非理，事非重故。
-<mark>唯思不成身語二業</mark>，意業引彼事重，豈成所作事重。
-言顯動發身語故所作重，非意業思。<br><br><code>ZH_T29_1562_043:0587a18_8</code> 證此因言，身業語業獨招異熟難成故者，此言何義？
-豈與意業共招異熟，即令此彼體類是同？
-獨思離心能招異熟亦難成故，則應許心是無間體或體是思。
-<mark>又應推徵說有意業是無間者</mark>，且害母者由何思力引地獄生？
-為思惟思、為業道思？</p></div>
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// .[ā] .. [<mark>gu]ruṇas</mark>=tu <mark>manaskarmaṇo</mark>
+2 /// ... .y=abhyupa[ga]mya [na] <mark>manaska</mark>
+3 /// + [<mark>gu]ruṇo manaskarmaṇo</mark> vipā
+4 /// + .. [te ·] tac=ca <mark>manaskarma</mark> tasyāḥ
+5 /// + ... [<mark>manaska]rmaṇaḥ kā[rya</mark>]
+1 /// + [<mark>k]</mark>(<mark>ā)</mark>[<mark>yavā]k[karmā]khyā</mark>nave
+2 /// + .. [· <mark>ta]th[ā]</mark> <mark>v=ātiprasamgaḥ</mark> na
+3 /// + .. [st]. <mark>prasamgaḥ</mark> ya[ś=ca] hetu
+4 /// ... [t=s]v[ābhā] . . . . . [st]i durla
+5 /// .. [<mark>nta]ryavādī praṣṭa[vyaḥ</mark> y]o māna</pre></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 1562, 586c27–587a23</code> 間為業障體，五無間業其體是何？且上座言：三業為體，身業語業一一獨能招異熟果。理難成故，<mark>以但意業所作事重</mark>，故許能感殊勝異熟，此極疎怳。疎怳者何？汝已許思依身語轉名身語業，今許意業為無間體，便應暫起欲造逆思即成無間。<mark>又言意業所作事重，許</mark><mark>感殊勝異熟果者</mark>，此唯妄許，違自宗故。謂若有思動發身語，此思可說所作事重，然彼不可說為意業，以依身語二門轉故。若思不能動發身語，彼許是意業然所作非重，<mark>寧說意</mark><mark>業所作事重</mark>？若謂動發身語二思是意業，思所作重事，故說意業所作重者，此亦非理，事非重故。<mark>唯思不成身語二業</mark>，意業引彼事重，豈成所作事重。言顯動發身語故所作重，非意業思。若觀果思所作重故，亦說意業所作重者，意業前思能引意業果，果事重故亦應名事重，<mark>如是則應有大過失</mark>。又非意業與身語思因果性故共感異熟，勿彼意業與彼前思亦因果故同感異熟，如是<mark>則應有非愛過</mark>。<mark>又彼先說證此因言</mark>，身業語業獨招異熟難成故者，此言何義？豈與意業共招異熟，即令此彼體類是同？獨思離心能招異熟亦難成故，則應許心是無間體或體是思。<mark>又應推徵</mark><mark>說有意業是無間者</mark>，且害母者由何思力引地獄生？為思惟思、為業道思？若思惟思，如何於母全未有損害定引地獄生？若業道思，如何</p></div>
   </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording) · the passage</div>
+<div class="ln">A1</div><div class="frag">guruṇas tu manaskarmaṇo</div><div class="lib par">以但意業所作事重</div>
+<div class="ln">A3</div><div class="frag">guruṇo manaskarmaṇo vipā(ka-)</div><div class="lib par">又言意業所作事重，許感殊勝異熟果者</div>
+<div class="ln">A5</div><div class="frag">manaskarmaṇaḥ kārya-</div><div class="lib par">寧說意業所作事重</div>
+<div class="ln">B1</div><div class="frag">kāyavākkarmākhyā-</div><div class="lib par">唯思不成身語二業</div>
+<div class="ln">B2</div><div class="frag">tathā vātiprasaṁgaḥ</div><div class="lib par">如是則應有大過失</div>
+<div class="ln">B3</div><div class="frag">prasaṁgaḥ yaś ca hetu-</div><div class="lib par">則應有非愛過。又彼先說證此因言</div>
+<div class="ln">B5</div><div class="frag">(āna)ntaryavādī praṣṭavyaḥ yo māna(saṁ)</div><div class="lib par">又應推徵說有意業是無間者</div>
+  </div>
+  <p class="fig">SHT VIII: probably the manuscript of 1885 (Nyāyānusāra), passage not found; index of SHT XIII “1897(?)”. The passage found by Kazuo Kano (2026); checked here on the Chinese, both sides in order.</p>
 </article>
 <article class="ev" id="sht-1958">
   <h3><span class="sht">SHT 1958</span> · Jñānaprasthāna, the section on faculties (阿毘達磨發智論, T 1544, 945c) <span class="tag">plausible</span></h3>
-  <div class="meta">SHT VIII. <a href="https://idp.bl.uk/collection/?term=SHT+1958">Images (IDP)</a>. IDP: Noch nicht bestimmt. How many kinds of mind arise immediately after each faculty: after the faculty of joy, ten (<i>saumanasyendriyāt samanantaraṃ daśa</i>; 喜根等無間生十心); after one of the pure faculties, none (<i>samanantaraṃ na kiṃcic cittam utpadyate</i>; 未知當知根等無間不生心). SHT VIII: undetermined; one leaf with X 3921. (Shown under 1957 until 19 Nov 2026: the heading of 1958 is lost in the scan.) <a href="https://dharmamitra.org/nexus/db//zh/ZH_T26_1544_006/text?active_segment=ZH_T26_1544_006:0945c13_4">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> Chinese route, word for word (<i>saumanasyendriyāt samanantaraṃ daśa</i> = 喜根等無間生十心). SHT X joins 3921 directly to it; 3421 is the left edge of the same leaf, and 3961 has the same passage (see those rows). These lines stood under 1957 here until 19 Nov 2026: the heading of 1958 is lost in the scan and its text had been read into 1957, which is Ekottarikāgama as the catalogue says. No addendum in SHT XII or XIII (checked by K. Kano).</p>
+  <div class="meta">SHT VIII. <a href="https://idp.bl.uk/collection/?term=SHT+1958">Images (IDP)</a>. IDP: Noch nicht bestimmt. How many kinds of mind arise immediately after each faculty: after the faculty of joy, ten (<i>saumanasyendriyāt samanantaraṃ daśa</i>; 喜根等無間生十心); after one of the pure faculties, none (<i>samanantaraṃ na kiṃcic cittam utpadyate</i>; 未知當知根等無間不生心). SHT VIII: undetermined; one leaf with X 3921. (Shown under 1957 until 19 Nov 2026: the heading of 1958 is lost in the scan.) Place: T 1544, 945c9–20.</div>
   <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">samanantaram trīṇi cittānyutpadyamte
-saumanasyendriyātsamanantaram daśa
-ndriyātprajñendriyāt\ sukhendriyā
-samanantaraṁ na kiccittamutpadya</pre><pre class="frag">1. 無間生三心。
-2. 從喜根無間十。
-3. 從慧樂信等。
-4. 無間不生餘。</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T26_1544_006:0945c13_4</code> 
-憂根——亦爾。
-喜根——<mark>等無間</mark>——<mark>生十心</mark>。
-未知當知根——<mark>等無間</mark>——不生心。
-已知具知根——<mark>等無間</mark>——生三心。
-眼、耳、身識界<mark>等無間</mark>——<mark>生十心</mark>。
-鼻、舌識界——<mark>等無間</mark>——生五心。
-不善法——亦爾。
-意、法、意識界<mark>等無間</mark>——生十五心。</p></div>
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + + + + pibhya skan[dh]<mark>ebhyo</mark> [ru] + + ///
+2 /// + + .. [ś]. <mark>cittāny=u[tpa]dyamte</mark> : an[ā] + ///
+3 /// .=<mark>u[t]p(a)dyamte</mark> : <mark>asamskṛtebhyo dharmebhyah</mark> .. ///
+4 /// + + .. (<mark>sa)</mark>[<mark>mananta]raṁ</mark> na kic=<mark>cittam=utpa[d]</mark>(<mark>ya</mark>) + ///
+5 /// + + + + + .. .e .y. .. + + ///
+v /// + + + + + + + .[v]. . . . . [m]. .. + + + + ///
+w /// + + + (<mark>nd)r(i)</mark>[<mark>y]</mark>(<mark>āt</mark>)=[<mark>pr]</mark>(<mark>a)jñendr(i)yāt</mark>\* <mark>sukhendri[yā</mark>] + + + ///
+x /// .. .[e] <mark>saumanasyendriyāt=samanantaram</mark> daśa [<mark>ci]</mark>(<mark>ttāny</mark>)=. ///
+y /// + + + (<mark>sa)manantaram trīṇi ci[ttāny=utpa]</mark>(<mark>dyamte</mark>) ///
+z /// + + + + + [<mark>ma]nodhā[tu]</mark>(<mark>r</mark>)=[<mark>dh]</mark>(<mark>ar)</mark>[<mark>m]</mark>(<mark>a)</mark>[<mark>dh]</mark>(<mark>ā)</mark>[<mark>t]</mark>(<mark>u)</mark>[<mark>r</mark>]=.. + + ///</pre></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 1544, 945c09–c22</code> 意根……乃至無色界修所斷無明隨眠，於三界十五部心中，一一等無間生幾心耶？答：意根——等無間——生十五心。<mark>捨及信等五根</mark>——<mark>亦爾。樂根</mark>——等無間——生十一心。苦根——等無間——生五心。憂根——亦爾。<mark>喜根</mark>——<mark>等無間</mark>——<mark>生十心</mark>。未知當知根——等無間——不生心。<mark>已知具知根</mark>——<mark>等無間</mark>——<mark>生三心</mark>。眼、耳、身識界等無間——生十心。鼻、舌識界——等無間——生五心。不善法——亦爾。<mark>意、法、意識界等無間</mark>——生十五心。意、法處。後四蘊。後四取蘊。識界。無色、無見、無對。有漏、有為法。現在善、無記。三界繫非學非無學。見、修所斷法——亦爾。<mark>無漏法</mark>——<mark>等無</mark><mark>間</mark>——<mark>生三心</mark>。學、無學、無斷法——亦爾。過去法——等無間——生二心。未來法——不生心。苦、集諦——等無間——生十五心。四靜慮、四無色、世俗智——亦爾。道諦——等</p></div>
   </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording) · the passage</div>
+<div class="ln">w</div><div class="frag">prajñendriyāt sukhendriyā(t)</div><div class="lib par">捨及信等五根——亦爾。樂根</div>
+<div class="ln">x</div><div class="frag">saumanasyendriyāt samanantaram daśa ci(ttāny)</div><div class="lib par">喜根——等無間——生十心</div>
+<div class="ln">y</div><div class="frag">(sa)manantaram trīṇi cittāny utpa(dyamte)</div><div class="lib par">已知具知根——等無間——生三心</div>
+<div class="ln">z</div><div class="frag">manodhātur dharmadhātur</div><div class="lib par">意、法、意識界等無間</div>
+<div class="ln">2</div><div class="frag">cittāny utpadyamte : anā(sravebhyaḥ)</div><div class="lib par">無漏法——等無間——生三心</div>
+<div class="ln">3–4</div><div class="frag">asaṁskṛtebhyo dharmebhyah … samanantaraṁ na kic cittam utpadya(te)</div><div class="lib par empty"></div>
+  </div>
+  <p class="fig">Chinese route, word for word (<i>saumanasyendriyāt samanantaraṃ daśa</i> = 喜根等無間生十心). SHT X joins 3921 directly to it; 3421 is the left edge of the same leaf, and 3961 has the same passage (see those rows). These lines stood under 1957 here until 19 Nov 2026: the heading of 1958 is lost in the scan and its text had been read into 1957, which is Ekottarikāgama as the catalogue says. No addendum in SHT XII or XIII (checked by K. Kano).</p>
 </article>
 <article class="ev" id="sht-2028">
   <h3><span class="sht">SHT 2028</span> · Prakaraṇapāda, the chapter on the latent defilements (阿毘達磨品類足論, T 1542, 705c–706b) <span class="tag">plausible</span></h3>
-  <div class="meta">SHT IX. <a href="https://idp.bl.uk/collection/?term=SHT+2028">Images (IDP)</a>. IDP: Noch nicht bestimmt. The wrong view and doubt abandoned by seeing cessation and the ignorance associated with them (<i>nirodhadarśanaprahātavyā mithyādṛṣṭivicikitsā tatsaṃprayuktā …</i>; 見滅所斷邪見疑及彼相應無明). The formula recurs through the chapter; the exact place is open. <a href="https://dharmamitra.org/nexus/db//zh/ZH_T26_1542_004/text?active_segment=ZH_T26_1542_004:0706a06_8">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> Words of one recurring answer: <i>nirodhadarśanaprahā(tavyāḥ sā)sravālaṃbanā | sarva(tragāś ca)</i> = 見滅所斷有漏緣，若遍行隨眠; <i>mithyādṛṣṭivici(kitsā-)</i> = 邪見疑(相應心); <i>tatsaṃprayu(kteṣu)</i> = 於彼相應法亦爾. The right margin only, a few letters a line; the text is fixed by the formula, the lines are not placed one by one. No addendum in SHT VII–XI names a text; SHT XII and XIII checked by K. Kano. Found by translating the fragment into Chinese.</p>
+  <div class="meta">SHT IX. <a href="https://idp.bl.uk/collection/?term=SHT+2028">Images (IDP)</a>. IDP: Noch nicht bestimmt. The wrong view and doubt abandoned by seeing cessation and the ignorance associated with them (<i>nirodhadarśanaprahātavyā mithyādṛṣṭivicikitsā tatsaṃprayuktā …</i>; 見滅所斷邪見疑及彼相應無明). The formula recurs through the chapter; the exact place is open. Place: T 1542, 705c15–29.</div>
   <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">tragāś ca · tatsamprayu
-nirodhadarśanaprahā
-yāṁ mithyādrṣṭivici
-nirodhadarśanapra</pre><pre class="frag">1. 及彼相應法，見滅所斷。
-2. 見滅所斷之邪見、疑，
-3. 及彼相應無明，於此處生起。
-4. 見滅所斷之……</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T26_1542_004:0706a06_8</code> 彼相應無明，諸餘見滅所斷一切及遍行隨眠，於彼相應法亦爾，於彼等起心不相應行見滅所斷有漏緣及遍行隨眠。
-<mark>於見滅所斷邪見疑不相應心</mark>，幾隨眠隨增？
-答：
-除見滅所斷邪見疑及彼相應無明，諸餘見滅所斷一切及遍行隨眠，於彼相應法亦爾，於彼等起心不相應行見滅所斷有漏緣及遍行隨眠。<br><br><code>ZH_T26_1542_004:0705c08_17</code> 眠，於彼非所緣故隨增非相應故。
-如不定繫，欲界繫、色界繫、無色界繫亦爾。
-<mark>有四十八心</mark>，<mark>謂見滅所斷邪見相應心</mark>、見滅所斷疑相應心、見滅所斷邪見疑相應心、見滅所斷邪見不相應心、見滅所斷疑不相應心、見滅所斷邪見疑不相應心，見道所斷心亦爾。</p></div>
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + (<mark>r)</mark>[<mark>š]</mark>(<mark>a)naprahātavyā</mark>
+1 /// + + + + [<mark>dr]ṣṭi</mark>ṁ
+2 /// (<mark>ni)</mark>[<mark>ro]dhadarśanaprahā</mark>
+2 /// + (<mark>s)</mark>[<mark>r]</mark>(<mark>a)</mark>[<mark>v]ālaṁbanā</mark> | sa
+3 /// + + (<mark>ni)rodhadarśanapra</mark>
+3 /// + [<mark>ni]rodhadarśanapra</mark>
+4 /// + + (<mark>da)rśanaprahāta</mark>
+4 /// + .. <mark>nirodhadarśana</mark>
+5 /// + + (<mark>ā)laṁbanā</mark> | <mark>sarva</mark>
+5 /// [y]āṁ <mark>mi[thy]</mark>(<mark>ā)</mark>[<mark>dr]ṣṭivici</mark>
+6 /// + + + + ..m ka
+6 /// .. [<mark>tr]</mark>(<mark>a)gāś</mark>=ca · tat=<mark>samprayu</mark></pre></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 1542, 705c14–c25</code> 亦爾。如不定繫，欲界繫、色界繫、無色界繫亦爾。於見滅所斷邪見相應心，幾隨眠隨增？答：見滅所斷邪見，及彼相應無明，若<mark>見滅所斷</mark><mark>有漏緣，若遍行隨眠，於彼相應法亦爾</mark>，於彼等起心不相應行見滅所斷有漏緣及遍行隨眠。於見滅所斷疑相應心，幾隨眠隨增？答：見滅所斷疑，及彼相應無明。若見滅所斷有漏緣，若遍行隨眠，於彼相應法亦爾，於彼等起心不相應行見滅所斷有漏緣及遍行隨眠。於<mark>見滅所斷邪見疑相應心</mark>，幾隨眠隨增？答：見滅所斷邪見疑，及彼相應無明。若見滅所斷有漏緣，若遍行隨眠，於彼相應法亦爾，</p></div>
   </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording) · the passage</div>
+<div class="ln">2</div><div class="frag">(ni)rodhadarśanaprahā(tavyāḥ) … (sā)sravālaṁbanā | sa(rvatragāś ca)</div><div class="lib par">見滅所斷有漏緣，若遍行隨眠</div>
+<div class="ln">5</div><div class="frag">mithyādṛṣṭivici(kitsā-)</div><div class="lib par">見滅所斷邪見疑相應心</div>
+<div class="ln">6</div><div class="frag">(sarva)tragāś ca · tat saṁprayu(kteṣu)</div><div class="lib par">於彼相應法亦爾</div>
+  </div>
+  <p class="fig">Words of one recurring answer: <i>nirodhadarśanaprahā(tavyāḥ sā)sravālaṃbanā | sarva(tragāś ca)</i> = 見滅所斷有漏緣，若遍行隨眠; <i>mithyādṛṣṭivici(kitsā-)</i> = 邪見疑(相應心); <i>tatsaṃprayu(kteṣu)</i> = 於彼相應法亦爾. The right margin only, a few letters a line; the text is fixed by the formula, the lines are not placed one by one. No addendum in SHT VII–XI names a text; SHT XII and XIII checked by K. Kano. Found by translating the fragment into Chinese.</p>
 </article>
 <article class="ev" id="sht-4216">
   <h3><span class="sht">SHT 4216</span> · Jñānaprasthāna, Karmaskandha: possessing bodily information and its unmanifest counterpart (阿毘達磨發智論, T 1544, 977b–978c) <span class="tag">plausible</span></h3>
-  <div class="meta">SHT X. <a href="https://idp.bl.uk/collection/?term=SHT+4216">Images (IDP)</a>. IDP: Wahrscheinlich Abhidharma-Text. Who possesses <i>vijñapti</i> and not <i>avijñapti</i>, for the obscured and the unobscured indeterminate kinds, and the one under restraint who has not obtained the <i>prātimokṣasaṃvara</i>. <a href="https://dharmamitra.org/nexus/db//zh/ZH_T26_1544_012/text?active_segment=ZH_T26_1544_012:0977b24_17">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> <i>(sthi)taḥ prātimokṣasaṃvare aprati(labdhe)</i> = 住律儀，不得別解脫律儀; <i>nivṛtāvyākṛtayā anivṛ(tāvyākṛtayā)</i> = 有覆無記身表…無覆無記身表; <i>(vi)jñaptyā samanvāgato nāpy av(ijñaptyā)</i> = 非成就…身表亦非此無表. The tetralemma is repeated for the kinds of karma and the three times, so the place within the passage is open; the fragment has no words of commentary. The row named the Mahāvibhāṣā until 8 Dec 2026. No addendum in SHT VII–XI names a text; SHT XII and XIII checked by K. Kano. Found by translating the fragment into Chinese.</p>
+  <div class="meta">SHT X. <a href="https://idp.bl.uk/collection/?term=SHT+4216">Images (IDP)</a>. IDP: Wahrscheinlich Abhidharma-Text. Who possesses <i>vijñapti</i> and not <i>avijñapti</i>, for the obscured and the unobscured indeterminate kinds, and the one under restraint who has not obtained the <i>prātimokṣasaṃvara</i>. Place: T 1544, 977b22–c19.</div>
   <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">taḥ prātimokṣasaṁvare aprati
-pratilabdha avijñaptyā
-nivṛtāvyākṛtayā anivṛ
-vijñaptyā samanvāgato</pre><pre class="frag">1. 於別解脫律儀中，未得無表。
-2. 與有覆無記及無覆無記之無表色相應。
-3. 與有覆無記及無覆無記之無表色相應。
-4. 與有覆無記及無覆無記之無表色相應。</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T26_1544_012:0977b24_17</code> 或先有此表不失，不得此無表。
-有成就善身無表非此表。
-謂：
-聖者住胎。
-若生欲界，<mark>住律儀</mark>，<mark>不得別解脫律儀</mark>，<mark>無善身表</mark>，設有而失。
-若生色界，<mark>無善身表</mark>，設有而失。
-若聖者生無色界。
-有成就善身表亦此無表。
-謂：<br><br><code>ZH_T26_1544_012:0977c12_16</code> 律儀，現有不善身表，不得此無表。
-或先有此表不失，不得此無表。
-<mark>若成就有覆無記身表</mark>，<mark>彼成就此無表耶</mark>？
-答：
-無成就有覆無記身無表，有成就此表。
-謂：
-生色界，現有有覆無記身表。
-若成就無覆無記身表，<mark>彼成就此無表耶</mark>？</p></div>
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// .. t. [<mark>pra]tilabdha</mark> <mark>a[v]ijñaptyā</mark> [t]. .. ///
+2 /// [t](a)ḥ <mark>prātimokṣasaṁvare apra[ti</mark>] .. + ///
+3 /// + + .. . . . [ai] .. . . + + + ///
+y /// + <mark>n[i]vṛtāvyākṛtayā anivṛ</mark> + ///
+z /// [<mark>vi]jñaptyā samanvāgato</mark> n=āpy=a[v]. ///</pre></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 1544, 977b24–c19</code> 此無表；或先有此表不失，不得此無表。有成就善身無表非此表。謂：聖者住胎。若生欲界，<mark>住律儀，不得別解脫律儀</mark>，無善身表，設有而失。若生色界，無善身表，設有而失。若聖者生無色界。有成就善身表亦此無表。謂：生欲界，住律儀，不得別解脫律儀，現有善身表，亦得此無表；或先有此表不失，亦得此無表。若住別解脫律儀，若住不律儀及非律儀非不律儀，現有善身表，亦得此無表；或先有此表不失，亦得此無表。若生色界，現有善身表，或先有此表不失。<mark>有非成就善身表亦非此無表</mark>。謂：處卵㲉。若異生住胎。若生欲界，住不律儀及非律儀非不律儀，無善身表，設有而失。若 <span class="cut">…</span> 不律儀，現有不善身表，不得此無表。或先有此表不失，不得此無表。<mark>若成就有覆無記身表，彼成就此無表耶</mark>？答：無成就有覆無記身無表，有成就此表。謂：生色界，現有有覆無記身表。<mark>若成就無覆無記身表</mark>，彼成就此無表耶？答：無成就無覆無記身無表，有成就此表。謂：生欲、色界，現有無覆無記身表。</p></div>
   </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording) · the passage</div>
+<div class="ln">2</div><div class="frag">prātimokṣasaṁvare aprati(labdhe)</div><div class="lib par">住律儀，不得別解脫律儀</div>
+<div class="ln">y</div><div class="frag">nivṛtāvyākṛtayā anivṛ(tāvyākṛtayā)</div><div class="lib par">若成就有覆無記身表，彼成就此無表耶 … 若成就無覆無記身表</div>
+<div class="ln">z</div><div class="frag">vijñaptyā samanvāgato nāpy av(ijñaptyā)</div><div class="lib par">有非成就善身表亦非此無表</div>
+  </div>
+  <p class="fig"><i>(sthi)taḥ prātimokṣasaṃvare aprati(labdhe)</i> = 住律儀，不得別解脫律儀; <i>nivṛtāvyākṛtayā anivṛ(tāvyākṛtayā)</i> = 有覆無記身表…無覆無記身表; <i>(vi)jñaptyā samanvāgato nāpy av(ijñaptyā)</i> = 非成就…身表亦非此無表. The tetralemma is repeated for the kinds of karma and the three times, so the place within the passage is open; the fragment has no words of commentary. The row named the Mahāvibhāṣā until 8 Dec 2026. No addendum in SHT VII–XI names a text; SHT XII and XIII checked by K. Kano. Found by translating the fragment into Chinese.</p>
 </article>
 <article class="ev" id="sht-4560">
-  <h3><span class="sht">SHT 4560</span> · Nandakovādasūtra (雜阿含經, T 99, 74a) — confirms the editors&#x27; “(?)” <span class="tag">already identified</span></h3>
-  <div class="meta">SHT XI. <a href="https://idp.bl.uk/collection/?term=SHT+4560">Images (IDP)</a>. IDP: Nandakovādasūtra (?). Mahāprajāpatī Gautamī with five hundred nuns; the Buddha tells Nandaka to instruct the nuns (<i>anuśādhi tvaṃ nandaka bhikṣuṇīḥ</i>; 汝當教授諸比丘尼). <a href="https://dharmamitra.org/nexus/db//zh/ZH_T02_0099_011/text?active_segment=ZH_T02_0099_011:0074a05_17">Dharmamitra reading room</a>.</div>
-  <p class="lib"><b>Read against the text.</b> Chinese route; SHT XIII index: Nandakovādasūtra (?), SĀ 276 (?), per K. Kano’s check of SHT XII (2017) and XIII (2026).</p>
+  <h3><span class="sht">SHT 4560</span> · Nandakovādasūtra (雜阿含經, T 99, 75b–c) <span class="tag">already identified</span></h3>
+  <div class="meta">SHT XI. <a href="https://idp.bl.uk/collection/?term=SHT+4560">Images (IDP)</a>. IDP: Nandakovādasūtra (?). Mahāprajāpatī Gautamī with five hundred nuns; the Buddha tells Nandaka to instruct the nuns (<i>anuśādhi tvaṃ nandaka bhikṣuṇīḥ</i>; 汝當教授諸比丘尼). Place: T 99, 75b19–c4.</div>
   <div class="pair">
-    <div class="col"><h4>Fragment lines searched, and the model's Chinese</h4><pre class="frag">mahāprajāpatī gautamī paṁcaśataparivārā
-bhagavāndharmayā kathayā sandarśayitvā
-anuśāsi tvam nandaka bhikṣuṇiḥ ku
-samyagavoditāni samyaganuśiṣṭāni</pre><pre class="frag">1. 摩訶波闍波提憍曇彌，與五百眷屬俱。
-2. 世尊以法語示教利喜已。
-3. 汝當教授比丘尼眾。
-4. 令其正覺、正解、正行。</pre></div>
-    <div class="col"><h4>Passages in the Taishō</h4><p class="lib"><code>ZH_T02_0099_011:0074a05_17</code> 座次第教授比丘尼，次至難陀，而難陀不欲教授。
-」爾時，世尊告難陀言：
-「<mark>汝當教授諸比丘尼</mark>，<mark>為諸比丘尼說法</mark>。
-所以者何？
-我自教授比丘尼，汝亦應爾；
-我為比丘尼說法，汝亦應爾。
-」爾時，難陀默然受教。
-時，難陀夜過晨朝，著衣持鉢，入舍衛城乞食。</p></div>
+    <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">1 /// + + t. <mark>vimukt</mark>. [<mark>bh]</mark>(<mark>a)</mark>[<mark>vāsravād=a]vidyā(s)r(avāc</mark>)=. ///
+2 /// + + .. smād=<mark>bhava</mark>[ṁ] <mark>prajā</mark>nīma ity=e[va]ṁ + + ///
+3 /// (<mark>mahāpra)jāpatī gautamī paṁcaśatapa[r]i(vārā</mark>) ///
+4 /// + + (bha)[g]avān=dharmayā kathayā sa[n](darśayitvā) ///
+5 /// + + + + <mark>gautam</mark>yaḥ kālo vaḥ a[th](a) + ///
+6 /// (<mark>mahāprajā)</mark>[<mark>pa]tī gau[t]</mark>(<mark>am)</mark>[<mark>ī</mark>] (<mark>v)</mark>[<mark>id]itvā</mark> .. + ///
+1 /// + + + + m[ā]n\* .. + + [k]ā .. + ///
+2 /// + + + + [<mark>c]</mark>(<mark>a)turdaśyām </mark>[<mark>bh]</mark>(<mark>a)vati jana[s]</mark>(<mark>ya</mark>) ///
+3 /// (<mark>samyag=a)</mark>[<mark>vo]ditāni samyag=anuśiṣṭā[ni</mark>] ///
+4 /// + + + ktāḥ <mark>punar</mark>=imaṁ <mark>lokam=āgac[ch]e</mark> ///
+5 /// + + [<mark>a]nuśāsi</mark> tvam <mark>nandaka bhikṣuṇiḥ</mark> [ku] ///
+6 /// + + .. kathām ku[ryāṁ] tva[ṁ] vā adhivāsa[y]. ///</pre></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 99, 75b18–c06</code> 觀集滅；於四念處，當善繫心。住七覺分，修七覺分已，於其欲漏，心不緣著，心得解脫；<mark>於其有漏，心不緣著，心得解脫；於</mark><mark>無明漏</mark>，心不緣著，心得解脫。』諸姊妹！當如是學。」爾時，尊者難陀為諸比丘尼說法，示、教、照、喜；示、教、照、喜已，從座起去。時，<mark>摩訶波</mark><mark>闍波提比丘尼與五百比丘尼眷屬圍遶</mark>，往詣佛所，稽首禮足，退住一面，乃至為佛作禮而去。爾時，<mark>世尊知摩訶波闍波提比</mark><mark>丘尼去已</mark>，告諸比丘：「<mark>譬如明月十四日</mark><mark>夜，多眾觀月</mark>，為是滿耶？為未滿耶？當知彼月未究竟滿。如是，善男子難陀為五百比丘尼<mark>正教授、正說法</mark>，於其解脫猶未究竟。然此等比丘尼命終之時，不見一結不斷，<mark>能使彼還生於此世</mark>。」爾時，世尊復告難陀：「<mark>更為諸比丘尼說法</mark>。」爾時，尊者難陀默然奉教，夜過晨朝，持鉢入城乞食，食已，乃至往詣王園，就座而坐，為諸比丘尼說</p></div>
   </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording) · the passage</div>
+<div class="ln">A1</div><div class="frag">vimukt(aṁ) bhavāsravād avidyāsravāc</div><div class="lib par">於其有漏，心不緣著，心得解脫；於無明漏</div>
+<div class="ln">A3</div><div class="frag">(mahāpra)jāpatī gautamī paṁcaśatapari(vārā)</div><div class="lib par">摩訶波闍波提比丘尼與五百比丘尼眷屬圍遶</div>
+<div class="ln">A6</div><div class="frag">(mahāprajā)patī gautamī viditvā</div><div class="lib par">世尊知摩訶波闍波提比丘尼去已</div>
+<div class="ln">B2</div><div class="frag">caturdaśyām bhavati janasya</div><div class="lib par">譬如明月十四日夜，多眾觀月</div>
+<div class="ln">B3</div><div class="frag">(samyag a)voditāni samyag anuśiṣṭāni</div><div class="lib par">正教授、正說法</div>
+<div class="ln">B4</div><div class="frag">punar imaṁ lokam āgacche(yuḥ)</div><div class="lib par">能使彼還生於此世</div>
+<div class="ln">B5</div><div class="frag">anuśāsi tvam nandaka bhikṣuṇiḥ</div><div class="lib par">更為諸比丘尼說法</div>
+  </div>
+  <p class="fig">Read against the Chinese: seven lines in order (the row named 74a, the first telling of the order, until 8 Dec 2026). Found by translating the fragment into Chinese; SHT XIII index: Nandakovādasūtra (?), SĀ 276 (?), per K. Kano’s check of SHT XII (2017) and XIII (2026).</p>
 </article>
-<footer><span>Transliterations from SHT (VOHD X), quoted for private study; Berlin manuscripts: Depositum der Berlin-Brandenburgischen Akademie der Wissenschaften in der Staatsbibliothek zu Berlin – Preußischer Kulturbesitz, Orientabteilung. Chinese texts: Taishō, via Dharmamitra.</span></footer>
+<footer><span>Transliterations from SHT (VOHD X), quoted for study; Berlin manuscripts: Depositum der Berlin-Brandenburgischen Akademie der Wissenschaften in der Staatsbibliothek zu Berlin – Preußischer Kulturbesitz, Orientabteilung. Chinese texts: Taishō (CBETA).</span></footer>
 </main></body></html>
