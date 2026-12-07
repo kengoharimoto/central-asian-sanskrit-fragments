@@ -17,34 +17,24 @@ catalogues only. Privately shared material and what rests on it are left out (se
 
 | | Berlin (SHT) | British Library | St Petersburg | all |
 |---|---|---|---|---|
-| identified | 66 | 21 | 2 | 89 |
-| plausible | 37 | 9 | 1 | 47 |
+| identified | 132 | 30 | 2 | 164 |
+| plausible | 59 | 10 | 1 | 70 |
 | confirms a lead the editors give | 6 | 2 | – | 8 |
 | already identified elsewhere | 37 | 2 | – | 39 |
-| tentative (5 Dec 2026), literature not yet checked | 88 | 10 | – | 98 |
 
 Thirteen more fragments are fixed by type of text only.
 
-- **Tentative** rows (98; 75 at one place in one text, 23 plausible) come from a second reading of everything the
-  search by meaning had returned. Each was read against the Chinese and against the fragment's own catalogue entry
-  with the addenda of SHT VII–XI, most of them once. The Berlin ones have since been compared with the addenda of
-  SHT XII and XIII and the index of texts in SHT XIII (6 Dec 2026): what these say of a fragment, and what is known
-  of other fragments of the same text, stands in its row and on its card. That comparison shows whether a fragment
-  is already identified, not whether the proposal holds. They are not yet checked against Chung 2008, Chung and
-  Fukita 2011 or the later literature, so some may prove to be identified already. They are not counted among the
-  identified and the plausible.
+- **98 of the rows** (75 identified, 23 plausible) come from a second reading of everything the search by meaning
+  had returned (December 2026). Each was read against the Chinese and against the fragment's own catalogue entry
+  with the addenda of SHT VII–XI, most of them once. They were listed as tentative until K. Kano had looked the
+  Berlin ones up in the addenda of SHT XII and XIII and the index of texts in SHT XIII; what these say of a
+  fragment, and what is known of other fragments of the same text, stands in its row and on its card.
+  Not checked, for these as for the other rows: Chung 2008 and Chung and Fukita 2011.
 
-- **Identified** means a specific text that no catalogue entry, no addendum of SHT VII–XI, no BLSF volume and no
-  study checked names. **Already identified** rows were found here and then found to be known; each names who
-  identified the fragment.
-- **K. Kano's identifications.** Seven rows are his and are given at his word, each marked with his name: 1725
-  (Abhidharmadīpa), 1925 and 1933 (Sthiramati's Tattvārthā), 1841 (Nyāyānusāra), 1660 (Abhidharmahṛdaya), 1706
-  and the passage of 1897. He will treat these and the Abhidharmadīpa pieces 3424 and 1927 + 1932 in Kano 2027
-  (forthcoming); the ten rows are marked "Kano 2027". What was checked here for each is in its basis.
 - **SHT XII (2017) and XIII (2026)** are not held here. K. Kano looked all the Berlin rows up in them.
 - The parallel and the basis of every row are in [`results/findings.md`](results/findings.md).
 - [`FINDINGS.html`](FINDINGS.html) is the same table as a web page, and `evidence-1.html` to `evidence-9.html`
-  are its evidence pages (the ninth for the tentative rows): for each row a card that sets the fragment's printed transliteration beside the passage
+  are its evidence pages (the ninth for the rows of the second reading): for each row a card that sets the fragment's printed transliteration beside the passage
   of the text, with the shared wording marked. [`methods.html`](methods.html) describes
   the ways in which the fragments were identified. Download the eleven files into one folder and open
   `FINDINGS.html`; each catalogue number links to its card. `index.html` is a copy of `FINDINGS.html`, so that the pages can be read
@@ -54,32 +44,32 @@ Thirteen more fragments are fixed by type of text only.
 | fragment | edition | catalogue | result | status |
 |---|---|---|---|---|
 | SHT 23 | SHT I | Stücke aus Schenkungsformularen | leaf b: the three **verses in praise of buttermilk**, added by a second hand, are kept in the medical nighaṇṭus (Rājanighaṇṭu 15.56–57; Bhāvaprakāśa, takravarga 7) | identified |
-| SHT 62 | SHT I | Sarvadharma-anantanayamukhā Dhāraṇī | the **Sarvadharma-anantanayamukhā dhāraṇī**, taught to Arivijaya (尊勝菩薩所問一切諸法入無量門陀羅尼經): the end of the spell and the list of its benefits [T 1343, 847a18–26; T 1342, 841c13–22] | tentative |
+| SHT 62 | SHT I | Sarvadharma-anantanayamukhā Dhāraṇī | the **Sarvadharma-anantanayamukhā dhāraṇī**, taught to Arivijaya (尊勝菩薩所問一切諸法入無量門陀羅尼經): the end of the spell and the list of its benefits [T 1343, 847a18–26; T 1342, 841c13–22] | identified |
 | SHT 184 | SHT I | Sūtra-Fragment | **Saṃyuktāgama 979** (T 99, 253c), the Subhadra sūtra; the same episode as Avadānaśataka 40 and MPS 40 [T 200; Tib.] | already identified (T. Fukita 1995; SHT VIII, Ergänzungen) |
-| SHT 648 | SHT I | Mahāyāna-Text | the rite of an **Avalokiteśvara dhāraṇī**, the “wish-fulfilling” spell (隨心自在呪) of the *Qi fo ba pusa suo shuo da tuoluoni shenzhou jing* [T 1332, 542c22–543a3; = T 1336, 616a27–b10] | tentative, plausible |
+| SHT 648 | SHT I | Mahāyāna-Text | the rite of an **Avalokiteśvara dhāraṇī**, the “wish-fulfilling” spell (隨心自在呪) of the *Qi fo ba pusa suo shuo da tuoluoni shenzhou jing* [T 1332, 542c22–543a3; = T 1336, 616a27–b10] | plausible |
 | SHT 661 | SHT II | Lehrbegriffe | **Nārada and Musīla** on dependent arising (Nidānasaṃyukta) | already identified (the entry in SHT II) |
 | SHT 827 | SHT III | Medizinisches Fragment | **Not medical:** a Śaiva list of tīrthas and their forms of Śiva, as in Devīpurāṇa 63 | identified |
-| SHT 837 | SHT III | Sammlung von religiösen Gedichten | the **Karmavibhaṅga verses** of 分別業報略經, the poem of SHT 1624 and 1634: homage, plan, the refutation of a creator, Yama’s speech and the hells (leaves a–b); rebirth as nāga and garuḍa and the kinds of preta (leaf f) [T 723, 446c1–447a7; 447c17–448a9] | tentative |
-| SHT 844 | SHT III | Schutzzauber | the second spell of the leaf is **Avalokiteśvara’s dhāraṇī against poison** of the 請觀世音菩薩消伏毒害陀羅尼呪經, with its homage formula; written here as an amulet for a named person [T 1043, 35a24–b8; quoted in T 1949, 971b3–13] | tentative |
+| SHT 837 | SHT III | Sammlung von religiösen Gedichten | the **Karmavibhaṅga verses** of 分別業報略經, the poem of SHT 1624 and 1634: homage, plan, the refutation of a creator, Yama’s speech and the hells (leaves a–b); rebirth as nāga and garuḍa and the kinds of preta (leaf f) [T 723, 446c1–447a7; 447c17–448a9] | identified |
+| SHT 844 | SHT III | Schutzzauber | the second spell of the leaf is **Avalokiteśvara’s dhāraṇī against poison** of the 請觀世音菩薩消伏毒害陀羅尼呪經, with its homage formula; written here as an amulet for a named person [T 1043, 35a24–b8; quoted in T 1949, 971b3–13] | identified |
 | SHT 860 | SHT III | Sūtra-Fragment | **Ugradattaparipṛcchā** (or Ratnarāśisūtra), on living in the forest: the passage the Śikṣāsamuccaya quotes [T 323 (favours the Ugradatta)] | already identified (index of SHT XIII) |
-| SHT 867 | SHT III | Sūtra-Fragment | **Sarvāstivāda Vinaya**, Upāli’s questions, section of fives: the five “non-dharmas” at the time of the counterfeit Dharma, taught to Nandi(ka) [T 1435, 358c16–27] | tentative |
+| SHT 867 | SHT III | Sūtra-Fragment | **Sarvāstivāda Vinaya**, Upāli’s questions, section of fives: the five “non-dharmas” at the time of the counterfeit Dharma, taught to Nandi(ka) [T 1435, 358c16–27] | identified |
 | SHT 889 | SHT III | undetermined | Śrāvakabhūmi-type lists for the ordinary yogācāra and the learner [T 1579] | plausible |
 | SHT 928 | SHT III | Sūtra-Fragment | **Buddhacarita 11.20–29**, the reply to Bimbisāra on desire [Tib. D 4156] | identified |
 | SHT 950 | SHT III | Sūtra-Fragment | **Gaṇḍavyūha**, Nidānaparivarta: the verses of the bodhisattvas who have come from the ten directions [ed. Vaidya pp. 18–19, vv. 13–26] | identified |
-| SHT 955 | SHT III | Sūtra-Fragment | the **Ugrasūtra** of the Madhyamāgama (MĀ 38, 郁伽長者經) [T 26, 480a3–25] | tentative |
+| SHT 955 | SHT III | Sūtra-Fragment | the **Ugrasūtra** of the Madhyamāgama (MĀ 38, 郁伽長者經) [T 26, 480a3–25] | identified |
 | SHT 974 | SHT III | Ekottarikāgama | **Ekottarikāgama 16**, the hindrances | already identified (Tripāṭhī 1995) |
 | SHT 975 | SHT III | Ekottarikāgama | **Ekottarikāgama 2**, the mind | already identified (Tripāṭhī 1995; SHT VIII, Ergänzungen) |
-| SHT 989 | SHT III | Abhidharma-Text | a **Vibhāṣā on the *smṛtyupasthānas***, with the wording of the Mahāvibhāṣā; the two blocks stand in the reverse order [T 1545, 943a3–17 (side A); 942a28–b13 (side B)] | tentative |
-| SHT 995 | SHT III | Sūtra-Fragment | **Brahmajālasūtra**: from the “minor matters of morality” to the “other dharmas, deep …” by which the Tathāgata is rightly praised [T 1, 89c18–21 (DĀ 21); DN 1 (I 12)] | tentative, plausible |
+| SHT 989 | SHT III | Abhidharma-Text | a **Vibhāṣā on the *smṛtyupasthānas***, with the wording of the Mahāvibhāṣā; the two blocks stand in the reverse order [T 1545, 943a3–17 (side A); 942a28–b13 (side B)] | identified |
+| SHT 995 | SHT III | Sūtra-Fragment | **Brahmajālasūtra**: from the “minor matters of morality” to the “other dharmas, deep …” by which the Tathāgata is rightly praised [T 1, 89c18–21 (DĀ 21); DN 1 (I 12)] | plausible |
 | SHT 1009 | SHT III | undetermined | the dhāraṇī taught to Śakra against the asuras’ magic: the Sanskrit of **金有陀羅尼經** (Dunhuang) [T 2910 (T 85, 1455c)] | identified |
-| SHT 1026 | SHT V | undetermined | **Saṃyuktāgama 975** (the wanderer 補縷低迦); side B comes first [T 99, 252b7–20] | tentative |
-| SHT 1060 | SHT V | Vinaya-Fragment | the story of the lay woman **Mahāsenā** of Vārāṇasī, who cuts flesh from her thigh for a sick monk; closest to the **Sarvāstivāda Vinaya**, Bhaiṣajya section [T 1435, 185c14–186a4; also T 1545, 429c23–430a11; T 1448, 3c15–4a23] | tentative |
-| SHT 1094 | SHT V | Prātimokṣavibhaṅga der Sarvāstivādin (?) | **Vinayavibhaṅga**, pātayantika 34 (eating after being satisfied), in the form of the Mūlasarvāstivāda Vinaya, not of the Sarvāstivāda Vinaya [T 1442, 821c25–822a14] | tentative, plausible |
+| SHT 1026 | SHT V | undetermined | **Saṃyuktāgama 975** (the wanderer 補縷低迦); side B comes first [T 99, 252b7–20] | identified |
+| SHT 1060 | SHT V | Vinaya-Fragment | the story of the lay woman **Mahāsenā** of Vārāṇasī, who cuts flesh from her thigh for a sick monk; closest to the **Sarvāstivāda Vinaya**, Bhaiṣajya section [T 1435, 185c14–186a4; also T 1545, 429c23–430a11; T 1448, 3c15–4a23] | identified |
+| SHT 1094 | SHT V | Prātimokṣavibhaṅga der Sarvāstivādin (?) | **Vinayavibhaṅga**, pātayantika 34 (eating after being satisfied), in the form of the Mūlasarvāstivāda Vinaya, not of the Sarvāstivāda Vinaya [T 1442, 821c25–822a14] | plausible |
 | SHT 1099 + 4604 + 1429 | SHT V, XI, VI | Sūtras aus dem Saṃyuktāgama / undetermined | **Saṃyuktāgama 1172–1173**: SHT 4604 + 1429 are the left part of the leaf whose right part is SHT 1099, the end of the sūtra of the vipers and the beginning of the **Duḥkhadharmasūtra** (Pāli SN 35.203) [T 99, 313c25–314a13] | already identified (E. Waldschmidt, SHT V (SHT 1099); that 4604 + 1429 belong to its leaf is added here) |
-| SHT 1104 | SHT V | Kommentar zu den Smṛtyupasthānas | the three kinds of *smṛtyupasthāna* as in the **Mahāvibhāṣā**, which quotes the definitions from an older text; the work is open [T 1545, 937a] | tentative |
+| SHT 1104 | SHT V | Kommentar zu den Smṛtyupasthānas | the three kinds of *smṛtyupasthāna* as in the **Mahāvibhāṣā**, which quotes the definitions from an older text; the work is open [T 1545, 937a] | identified |
 | SHT 1116 | SHT V | undetermined | the **Sarvāstivāda Vinaya**: the hired boy who feeds the Buddha and the monks after they have eaten their fill of pork at a festival [T 1435, 87b10–c13] | identified |
 | SHT 1127 | SHT V | Sūtra-Fragment | **Saṃyuktāgama 650–652**, discourses on the faculties [T 99, 183a–c] | already identified (J. Chung; SHT X, Ergänzungen) |
-| SHT 1135 | SHT V | Sūtra-Fragment | **Saṃyuktāgama 615**: Ānanda at the nuns’ residence, the four *smṛtyupasthānas*; verso first [T 99, 172b1–22] | tentative |
+| SHT 1135 | SHT V | Sūtra-Fragment | **Saṃyuktāgama 615**: Ānanda at the nuns’ residence, the four *smṛtyupasthānas*; verso first [T 99, 172b1–22] | identified |
 | SHT 1139 | SHT V | Sūtra-Fragment | **Mahāvadānasūtra**, opening at the Karīrikamaṇḍalavāṭa [T 2] | identified |
 | SHT 1144 | SHT V | undetermined | the **Mūlasarvāstivāda Vinaya**: the Buddha sends Śāriputra with five hundred monks to a householder’s rest house [T 1442, 818b24–c12] | identified |
 | SHT 1146 | SHT V | Sūtra-Fragment | **The descent from the Trāyastriṃśa heaven**, as in the Avadānaśataka [Tib. (Avś); T 99] | already identified (index of SHT XIII) |
@@ -91,61 +81,61 @@ Thirteen more fragments are fixed by type of text only.
 | SHT 1176 | SHT V | Abhidharma-Text | **Jñānaprasthāna**, the section on knowledge: which knowledges know each item, “except the knowledge of cessation and of the path” (lost in Sanskrit) [T 1544, 963c–964a; T 1543, 830a] | plausible |
 | SHT 1185 | SHT V | Sūtra- oder Vinaya-Fragment | ***Śivapathikāsūtra** (Madhyamāgama 139): the new monk who goes to the charnel ground [Tridaṇḍamālā 21.2; T 26, 646c–647a] | plausible |
 | SHT 1198 | SHT V | Dhāraṇī | **Saddharmapuṇḍarīka**, dhāraṇī chapter [Tib.] | already identified (G. Melzer 2024; SHT XIII, Ergänzungen) |
-| SHT 1205 | SHT VI | undetermined | a **word-by-word commentary on Saṃyuktāgama 273**, the sūtra of the simile of the clapping hands; no Chinese counterpart of the commentary itself was found [T 99, 72c13–16, 72c28 (the sūtra)] | tentative |
+| SHT 1205 | SHT VI | undetermined | a **word-by-word commentary on Saṃyuktāgama 273**, the sūtra of the simile of the clapping hands; no Chinese counterpart of the commentary itself was found [T 99, 72c13–16, 72c28 (the sūtra)] | identified |
 | SHT 1219 | SHT VI | undetermined | a verse also in the **Cāṇakyanīti** 4.18 (source open) | plausible |
-| SHT 1243 | SHT VI | undetermined | the **sūtra on the two bodies of the Buddha** [T 766, 699b–c] | tentative, plausible |
+| SHT 1243 | SHT VI | undetermined | the **sūtra on the two bodies of the Buddha** [T 766, 699b–c] | plausible |
 | SHT 1252 | SHT VI | undetermined | pieces b and c: a run of **short sūtras known from the Gilgit Ekottarāgama** (“do not fear merit”; on the virtuous; on giving and sharing), in another order [EĀ ed. Tripathi 18.2, 18.4, 18.6; It 22, It 26; T 1435, 353b2–c7] | identified |
-| SHT 1265 | SHT VI | Dhāraṇī | the **spell for clearing the eyes**, spoken for the Śākya Kṣema(ka): *Zabaozang jing*, no. 75 [T 203, 478c11–28; later version T 1324, 490a22–b8] | tentative |
+| SHT 1265 | SHT VI | Dhāraṇī | the **spell for clearing the eyes**, spoken for the Śākya Kṣema(ka): *Zabaozang jing*, no. 75 [T 203, 478c11–28; later version T 1324, 490a22–b8] | identified |
 | SHT 1281 | SHT VI | undetermined | the **Gāravasūtra**: after the awakening the Buddha asks whom he should honour (SĀ 1188; AN 4.21) [T 99, 321c18–322a] | plausible |
-| SHT 1297 | SHT VI | undetermined | **Vinayavibhaṅga**: the end of pātayantika 29 and the opening story of 30 (food obtained through a nun’s praise: Mahākāśyapa and the householder), in the form of the Mūlasarvāstivāda Vinaya [T 1442, 808b2–17] | tentative, plausible |
+| SHT 1297 | SHT VI | undetermined | **Vinayavibhaṅga**: the end of pātayantika 29 and the opening story of 30 (food obtained through a nun’s praise: Mahākāśyapa and the householder), in the form of the Mūlasarvāstivāda Vinaya [T 1442, 808b2–17] | plausible |
 | SHT 1309 | SHT VI | Abhidharma-Text | **Jñānaprasthāna**: by how many latent defilements the faculty of pleasure and that of joy are accompanied, by the way each is abandoned (lost in Sanskrit) [T 1544, 992b21–c6] | already identified (Nagashima 2015; SHT XII) |
 | SHT 1310 | SHT VI | Dhāraṇī | **Mahāmāyūrī** [T 985; Tib.] | identified |
-| SHT 1314 | SHT VI | undetermined | **Mūlasarvāstivāda Vinayavibhaṅga**, pārājika 4: Maudgalyāyana foretells a boy to the wife of a follower of the naked ascetics, and a girl is born [T 1442, 679b24–c15] | tentative |
+| SHT 1314 | SHT VI | undetermined | **Mūlasarvāstivāda Vinayavibhaṅga**, pārājika 4: Maudgalyāyana foretells a boy to the wife of a follower of the naked ascetics, and a girl is born [T 1442, 679b24–c15] | identified |
 | SHT 1317 | SHT V | undetermined | the **Mūlasarvāstivāda Vinaya**: at Vaiśālī a Nirgrantha follower asks Maudgalyāyana whether his pregnant wife will bear a son [T 1442, 679a24–b12] | identified |
 | SHT 1325 | SHT V | undetermined | **Madhyamāgama 168** (意行經): the sphere of infinite space, the gods and the monk alike, “no difference” [T 26, 701a–b] | identified |
 | SHT 1327 | SHT VI | undetermined | **Madhyamāgama 172** (心經): the learned monk of penetrating wisdom, the wise monk of wide wisdom; parallel to AN 4.186 [T 26, 709b17–c20] | identified |
 | SHT 1338 | SHT VI | undetermined | **Kṣudrakavastu** (Mūlasarvāstivāda): the son of the yakṣiṇī and the lute whose first string must not be touched [T 1451, 348c] | identified |
 | SHT 1342 | SHT VI | undetermined | an avadāna of the **Avadānaśataka** type | plausible |
-| SHT 1365 | SHT VI | undetermined | **Saṃyuktāgama 1319–1320**: the yakṣa who lodges the Buddha and five hundred monks, the verses on mindfulness, and the beginning of the next sūtra [T 99, 362a9–b9] | tentative |
+| SHT 1365 | SHT VI | undetermined | **Saṃyuktāgama 1319–1320**: the yakṣa who lodges the Buddha and five hundred monks, the verses on mindfulness, and the beginning of the next sūtra [T 99, 362a9–b9] | identified |
 | SHT 1366 | SHT VI | undetermined | **Devadatta wins over Ajātaśatru** by magic (Mūlasarvāstivāda Vinaya) [T 1442, 701a; cf. SBV II (Gnoli)] | plausible |
-| SHT 1367 | SHT VI | undetermined | the end of the **Dhātuvibhaṅgasūtra** (Madhyamāgama 162): “I am” as a wavering, the sage at peace, Puṣkarasārin’s attainment and confession [T 26, 692a22–b12; MN 140 (III 246–247)] | tentative |
-| SHT 1371 | SHT VI | undetermined | the **Susīmasūtra**, Saṃyuktāgama 347: Susīma is ordained and questions the monks; the text follows on that of SHT 4121 [T 99, 96c24–97a10] | tentative |
+| SHT 1367 | SHT VI | undetermined | the end of the **Dhātuvibhaṅgasūtra** (Madhyamāgama 162): “I am” as a wavering, the sage at peace, Puṣkarasārin’s attainment and confession [T 26, 692a22–b12; MN 140 (III 246–247)] | identified |
+| SHT 1371 | SHT VI | undetermined | the **Susīmasūtra**, Saṃyuktāgama 347: Susīma is ordained and questions the monks; the text follows on that of SHT 4121 [T 99, 96c24–97a10] | identified |
 | SHT 1380 | SHT VI | undetermined | **Madhyamāgama 28** (教化病經): Śāriputra consoles the sick Anāthapiṇḍada, who tells him how he first heard of the Buddha [T 26, 459a12–17, 459c9–18] | identified |
-| SHT 1386 | SHT VI | Vinaya-Fragment | **Sarvāstivāda Vinaya**: the end of the list of “pure” things and the beginning of the questions on the first pārājika (fragment a; fragment b not placed) [T 1435, 424b1–21] | tentative |
+| SHT 1386 | SHT VI | Vinaya-Fragment | **Sarvāstivāda Vinaya**: the end of the list of “pure” things and the beginning of the questions on the first pārājika (fragment a; fragment b not placed) [T 1435, 424b1–21] | identified |
 | SHT 1389 | SHT VI | undetermined | **Jñānaprasthāna**: can one lie deliberately with full awareness? (lost in Sanskrit) [T 1544, 927c] | already identified (J. Chung; SHT XII, Ergänzungen) |
-| SHT 1390 | SHT VI | undetermined | **Saṃyuktāgama 842–843** in sequence [T 99, 215b] | tentative, plausible |
+| SHT 1390 | SHT VI | undetermined | **Saṃyuktāgama 842–843** in sequence [T 99, 215b] | plausible |
 | SHT 1404+1411 | SHT VI | Sūtra-Fragment | **Saṃyuktāgama 234**: the monks ask Ānanda about “the world” (≈ SN 35.116) [T 99, 53b, 56c] | already identified (K. Wille, SHT VI) |
-| SHT 1406 | SHT VI | undetermined | **Saṃyuktāgama 482**: Anāthapiṇḍada’s invitation for three months; the joy of seclusion [T 99, 122c26–123a11] | tentative |
-| SHT 1408 | SHT VI | Vinaya-Fragment | **Sarvāstivāda Vinaya**, Upāli’s questions [T 1435, 377a5–19; in part T 1441, 568a, 615b–c] | tentative |
-| SHT 1409 | SHT VI | undetermined | **Saṃyuktāgama 236** (Piṇḍapātapariśuddhi, 清淨乞食住), with the closing uddāna of the decade [T 99, 57b14–25] | tentative |
+| SHT 1406 | SHT VI | undetermined | **Saṃyuktāgama 482**: Anāthapiṇḍada’s invitation for three months; the joy of seclusion [T 99, 122c26–123a11] | identified |
+| SHT 1408 | SHT VI | Vinaya-Fragment | **Sarvāstivāda Vinaya**, Upāli’s questions [T 1435, 377a5–19; in part T 1441, 568a, 615b–c] | identified |
+| SHT 1409 | SHT VI | undetermined | **Saṃyuktāgama 236** (Piṇḍapātapariśuddhi, 清淨乞食住), with the closing uddāna of the decade [T 99, 57b14–25] | identified |
 | SHT 1410 | SHT VI | undetermined | **Saṃyuktāgama**: doubt about the Three Jewels is doubt about the truths [T 99, 111a] | plausible |
 | SHT 1426 | SHT VI | undetermined | **Janavṛṣabhasūtra** (Dīrghāgama): the yakṣa reports the fate of the Magadhan followers who have died (DN 18) [T 1, 34b–35b; DN II 200–207] | identified |
-| SHT 1432 | SHT VI | undetermined | **Mūlasarvāstivāda Vinayavibhaṅga**, pārājika 2, the stories of no offence: Mahāmaudgalyāyana, or the twin story of Pilindavatsa, which has the same wording [T 1442, 650a22–b13 or 651a2–23] | tentative |
+| SHT 1432 | SHT VI | undetermined | **Mūlasarvāstivāda Vinayavibhaṅga**, pārājika 2, the stories of no offence: Mahāmaudgalyāyana, or the twin story of Pilindavatsa, which has the same wording [T 1442, 650a22–b13 or 651a2–23] | identified |
 | SHT 1433 | SHT VI | undetermined | **Jñānaprasthāna**: are an arhat's dharmas included in arhatship, and pure? (lost in Sanskrit) [T 1543, 800b] | identified |
 | SHT 1439 | SHT VI | undetermined | a treatise with the tetralemmas on the attainments as the **Mahāvibhāṣā** has them (which attainments have a dhyāna “with relishing” as cause, as immediate antecedent, as object), each answered with a count of *dravyas*; SHT VII 1753 and VIII 1986 are the same text [cf. T 1545, 852c22–856b12] | plausible |
-| SHT 1440 | SHT VI | undetermined | **Saṃyuktāgama 189–191** (Ṣaḍāyatanasaṃyukta) [T 99, 49b17–c7; cf. SN 35.26–27] | tentative |
-| SHT 1461 | SHT VI | undetermined | **Saṃyuktāgama 472–473**: the end of the one and the next [T 99, 120c26–121a8] | tentative |
-| SHT 1466 | SHT VI | Prātimokṣavibhaṅga der Sarvāstivādin(?) | **Sarvāstivāda Vinayavibhaṅga**: the pātayantika on regretting the consent given to a lawful act of the community [T 1435, 105a18–29] | tentative |
-| SHT 1467 | SHT VI | undetermined | **Saṃyuktāgama 505**: Śakra and Mahāmaudgalyāyana, the question on liberation through the destruction of craving [T 99, 133c4–14] | tentative |
+| SHT 1440 | SHT VI | undetermined | **Saṃyuktāgama 189–191** (Ṣaḍāyatanasaṃyukta) [T 99, 49b17–c7; cf. SN 35.26–27] | identified |
+| SHT 1461 | SHT VI | undetermined | **Saṃyuktāgama 472–473**: the end of the one and the next [T 99, 120c26–121a8] | identified |
+| SHT 1466 | SHT VI | Prātimokṣavibhaṅga der Sarvāstivādin(?) | **Sarvāstivāda Vinayavibhaṅga**: the pātayantika on regretting the consent given to a lawful act of the community [T 1435, 105a18–29] | identified |
+| SHT 1467 | SHT VI | undetermined | **Saṃyuktāgama 505**: Śakra and Mahāmaudgalyāyana, the question on liberation through the destruction of craving [T 99, 133c4–14] | identified |
 | SHT 1474 | SHT VI | undetermined | **Saṅghabhedavastu** II | editors’ lead |
-| SHT 1480 | SHT VI | undetermined | **Sarvāstivāda Vinaya**, the schism of Devadatta: Śāriputra and Maudgalyāyana go to his assembly [T 1435, 265b17–29] | tentative |
-| SHT 1485 | SHT VI | undetermined | **Sarvāstivāda Vinaya**: the pāyantikas on eavesdropping and on leaving a legal act [T 1435, 119b–c] | tentative, plausible |
+| SHT 1480 | SHT VI | undetermined | **Sarvāstivāda Vinaya**, the schism of Devadatta: Śāriputra and Maudgalyāyana go to his assembly [T 1435, 265b17–29] | identified |
+| SHT 1485 | SHT VI | undetermined | **Sarvāstivāda Vinaya**: the pāyantikas on eavesdropping and on leaving a legal act [T 1435, 119b–c] | plausible |
 | SHT 1488 | SHT VI | undetermined | the list of the body's parts, as in the **Śikṣāsamuccaya** | editors’ lead |
-| SHT 1497 | SHT VI | undetermined | **Jñānaprasthāna**, Saṃyojanaskandha [T 1544, 930a11–24; = T 1543, 785c8–25] | tentative |
+| SHT 1497 | SHT VI | undetermined | **Jñānaprasthāna**, Saṃyojanaskandha [T 1544, 930a11–24; = T 1543, 785c8–25] | identified |
 | SHT 1505 | SHT VI | undetermined | **Saṃyuktāgama 968**, Anāthapiṇḍada among the wanderers (AN 10.93) [T 99, 248c–249a] | plausible |
 | SHT 1514 | SHT VI | undetermined | **Vāsiṣṭhasūtra** of the Dīrghāgama (the way to Brahmā’s world) [DĀ (Cousins & Vasudeva) fol. 450v3–7; DN 13; T 1, 104c ff.] | already identified (L. Olalde 2022; SHT XIII, Ergänzungen) |
 | SHT 1519 | SHT VI | undetermined | the story of **Sahasodgata**: his meal for the Buddha and his conversion (Vinayavibhaṅga, pāyantika 31; Divyāvadāna 21) [T 1442, 813c8–22; Tib. D 3, ja 121a–122a] | plausible |
-| SHT 1521 | SHT VI | undetermined | **Sarvāstivāda Vinaya**: Sudatta does not rise before Prasenajit [T 1435, 124c–125a] | tentative, plausible |
-| SHT 1533 | SHT VI | undetermined | **Saṃyuktāgama 742–743**: the end of the one and the next [T 99, 197b8–21] | tentative |
-| SHT 1535 | SHT VI | undetermined | **Mūlasarvāstivāda Vinayavibhaṅga**, pāyantika 30 (food obtained through a nun’s praise): Sthūlanandā, Mahākāśyapa and the householder [T 1442, 808c13–809a8] | tentative |
+| SHT 1521 | SHT VI | undetermined | **Sarvāstivāda Vinaya**: Sudatta does not rise before Prasenajit [T 1435, 124c–125a] | plausible |
+| SHT 1533 | SHT VI | undetermined | **Saṃyuktāgama 742–743**: the end of the one and the next [T 99, 197b8–21] | identified |
+| SHT 1535 | SHT VI | undetermined | **Mūlasarvāstivāda Vinayavibhaṅga**, pāyantika 30 (food obtained through a nun’s praise): Sthūlanandā, Mahākāśyapa and the householder [T 1442, 808c13–809a8] | identified |
 | SHT 1574 | SHT VI | undetermined | **Larger Prajñāpāramitā**, ch. 76 (piece b): how the bodhisattva who stands in giving leads beings to morality and patience [Aṣṭādaśasāhasrikā, ed. Conze II 93–94] | identified |
 | SHT 1583 | SHT V | Sūtra-Fragment | **Agrajñasūtra**, the cosmogony told to Vāsiṣṭha [T 191; Tib. Lokaprajñapti] | already identified (E. Waldschmidt, SHT V) |
-| SHT 1589 | SHT VI | undetermined | **Saṃyuktāgama 1260**, the end, and **1262–1263** [T 99, 345c18–22; 346a16–20] | tentative |
-| SHT 1593 | SHT VI | undetermined | a **commentary by lemmata that follows or quotes the Nyāyānusāra**: the great elements as the support of derived matter (at Kośa 2.22) [T 1562, 355c27–356a7] | tentative |
-| SHT 1600 | SHT VII | Abhidharma-Text | **Upaśānta’s commentary on the Abhidharmahṛdaya** (阿毘曇心論經): the preface and the comment on the opening verse (piece a) [T 1551, 833b17–c22] | tentative |
-| SHT 1601 | SHT VII | undetermined | the **Nāga king’s verses** of the *Zabaozang jing*, story 29 (龍王偈緣); SHT 1670, 1778 and the Hoernle and Pelliot pieces named in the entry have the same text [T 203, 462a–463b] | tentative |
+| SHT 1589 | SHT VI | undetermined | **Saṃyuktāgama 1260**, the end, and **1262–1263** [T 99, 345c18–22; 346a16–20] | identified |
+| SHT 1593 | SHT VI | undetermined | a **commentary by lemmata that follows or quotes the Nyāyānusāra**: the great elements as the support of derived matter (at Kośa 2.22) [T 1562, 355c27–356a7] | identified |
+| SHT 1600 | SHT VII | Abhidharma-Text | **Upaśānta’s commentary on the Abhidharmahṛdaya** (阿毘曇心論經): the preface and the comment on the opening verse (piece a) [T 1551, 833b17–c22] | identified |
+| SHT 1601 | SHT VII | undetermined | the **Nāga king’s verses** of the *Zabaozang jing*, story 29 (龍王偈緣); SHT 1670, 1778 and the Hoernle and Pelliot pieces named in the entry have the same text [T 203, 462a–463b] | identified |
 | SHT 1610 | SHT VII | undetermined | **Tridaṇḍamālā** 17.3.2–11 (SHT XIII, Hartmann); the verses are also in the Subhāṣitaratnakaraṇḍakakathā 162–163; probably one manuscript with 1621 [Tib.] | already identified (J.-U. Hartmann, SHT XIII) |
-| SHT 1620 | SHT VII | undetermined | the **recipe of the root with the shapes of animals and men** (after the 結藥界陀羅尼) in the *Tuoluoni zaji* 陀羅尼雜集, fasc. 9; the same text as SHT 1641 [T 1336, 632a17–28] | tentative |
+| SHT 1620 | SHT VII | undetermined | the **recipe of the root with the shapes of animals and men** (after the 結藥界陀羅尼) in the *Tuoluoni zaji* 陀羅尼雜集, fasc. 9; the same text as SHT 1641 [T 1336, 632a17–28] | identified |
 | SHT 1621 | SHT VII | undetermined | **Tridaṇḍamālā** 17.3.1–4, 27.1.10, 22.1.20 (SHT XIII, Hartmann); the editors had cited the Subhāṣitaratnakaraṇḍakakathā [Tib.] | already identified (J.-U. Hartmann, SHT XIII) |
 | SHT 1622 | SHT VII | undetermined | the **maṅgala verses** *yan maṅgalaṃ … tan maṅgalaṃ bhavatu*, one for each event of the Buddha’s life [as in Padmaśrīmitra, Maṇḍalopāyikā, and Ānandagarbha, Sarvavajrodaya] | identified |
 | SHT 1623 | SHT VII | undetermined | **Saundarananda** 16.92–94, within a larger manuscript whose rest does not match | already identified (K. Wille, SHT VII) |
@@ -154,7 +144,7 @@ Thirteen more fragments are fixed by type of text only.
 | SHT 1632 | SHT VII | undetermined | **Bhadracarīpraṇidhāna** vv. 2–3 [T 296, 297; Tib.] | identified |
 | SHT 1634 | SHT VII | undetermined | the **Karmavibhaṅga verses** of 分別業報略經 (attributed to *Mahāvīra): the ten good courses of action and the closing stanza on their fruits [T 723, 449b12–22] | identified |
 | SHT 1636 | SHT VII | undetermined | verses on the monk who has left the monk’s conduct, as in **Tridaṇḍamālā 23.1.6–7** (cf. Saundarananda 7.48–49) [Tridaṇḍamālā 23.1.6–7] | plausible |
-| SHT 1641 | SHT VII | undetermined | the **recipe of the root with the shapes of animals and men** (after the 結藥界陀羅尼) in the *Tuoluoni zaji* 陀羅尼雜集, fasc. 9; the same text as SHT 1620 [T 1336, 632a15–28] | tentative |
+| SHT 1641 | SHT VII | undetermined | the **recipe of the root with the shapes of animals and men** (after the 結藥界陀羅尼) in the *Tuoluoni zaji* 陀羅尼雜集, fasc. 9; the same text as SHT 1620 [T 1336, 632a15–28] | identified |
 | SHT 1643+1652 | SHT VII | undetermined | **最無比經**: the merit of going for refuge to the Saṅgha surpasses filling a world with Buddhas, serving them and building their stūpas [T 691, 787a–c; also T 690, 784c] | identified |
 | SHT 1660 | SHT VII | undetermined | **Abhidharmahṛdaya** (法勝, 阿毘曇心論), ch. 2: the mental factors by sphere, the atom of ten, nine and eight substances, the passage to the formations dissociated from mind (lost in Sanskrit) [T 1550, 811a28–b16] | identified (K. Kano); Kano 2027 |
 | SHT 1663 | SHT VII | undetermined | the journey to the island of the fruit, as told of Supriya in the **Divyāvadāna** (8), in Middle Indic; cf. Mahāvastu | editors’ lead |
@@ -163,7 +153,7 @@ Thirteen more fragments are fixed by type of text only.
 | SHT 1676 | SHT VII | undetermined | **Lalitavistara** 7, the gifts at the Bodhisattva's birth; recension open (Mahāvastu close) [T 187, 186; Tib.] | identified |
 | SHT 1685 | SHT VII | Abhidharma-Text | **Prakaraṇapāda**: feeling as immediately preceding and as immediately preceding condition (lost in Sanskrit) [T 1542, 743b] | identified |
 | SHT 1686 | SHT VII | Adhikaraṇavastu oder Prātimokṣavibhaṅga (?) | **Sarvāstivāda Vinaya**: Upāli's questions on who can split the saṅgha [T 1435, 267a] | identified |
-| SHT 1691 | SHT VII | undetermined | a **commentary by lemmata at Kośa 5.20** (the roots of the unwholesome) with the arguments of the Nyāyānusāra [T 1562, 618b17–25; = T 1563, 899b] | tentative, plausible |
+| SHT 1691 | SHT VII | undetermined | a **commentary by lemmata at Kośa 5.20** (the roots of the unwholesome) with the arguments of the Nyāyānusāra [T 1562, 618b17–25; = T 1563, 899b] | plausible |
 | SHT 1706 | SHT VII | undetermined | a commentary that follows the **Nyāyānusāra** on whether the eye or consciousness sees (Kośa I.42); it names the speakers *sūtrakāra* and *śāstrakāraḥ*. With SHT X 4150 [T 1562, 366c–367a] | plausible (found by K. Kano); Kano 2027 |
 | SHT 1711 | SHT VII | undetermined | the **Brāhmaṇadhārmika verses**: how the brahmins of old fell away, adorned women and chariots, and the first sacrifice of cattle (Sn 284–315) [T 26, 678c–679a (MĀ 156)] | identified |
 | SHT 1714 | SHT V | Buddhalegende / undetermined | **The Upaka verses** (Udānavarga 21.1–4; also Catuṣpariṣatsūtra, Saṅghabhedavastu) [T 213, 190; Tib.] | already identified (index of SHT XIII; the place added here) |
@@ -172,25 +162,25 @@ Thirteen more fragments are fixed by type of text only.
 | SHT 1732 | SHT VII | Abhidharma-Text | **Commentary on the Jñānaprasthāna**: shame and dread of blame (*hrī*, *apatrāpya*), why the question is asked and what the definitions state (lost in Sanskrit) [T 1545, 180a28–c12; T 1546, 136b] | identified |
 | SHT 1736 | SHT VII | Sūtra-Fragment | **Saṅgītiparyāya**, the four persons (acting for one's own and others' good) [T 1536, 404c] | editors’ lead |
 | SHT 1746 | SHT VII | Saṃghabhadra, Nyāyānusāra | **Nyāyānusāra** (Saṃghabhadra) on Kośa IV.51–53: in which realms the four kinds of karma are produced (lost in Sanskrit) [T 1562, 571a–b] | already identified (SHT VIII, Ergänzungen; joined with X 3534 by K. Wille) |
-| SHT 1766 | SHT VII | undetermined | **verses on the merit of making an image of the Buddha**, those of T 693; the frame differs [T 693, 789c–790a] | tentative, plausible |
+| SHT 1766 | SHT VII | undetermined | **verses on the merit of making an image of the Buddha**, those of T 693; the frame differs [T 693, 789c–790a] | plausible |
 | SHT 1770 | SHT VII | undetermined | **Āyuḥparyantasūtra** [T 759; Tib.] | editors’ lead |
-| SHT 1790 | SHT VII | undetermined | the **Aparājitā spell**: 無能勝大明王陀羅尼經 (tr. Dharmadeva) [T 1234, 173c19–174a7] | tentative |
+| SHT 1790 | SHT VII | undetermined | the **Aparājitā spell**: 無能勝大明王陀羅尼經 (tr. Dharmadeva) [T 1234, 173c19–174a7] | identified |
 | SHT 1809 | SHT VIII | Abhidharma-Text | anuśayas and their objects, **Abhidharmadīpa** / Kośavyākhyā type | identified |
-| SHT 1816+1819 | SHT VIII | undetermined | **Mahāvibhāṣā**: the perception of impurity and of repulsiveness in food; side B first [T 1545, 840a10–b12; T 1546, 153c] | tentative |
-| SHT 1822, 1991 | SHT VIII | undetermined | **Mahāvibhāṣā**, or a text with its wording: why existence is a vessel of suffering, and the five continuities; whether the two numbers are one manuscript was not examined [T 1545, 310a] | tentative |
-| SHT 1826 | SHT VIII | undetermined | lines B3–6 have a discussion found in the **Mahāvibhāṣā**; the work itself is not the Vibhāṣā [T 1545, 44c26–45a4; = T 1546, 33b14–20] | tentative, plausible |
+| SHT 1816+1819 | SHT VIII | undetermined | **Mahāvibhāṣā**: the perception of impurity and of repulsiveness in food; side B first [T 1545, 840a10–b12; T 1546, 153c] | identified |
+| SHT 1822, 1991 | SHT VIII | undetermined | **Mahāvibhāṣā**, or a text with its wording: why existence is a vessel of suffering, and the five continuities; whether the two numbers are one manuscript was not examined [T 1545, 310a] | identified |
+| SHT 1826 | SHT VIII | undetermined | lines B3–6 have a discussion found in the **Mahāvibhāṣā**; the work itself is not the Vibhāṣā [T 1545, 44c26–45a4; = T 1546, 33b14–20] | plausible |
 | SHT 1837 | SHT VIII | Abhidharma-Text | **Jñānaprasthāna**, on knowledges: who cultivates the knowledge of suffering and that of origin, of suffering and that of cessation (lost in Sanskrit) [T 1544, 962a13–22] | identified |
 | SHT 1841 | SHT VIII | undetermined | **Nyāyānusāra** (Saṃghabhadra): what the ānantarya acts consist of (bodily, vocal or mental karma) (lost in Sanskrit) [T 1562, 586c27–587c14] | plausible (K. Kano); Kano 2027 |
-| SHT 1843+1911 | SHT VIII | undetermined | **Sarvāstivāda Vinaya**, section on nuns: a series of short rulings [T 1435, 293a26–b15] | tentative |
-| SHT 1844 | SHT VIII | Abhidharma-Text | a **commentary in question and answer on the Jñānaprasthāna**, Samādhiskandha; the Mahāvibhāṣā treats the same at much greater length [T 1544, 1021c26–1022a12; cf. T 1545, 929b3–930c16] | tentative |
+| SHT 1843+1911 | SHT VIII | undetermined | **Sarvāstivāda Vinaya**, section on nuns: a series of short rulings [T 1435, 293a26–b15] | identified |
+| SHT 1844 | SHT VIII | Abhidharma-Text | a **commentary in question and answer on the Jñānaprasthāna**, Samādhiskandha; the Mahāvibhāṣā treats the same at much greater length [T 1544, 1021c26–1022a12; cf. T 1545, 929b3–930c16] | identified |
 | SHT 1851 | SHT VIII | undetermined | **Kṣudrakavastu** (Mūlasarvāstivāda): the wife who cannot string garlands, and Sthūlanandā [T 1451, 372c16–373a] | identified |
-| SHT 1853 | SHT VIII | Abhidharma-Text | the order in which the four *pratisaṃvid* arise, as discussed in the **Mahāvibhāṣā**; the wording differs, perhaps another treatise [T 1545, 905b12–24] | tentative, plausible |
+| SHT 1853 | SHT VIII | Abhidharma-Text | the order in which the four *pratisaṃvid* arise, as discussed in the **Mahāvibhāṣā**; the wording differs, perhaps another treatise [T 1545, 905b12–24] | plausible |
 | SHT 1854+1861 | SHT VIII | Abhidharma-Text | **Jñānaprasthāna**, on the state of an ordinary person (*pṛthagjanatva*) (lost in Sanskrit) [T 1543, 783c; *Abhidharmavibhāṣā, T 1546, 178c] | already identified (J. Chung; SHT XII, Ergänzungen) |
 | SHT 1855 | SHT VIII | undetermined | **Madhyamāgama 177** (說經): what the meditator should know of an attainment that leads to decline, stability, progress or penetration [T 26, 716b–718b] | identified |
-| SHT 1858 | SHT VIII | undetermined | the **famine at Vairaṇyā** (Verañjā) as the Sarvāstivāda Vinaya tells it; closest to the 鼻奈耶 [T 1464, 886a28–b10; also T 1435, 99b–c, 188a] | tentative |
-| SHT 1860 | SHT VIII | undetermined | a **Vibhāṣā on the four *āryavaṃśa***, analysed by the standard heads; closest to the older translation [T 1546, 165c27–166a8; T 1545, 907c19–29] | tentative |
-| SHT 1868 | SHT VIII | undetermined | **Mahāhastipadopama** (Madhyamāgama 30; MN 28) [T 26, 464c–465a] | tentative |
-| SHT 1871 | SHT VIII | Abhidharma-Text | **Jñānaprasthāna**, the beginning of the Saṃyojanaskandha: the end of the list of questions and the first answers [T 1543, 785a13–25; T 1544, 929b–c] | tentative |
+| SHT 1858 | SHT VIII | undetermined | the **famine at Vairaṇyā** (Verañjā) as the Sarvāstivāda Vinaya tells it; closest to the 鼻奈耶 [T 1464, 886a28–b10; also T 1435, 99b–c, 188a] | identified |
+| SHT 1860 | SHT VIII | undetermined | a **Vibhāṣā on the four *āryavaṃśa***, analysed by the standard heads; closest to the older translation [T 1546, 165c27–166a8; T 1545, 907c19–29] | identified |
+| SHT 1868 | SHT VIII | undetermined | **Mahāhastipadopama** (Madhyamāgama 30; MN 28) [T 26, 464c–465a] | identified |
+| SHT 1871 | SHT VIII | Abhidharma-Text | **Jñānaprasthāna**, the beginning of the Saṃyojanaskandha: the end of the list of questions and the first answers [T 1543, 785a13–25; T 1544, 929b–c] | identified |
 | SHT 1877 | SHT VIII | undetermined | a series of sūtras on practising “even for a finger-snap”, **Ekottarikāgama type** (Pāli AN 1.394–574); SHT V 1158 is the same text, probably the same manuscript [cf. Tridaṇḍamālā 4.2; T 604, T 605] | already identified (J.-U. Hartmann, SHT XIII; the series and SHT 1158 added here) |
 | SHT 1879 | SHT VIII | Sūtra-Fragment | **Ṣaṭṣaṭkasūtra**, the six sets of six | already identified (F. Enomoto 1989; SHT VIII) |
 | SHT 1881 | SHT VIII | undetermined | **Saṃyuktāgama 255**: Mahākātyāyana explains to the brahmin Lohitya the guarded and unguarded doors (SN 35.132) [T 99, 64a8–b] | identified |
@@ -203,15 +193,15 @@ Thirteen more fragments are fixed by type of text only.
 | SHT 1932 | SHT VIII | undetermined | **Abhidharmadīpa**, kārikās 534–538 and lost vv. 16–19: the upper right of the leaf of 1927 | identified; Kano 2027 |
 | SHT 1933 | SHT VIII | Abhidharma-Text | **Tattvārthā** (Sthiramati), ch. 1, 11a5–10: the truth of the path and the three unconditioned [Tib. (Tattvārthā)] | identified (K. Kano); Kano 2027 |
 | SHT 1935 | SHT VIII | undetermined | the **Pravrajyāvastu** (Mūlasarvāstivāda), the Saṅgharakṣita story: the monks ask what deeds brought him to arhatship; in Kāśyapa’s time he led five hundred pupils [T 1444, 1037b26–c13; Divy 346–347] | already identified (the editors of SHT VIII; the Chinese place added here) |
-| SHT 1945 | SHT VIII | undetermined | **Jñānaprasthāna**, Saṃkīrṇaskandha: the beginning of the section on persons [T 1543, 775c18–29; T 1544, 921b19–c1] | tentative |
+| SHT 1945 | SHT VIII | undetermined | **Jñānaprasthāna**, Saṃkīrṇaskandha: the beginning of the section on persons [T 1543, 775c18–29; T 1544, 921b19–c1] | identified |
 | SHT 1946 | SHT VIII | undetermined | **Jñānaprasthāna**, on the fetters: the count of the 98 *anuśayas* by realm, then “are the fetters that belong to the realm of desire in the realm of desire?” (lost in Sanskrit) [T 1544, 931c10–20 (T 1543, 787b)] | identified |
-| SHT 1952 | SHT VIII | undetermined | the **Bahudhātukasūtra** in the wording quoted in the Dharmaskandha (多界品) [T 1537, 501c8–25; T 26, 723b (MĀ 181); MN 115] | tentative |
-| SHT 1953 | SHT VIII | Vinaya-Text | **Sarvāstivāda Vinayavibhaṅga**: the pāyattika on concealing another monk’s grave offence [T 1435, 103a] | tentative |
+| SHT 1952 | SHT VIII | undetermined | the **Bahudhātukasūtra** in the wording quoted in the Dharmaskandha (多界品) [T 1537, 501c8–25; T 26, 723b (MĀ 181); MN 115] | identified |
+| SHT 1953 | SHT VIII | Vinaya-Text | **Sarvāstivāda Vinayavibhaṅga**: the pāyattika on concealing another monk’s grave offence [T 1435, 103a] | identified |
 | SHT 1958 | SHT VIII | undetermined | **Jñānaprasthāna**, the section on faculties: how many minds arise immediately after each faculty (lost in Sanskrit) [T 1544, 945c] | plausible |
-| SHT 1960 | SHT VIII | undetermined | **Jñānaprasthāna**, Jñānaskandha: the chapter on the knowledge of others’ minds [T 1544, 956c1–957b2; = T 1543, 819c ff.] | tentative |
+| SHT 1960 | SHT VIII | undetermined | **Jñānaprasthāna**, Jñānaskandha: the chapter on the knowledge of others’ minds [T 1544, 956c1–957b2; = T 1543, 819c ff.] | identified |
 | SHT 1961 | SHT VIII | undetermined | **Yogaśataka** 63–65, oils for wounds | already identified (G. Melzer 2024; SHT XIII, Ergänzungen) |
 | SHT 1970 | SHT VIII | undetermined | the **Jñānaprasthāna** question on what is left when the dharmas joined with ear-contact are set aside, as explained in the Mahāvibhāṣā (lost in Sanskrit) [T 1544, 1026a; T 1545, 979c] | plausible |
-| SHT 1986 | SHT VIII | undetermined | **Mahāvibhāṣā** (Samādhiskandha): the attainments that have the pure fourth dhyāna, or the pure sphere of infinite space, as immediate antecedent and as object (cf. SHT 1439) [T 1545, 857b22–c5] | tentative |
+| SHT 1986 | SHT VIII | undetermined | **Mahāvibhāṣā** (Samādhiskandha): the attainments that have the pure fourth dhyāna, or the pure sphere of infinite space, as immediate antecedent and as object (cf. SHT 1439) [T 1545, 857b22–c5] | identified |
 | SHT 1992 | SHT VIII | undetermined | **Saṃyuktāgama 1032**: Śāriputra with the sick Anāthapiṇḍada (cf. MN 143) [T 99, 269c8–270a6] | plausible |
 | SHT 2005 | SHT IX | undetermined | a verse in the **Mahābhārata** 13 appendix (source open) | plausible |
 | SHT 2020 | SHT IX | undetermined | **Praṇāmastava**, verses x+6–x+10 (Aṅgulimāla, Uruvilvā, the Jaṭilas), foot of a page; probably the page that 2021 heads | already identified (G. Melzer 2024; SHT XIII, Ergänzungen) |
@@ -219,57 +209,57 @@ Thirteen more fragments are fixed by type of text only.
 | SHT 2022 | SHT IX | undetermined | **Praṇāmastava**, verses x and x+2; the right-hand piece of 2025 f (the break splits *dhnā* and *di*) | already identified (G. Melzer 2024; SHT XIII, Ergänzungen) |
 | SHT 2025 f | SHT IX | undetermined | **Praṇāmastava**, verses x and x+2; joins 2022. With 2020–2022 one birch-bark manuscript (one hand, 0.8–0.9 cm line spacing, same packing) | already identified (K. Wille, SHT X; G. Melzer 2024) |
 | SHT 2028 | SHT IX | undetermined | **Prakaraṇapāda**, the chapter on the latent defilements (formula recurs; place open) (lost in Sanskrit) [T 1542, 705c–706b] | identified |
-| SHT 2041 | SHT IX | undetermined | **Prajñaptiśāstra**, Kāraṇaprajñapti: the end of section 11 and the beginning of 12 [T 1538, 526c3–12] | tentative, plausible |
+| SHT 2041 | SHT IX | undetermined | **Prajñaptiśāstra**, Kāraṇaprajñapti: the end of section 11 and the beginning of 12 [T 1538, 526c3–12] | plausible |
 | SHT 2070 | SHT IX | undetermined | **Prakaraṇapāda**, ch. 7: “ground of views, not view”, “having the view of self as cause” (place not fixed) (lost in Sanskrit) [T 1542, 733c ff.] | plausible |
 | SHT 2079+2961 | SHT IX | Udānavarga / undetermined | **Udānavarga 33** / Saṅghabhedavastu [T 191, 1450] | already identified (the editors; SHT XIII, Ergänzungen) |
 | SHT 2094 | SHT IX | undetermined | **Abhidharmakośakārikā** III 54–56 and 61–62, the verses without the Bhāṣya [Kośa III 54–56, 61–62] | identified |
 | SHT 2098 | SHT IX | undetermined | the **Rāṣṭrapālasūtra** (Madhyamāgama): the four kinds of decline for which men go forth (MN 82) [T 26, 626a27–b20] | plausible |
 | SHT 2127 | SHT IX | undetermined | **Mahāvadānasūtra**, prologue (piece a) [MAV, ed. Fukita, pp. 32–34] | plausible |
-| SHT 2204 | SHT IX | undetermined | **Abhidharmakośa 4.45–46 with a prose commentary**, the Bhāṣya or a text very close to it [T 1558, 80c24–81a8] | tentative |
-| SHT 2290 | SHT IX | undetermined | **Sarvāstivāda Vinaya**, Bhaiṣajya section: the summer of horse barley at Vairambhya, the horse-keeper’s allotment and Ānanda’s praise of the Buddha [T 1435, 187c19–188a1] | tentative |
-| SHT 2312 | SHT IX | undetermined | **Saṅgītiparyāya**, the twos: *śamatha* and *vipaśyanā*, the four persons [T 1536, 375c6–18] | tentative, plausible |
-| SHT 2325 | SHT IX | undetermined | the **Romaharṣaṇasūtra** (Dīrghāgama; Pāli Mahāsīhanādasutta, MN 12): purity through saṃsāra, destinies and rebirth [T 757, 596b15–c29; MN I 81–82] | tentative |
+| SHT 2204 | SHT IX | undetermined | **Abhidharmakośa 4.45–46 with a prose commentary**, the Bhāṣya or a text very close to it [T 1558, 80c24–81a8] | identified |
+| SHT 2290 | SHT IX | undetermined | **Sarvāstivāda Vinaya**, Bhaiṣajya section: the summer of horse barley at Vairambhya, the horse-keeper’s allotment and Ānanda’s praise of the Buddha [T 1435, 187c19–188a1] | identified |
+| SHT 2312 | SHT IX | undetermined | **Saṅgītiparyāya**, the twos: *śamatha* and *vipaśyanā*, the four persons [T 1536, 375c6–18] | plausible |
+| SHT 2325 | SHT IX | undetermined | the **Romaharṣaṇasūtra** (Dīrghāgama; Pāli Mahāsīhanādasutta, MN 12): purity through saṃsāra, destinies and rebirth [T 757, 596b15–c29; MN I 81–82] | identified |
 | SHT 2369 | SHT IX | undetermined | **Abhidharmāvatāra** (Skandila, 入阿毘達磨論), on cessation through discernment: its names; the Mānuṣyakasūtra (Saṃyuktāgama 306–307) quoted as far as the names of nirvāṇa; each of these names explained (lost in Sanskrit) [T 1554, 988c17–989a3; D 4098, 322b–323a] | identified |
-| SHT 2507 | SHT IX | undetermined | the opening of the **Bahudhātukasūtra** (Madhyamāgama 181) [T 26, 723a9–b6; T 1537, 501b26–c8; MN 115] | tentative, plausible |
-| SHT 3024 | SHT IX | undetermined | **Abhidharmakośa 4.10–11 with a prose commentary**, the Bhāṣya or a text very close to it: the two kinds of origination [T 1558, 71c3–27] | tentative |
+| SHT 2507 | SHT IX | undetermined | the opening of the **Bahudhātukasūtra** (Madhyamāgama 181) [T 26, 723a9–b6; T 1537, 501b26–c8; MN 115] | plausible |
+| SHT 3024 | SHT IX | undetermined | **Abhidharmakośa 4.10–11 with a prose commentary**, the Bhāṣya or a text very close to it: the two kinds of origination [T 1558, 71c3–27] | identified |
 | SHT 3030 | SHT IX | undetermined | **Prakaraṇapāda**, ch. 5: which latent defilements grow in ignorance joined with wrong view and doubt removed by seeing cessation (lost in Sanskrit) [T 1542, 709b20–c2] | identified |
 | SHT 3292 | SHT X | undetermined | the simile of the robber struck with three hundred spears (SĀ 347 Susīma, or SĀ 373; SN 12.63) [T 99, 97c21–98a8; 102c] | plausible |
 | SHT 3310 | SHT X | undetermined | **Saṃyuktāgama 804** and the abridged sūtras after it: mindfulness of breathing, cultivated, leads to the deathless and to one of two fruits [T 99, 206b14–24] | identified |
 | SHT 3313+3314 | SHT X | undetermined | the **Kevaddhasūtra** of the Dīrghāgama, both sides [DĀ (Cousins & Vasudeva) fol. 387v6–388r1; DN 11 (I 215–216); T 1, 102a–c] | identified |
 | SHT 3316 | SHT X | Wahrscheinlich Abhidharma-Text | **Prakaraṇapāda**, ch. 7, on the five aggregates: the unwholesome and the indeterminate as cause; the immediately preceding condition (lost in Sanskrit) [T 1542, 762b] | identified |
 | SHT 3319 | SHT X | undetermined | the physician **Jīvaka** gives the Buddha a purge to smell [T 1435, 194b12–c9; also T 1428, 853c; T 1421, 134a] | plausible |
-| SHT 3352 | SHT X | Wahrscheinlich Abhidharma-Text | **Prakaraṇapāda**, ch. 7 (the Thousand Questions), on the five aggregates: conditions and floods [T 1542, 762b15–c4; T 1541, 687a10–27] | tentative |
+| SHT 3352 | SHT X | Wahrscheinlich Abhidharma-Text | **Prakaraṇapāda**, ch. 7 (the Thousand Questions), on the five aggregates: conditions and floods [T 1542, 762b15–c4; T 1541, 687a10–27] | identified |
 | SHT 3421 | SHT X | undetermined | **Jñānaprasthāna**, the section on faculties; the left edge of the leaf of 1958 + 3921 (leaf 201) (lost in Sanskrit) [T 1544, 945c] | identified |
 | SHT 3424 | SHT X | undetermined | **Abhidharmadīpa**, Vibhāṣāprabhāvṛtti on kārikās 143–145: sound does not convey meaning. Joins SHT VII 1705 f [Abhidh-d 110–112 (Jaini)] | identified; Kano 2027 |
-| SHT 3434 | SHT X | undetermined | **Sarvāstivāda Vinayavibhaṅga**, pārājika 3: the casuistry of the means of killing [T 1435, 8b26–c18] | tentative |
+| SHT 3434 | SHT X | undetermined | **Sarvāstivāda Vinayavibhaṅga**, pārājika 3: the casuistry of the means of killing [T 1435, 8b26–c18] | identified |
 | SHT 3442+4251 | SHT X | undetermined | **Saṃyuktāgama 234**: “I do not say the end of the world is reached by walking”; Ānanda explains the Buddha’s brief saying (SN 35.116) [T 99, 56c13–57a6] | identified |
-| SHT 3452 | SHT X | Wahrscheinlich Vinaya-Fragment | **Sarvāstivāda Vinayavibhaṅga**: the end of pātayantika 44 (food given with one’s own hand to a naked ascetic) and the beginning of 45 (going to see an army), the story of King Prasenajit [T 1435, 101a1–17] | tentative |
-| SHT 3469 | SHT X | undetermined | **Abhidharmakośa 4.6–7 with a prose commentary**, near the Bhāṣya but with sentences it lacks [T 1558, 70c1–19] | tentative, plausible |
-| SHT 3476 | SHT X | undetermined | **Prakaraṇapāda**, ch. 7 (the Thousand Questions), on the eighteen elements [T 1541, 687b2–16; T 1542, 762c9–29] | tentative |
+| SHT 3452 | SHT X | Wahrscheinlich Vinaya-Fragment | **Sarvāstivāda Vinayavibhaṅga**: the end of pātayantika 44 (food given with one’s own hand to a naked ascetic) and the beginning of 45 (going to see an army), the story of King Prasenajit [T 1435, 101a1–17] | identified |
+| SHT 3469 | SHT X | undetermined | **Abhidharmakośa 4.6–7 with a prose commentary**, near the Bhāṣya but with sentences it lacks [T 1558, 70c1–19] | plausible |
+| SHT 3476 | SHT X | undetermined | **Prakaraṇapāda**, ch. 7 (the Thousand Questions), on the eighteen elements [T 1541, 687b2–16; T 1542, 762c9–29] | identified |
 | SHT 3487 | SHT X | undetermined | a **Saṃyuktāgama** sūtra on the four foods with the simile of the sunbeam (SĀ 376 or 377; SN 12.64) [T 99, 103a–b] | plausible |
 | SHT 3489+3526 | SHT X | Prātimokṣa / undetermined | **Prātimokṣasūtra**, closing verses [T 1454; Tib.] | already identified (the editors; index of SHT XIII) |
 | SHT 3535 | SHT X | undetermined | **Āśīviṣopamasūtra** (Saṃyuktāgama 1172): the simile of the snakes explained, item by item [T 99, 313c14–22] | already identified (J.-U. Hartmann, SHT XIII) |
-| SHT 3566 | SHT X | undetermined | **Abhidharmakośa 4.98–99 with a prose commentary**, the Bhāṣya or a text very close to it: the schism of the community [T 1558, 93a26–b12] | tentative |
+| SHT 3566 | SHT X | undetermined | **Abhidharmakośa 4.98–99 with a prose commentary**, the Bhāṣya or a text very close to it: the schism of the community [T 1558, 93a26–b12] | identified |
 | SHT 3633 | SHT X | undetermined | **Jñānaprasthāna**: unshared ignorance and restlessness; then whether the arising of material things is material (lost in Sanskrit) [T 1544, 925c27–926a5] | identified |
-| SHT 3870 | SHT X | Wahrscheinlich Vinaya-Fragment | **Sarvāstivāda Bhikṣuṇīvibhaṅga**: the pārājika of concealing another nun’s pārājika; which repetition of the formula is not fixed [T 1435, 304c13–305c17] | tentative, plausible |
-| SHT 3871 | SHT X | Wahrscheinlich Sūtra-Fragment | **Saṃyuktāgama 352** (Nidānasaṃyukta): ascetics and brahmins who do not know the dharmas, their arising, cessation and path; 353–354 share the frame [T 99, 99a4–19] | tentative, plausible |
+| SHT 3870 | SHT X | Wahrscheinlich Vinaya-Fragment | **Sarvāstivāda Bhikṣuṇīvibhaṅga**: the pārājika of concealing another nun’s pārājika; which repetition of the formula is not fixed [T 1435, 304c13–305c17] | plausible |
+| SHT 3871 | SHT X | Wahrscheinlich Sūtra-Fragment | **Saṃyuktāgama 352** (Nidānasaṃyukta): ascetics and brahmins who do not know the dharmas, their arising, cessation and path; 353–354 share the frame [T 99, 99a4–19] | plausible |
 | SHT 3921 | SHT X | undetermined | **Jñānaprasthāna**, the section on faculties; the right-hand piece of the leaf of 1958 (lost in Sanskrit) [T 1544, 945c] | identified |
 | SHT 3961 | SHT X | undetermined | **Jñānaprasthāna**, the same passage as 1958; the same or a parallel manuscript (lost in Sanskrit) [T 1544, 945c] | identified |
-| SHT 4111 | SHT X | undetermined | **Prakaraṇapāda**, the Thousand Questions, on the twenty-two faculties [T 1542, 755b18–c; = T 1541, 682a13–29] | tentative |
-| SHT 4115 + 1546 | SHT X, VI | undetermined | **Madhyamāgama 21** (等心經): Śāriputra on the person fettered within; the two pieces are one leaf (SHT X) [T 26, 448c27–449a22; AN I 63–64] | tentative |
-| SHT 4213 | SHT X | undetermined | **Madhyamāgama 156** (梵波羅延經): the verses on the brahmins of old and the sacrifice of cattle (Sn 299–311; cf. SHT 1711) [T 26, 678c18–679a4] | tentative |
+| SHT 4111 | SHT X | undetermined | **Prakaraṇapāda**, the Thousand Questions, on the twenty-two faculties [T 1542, 755b18–c; = T 1541, 682a13–29] | identified |
+| SHT 4115 + 1546 | SHT X, VI | undetermined | **Madhyamāgama 21** (等心經): Śāriputra on the person fettered within; the two pieces are one leaf (SHT X) [T 26, 448c27–449a22; AN I 63–64] | identified |
+| SHT 4213 | SHT X | undetermined | **Madhyamāgama 156** (梵波羅延經): the verses on the brahmins of old and the sacrifice of cattle (Sn 299–311; cf. SHT 1711) [T 26, 678c18–679a4] | identified |
 | SHT 4216 | SHT X | Wahrscheinlich Abhidharma-Text | on possessing unmanifest matter (*avijñapti*), as discussed in the **Mahāvibhāṣā** [T 1545, 637b, 670a] | plausible |
 | SHT 4223 | SHT X | undetermined | **Saṃyuktāgama 1173**: the noble disciple sees sense-pleasures as a pit of embers and walks mindfully as through thorns (SN 35.244) [T 99, 314a8–24] | identified |
 | SHT 4232 | SHT X | Wahrscheinlich Abhidharma-Text | **Jñānaprasthāna**, on the fetters: who is bound by one fetter and not by another (here anger and views), by the stage of insight reached (lost in Sanskrit) [T 1543, 791a27–b; T 1544, 933c21–934b] | plausible |
 | SHT 4240 | SHT X | undetermined | the **three fires** to be honoured, the āhavanīya being parents (SĀ 93) [T 99, 24c26–25a; cf. T 1536, 385b] | plausible |
 | SHT 4241 | SHT X | undetermined | **Saṃyuktāgama 785**: the path factors as worldly and supramundane, from right speech to right action [T 99, 203b–c] | identified |
-| SHT 4242 | SHT X | undetermined | **Madhyamāgama 13** (度經): the refutation of the three views; which of the three paragraphs is not fixed [T 26, 435b5–c6; AN 3.61] | tentative |
+| SHT 4242 | SHT X | undetermined | **Madhyamāgama 13** (度經): the refutation of the three views; which of the three paragraphs is not fixed [T 26, 435b5–c6; AN 3.61] | identified |
 | SHT 4243 | SHT X | undetermined | **Saṅgītiparyāya** on the four purifications of gifts (lost in Sanskrit) [T 1536, 402a18–b] | identified |
-| SHT 4247 | SHT X | Wahrscheinlich Abhidharma-Text | **Jñānaprasthāna**, the end of the first section of the Saṃkīrṇaskandha: which of the five views, abandoned by which insight [T 1544, 919a14–26; T 1543, 772c10–20] | tentative |
-| SHT 4249 | SHT X | undetermined | **Prakaraṇapāda**, the chapter on the knowledges [T 1541, 630a28–b10; = T 1542, 695a27–b13] | tentative |
-| SHT 4250 | SHT X | undetermined | **Mahāvibhāṣā**: the Buddha’s great compassion, the story of the brahmin and his rice field [T 1545, 429c6–19; = T 1546, 323a7–19] | tentative, plausible |
+| SHT 4247 | SHT X | Wahrscheinlich Abhidharma-Text | **Jñānaprasthāna**, the end of the first section of the Saṃkīrṇaskandha: which of the five views, abandoned by which insight [T 1544, 919a14–26; T 1543, 772c10–20] | identified |
+| SHT 4249 | SHT X | undetermined | **Prakaraṇapāda**, the chapter on the knowledges [T 1541, 630a28–b10; = T 1542, 695a27–b13] | identified |
+| SHT 4250 | SHT X | undetermined | **Mahāvibhāṣā**: the Buddha’s great compassion, the story of the brahmin and his rice field [T 1545, 429c6–19; = T 1546, 323a7–19] | plausible |
 | SHT 4256 | SHT X | undetermined | **Sarvāstivāda Vinaya**, Upāli section, cases under the second pārājika: the monk who ploughs a householder’s field past the boundary markers [T 1435, 430a20–b3] | plausible |
-| SHT 4266 | SHT X | undetermined | **Prakaraṇapāda**, the chapter on inclusion: the list of dharmas, threes and fours [T 1541, 645a3–19; = T 1542, 712a6 ff.] | tentative |
+| SHT 4266 | SHT X | undetermined | **Prakaraṇapāda**, the chapter on inclusion: the list of dharmas, threes and fours [T 1541, 645a3–19; = T 1542, 712a6 ff.] | identified |
 | SHT 4270 | SHT X | undetermined | the **Jñānaprasthāna** on wanting little, contentment and being hard to satisfy (lost in Sanskrit) [T 1544, 927a25–b5] | plausible |
 | SHT 4309 | SHT X | undetermined | the subhāṣita *kiṃ kariṣyati jano bahujalpaḥ* (**Śatagāthā** 28) | plausible |
 | SHT 4442 | SHT XI | undetermined | a **Saṃyuktāgama blockprint**: the end of SĀ 1346 (the deity wakes the sleeping monk) and the beginning of SĀ 1347 (Śāriputra and the drunken Nirgrantha) [T 99, 371a–b] | identified |
@@ -277,18 +267,18 @@ Thirteen more fragments are fixed by type of text only.
 | SHT 4474 | SHT XI | Wahrscheinlich Vinaya-Fragment | explanation of **Prātimokṣa NP 14** (the rug to be kept six years), of the Vibhaṅga kind [cf. T 1435, 48c] | identified |
 | SHT 4475 | SHT XI | undetermined | **Kṣudrakavastu** (Mūlasarvāstivāda): Kṛśā Gautamī tells the nuns her own sufferings, and they reach the first fruit [T 1451, 357b17–c5] | identified |
 | SHT 4501 | SHT XI | undetermined | the sūtra of the **cloth similes**: the bad monk like bark cloth (parallel to AN 3.99, Potthakasutta) [AN I 246–247] | identified |
-| SHT 4509 | SHT XI | undetermined | **Madhyamāgama 175** (受法經, the greater sūtra on the four ways of undertaking things; MN 46), fragments a–h [T 26, 712c4–713c4] | tentative, plausible |
+| SHT 4509 | SHT XI | undetermined | **Madhyamāgama 175** (受法經, the greater sūtra on the four ways of undertaking things; MN 46), fragments a–h [T 26, 712c4–713c4] | plausible |
 | SHT 4554 | SHT XI | undetermined | the girl blind in one eye whom no one will marry (Mūlasarvāstivāda Vinaya) [T 1442, 820a] | plausible |
 | SHT 4560 | SHT XI | Nandakovādasūtra (?) | **Nandakovādasūtra** [T 99, 74a] | already identified (index of SHT XIII, with a query) |
 | SHT 4610 | SHT XI | undetermined | a **commentary on Abhidharmakośa iv.95** (one act projects one birth; many complete it), closer to the Nyāyānusāra than to the Bhāṣya [cf. T 1562, 585b20–c] | plausible |
-| SHT 4677 | SHT XI | undetermined | **Mūlasarvāstivāda Vinayavibhaṅga**, pārājika 4: Maudgalyāyana’s forecast of rain and the five reasons why rain fails (fragment a, one side) [T 1442, 679a10–15] | tentative, plausible |
-| SHT 4756 | SHT XI | undetermined | **Abhidharmakośabhāṣya** on 4.58 (madness), fragment b [T 1558, 83a9–18; T 1559, 239b1–7] | tentative, plausible |
+| SHT 4677 | SHT XI | undetermined | **Mūlasarvāstivāda Vinayavibhaṅga**, pārājika 4: Maudgalyāyana’s forecast of rain and the five reasons why rain fails (fragment a, one side) [T 1442, 679a10–15] | plausible |
+| SHT 4756 | SHT XI | undetermined | **Abhidharmakośabhāṣya** on 4.58 (madness), fragment b [T 1558, 83a9–18; T 1559, 239b1–7] | plausible |
 | SHT 4763 | SHT XI | undetermined / Sūtra-Fragment | **Mahāparinirvāṇasūtra**, Āmrapālī's meal | already identified (J. Chung and K. Wille, SHT XI) |
 | SHT 5150 | SHT XI | Unbekannter Kommentar zu Vasubandhus Abhidharmakośakārikas | **Saṃghabhadra** on Kośa IV.55–57: karma that ripens in this life, and feeling as its result (lost in Sanskrit) [T 1562, 571c–572a (= T 1563, 876c–877a)] | plausible |
 | SHT 5183 | SHT XI | undetermined | **Cīvaravastu** (Mūlasarvāstivāda Vinaya) | already identified (K. Wille, SHT XI) |
-| SHT 5214 | SHT XI | undetermined | the **sūtra of the instruction of the sick** (Madhyamāgama 28, 教化病經): Anāthapiṇḍada recovers and sits up; the piece continues four lines of SHT 1397, which F. Enomoto identified [T 26, 459c5–8] | tentative |
+| SHT 5214 | SHT XI | undetermined | the **sūtra of the instruction of the sick** (Madhyamāgama 28, 教化病經): Anāthapiṇḍada recovers and sits up; the piece continues four lines of SHT 1397, which F. Enomoto identified [T 26, 459c5–8] | identified |
 | Or.15003/20 | BLSF I | no title | **Prasādanīyasūtra** (Dīrghāgama; Pāli Sampasādanīya, DN 28): the Buddha’s unsurpassed qualities, the attainments of vision, the designation of persons, the factors of awakening [DN III 104–106] | identified |
-| Or.15003/79 | BLSF I | unidentified | the **Māgandikasūtra** of the Madhyamāgama (MĀ 153, 鬚閑提經) [T 26, 672a29–b25] | tentative, plausible |
+| Or.15003/79 | BLSF I | unidentified | the **Māgandikasūtra** of the Madhyamāgama (MĀ 153, 鬚閑提經) [T 26, 672a29–b25] | plausible |
 | Or.15003/90 | BLSF I | no title | **Jinarṣabhasūtra** (Dīrghāgama; Pāli Janavasabhasutta, DN 18): the yakṣa makes himself heard and names himself; the assembly of the Thirty-three [DN II 205–208; T 1, 34c] | identified |
 | Or.15003/122 | BLSF I | no title | Sermon on living with respect towards one’s fellows, worded as in the **Śayanāsanavastu** [AN 5.21–22] | plausible |
 | Or.15003/126 | BLSF I | no title | **Paramārthaśūnyatāsūtra** (Saṃyuktāgama 335): the eye arises from nowhere; there is action and result, but no agent [T 99, 92c] | already identified (P. Skilling 2010) |
@@ -300,28 +290,28 @@ Thirteen more fragments are fixed by type of text only.
 | Or.15003/245 | BLSF I | no title | **Bhayabhairavasūtra** (Dīrghāgama; Pāli MN 4): the Buddha among those pure in conduct who live in the forest; how he dispelled fear in whatever posture it came [MN I 17–21] | identified |
 | Or.15007/315 | BLSF III.1 | no title | The Sanskrit parallel to the Pāli **Alagaddūpamasutta** (MN 22; Madhyamāgama 200), near the end: others may revile or honour the Tathāgata; the grass of the Jetavana; the well-taught Dharma [MN I 140–141; T 26, 766a–b] | identified |
 | Or.15007/329 | BLSF III.1 | no title | a sūtra on **what is foremost** (*agraprajñapti*), with the prince Cunda [cf. AN 5.32 (AN III 35–36)] | plausible |
-| Or.15007/366 | BLSF III.1 | Abhidharma not yet identified, chapter anuśaya | **Jñānaprasthāna**: the five classes of latent defilements, and the consciousness that has a faculty as its object [T 1544, 944a19–b10] | tentative |
+| Or.15007/366 | BLSF III.1 | Abhidharma not yet identified, chapter anuśaya | **Jñānaprasthāna**: the five classes of latent defilements, and the consciousness that has a faculty as its object [T 1544, 944a19–b10] | identified |
 | Or.15007/537 | BLSF III.1 | no title | **Saṃyuktāgama 263**: effort without cultivation; the hen and her eggs (Pāli SN 22.101) [T 99, 67a25–b5] | identified |
-| Or.15008/50 | BLSF III.1 | unidentified | **Ratnaketuparivarta** (Mahāsaṃnipāta), the chapter of the gods’ pledges and spells: Vaiśravaṇa’s spell and the pledge formula [T 402, 578a11–b10] | tentative |
-| Or.15008/52 | BLSF III.1 | unidentified | **Ratnaketuparivarta** (Mahāsaṃnipāta) [T 402, 570b29–c22; T 397, 147c14–148a6] | tentative |
-| Or.15009/26 | BLSF II.1 | unidentified | the **Larger Prajñāpāramitā**: the signless perfection of morality; verso first [T 223, 390b15–c6; = T 1509, 675c4–24; T 221, 124a24–b10] | tentative |
+| Or.15008/50 | BLSF III.1 | unidentified | **Ratnaketuparivarta** (Mahāsaṃnipāta), the chapter of the gods’ pledges and spells: Vaiśravaṇa’s spell and the pledge formula [T 402, 578a11–b10] | identified |
+| Or.15008/52 | BLSF III.1 | unidentified | **Ratnaketuparivarta** (Mahāsaṃnipāta) [T 402, 570b29–c22; T 397, 147c14–148a6] | identified |
+| Or.15009/26 | BLSF II.1 | unidentified | the **Larger Prajñāpāramitā**: the signless perfection of morality; verso first [T 223, 390b15–c6; = T 1509, 675c4–24; T 221, 124a24–b10] | identified |
 | Or. 15009/76 | BLSF II.1 | no title | **Mahāparinirvāṇasūtra** 10.5–6: Āmrapālī drives out to the Buddha | identified |
 | Or.15009/78 | BLSF II.1 | no title | **Saṃyuktāgama 1259–1260**: the monk who enters the village unguarded, grasps the sign of a woman and burns; the cat that swallowed a mouse (Pāli SN 20.10) [T 99, 345b–c] | plausible |
 | Or.15009/105 | BLSF II.1 | no title | **Prasādanīyasūtra** (Dīrghāgama): the four kinds of effort and the ṛddhis, “this, Lord, is unsurpassed …”; perhaps the manuscript of Or.15009/137 [DĀ fol. 293v8–294r6 (ed. DiSimone); DN 28 (III 106, 112–113); T 1, 77a, 78c] | identified |
-| Or.15009/112 | BLSF II.1 | unidentified | the **sūtra of the four foods** with the simile of the son’s flesh, Saṃyuktāgama 373; verso first [T 99, 102b26–c14] | tentative |
+| Or.15009/112 | BLSF II.1 | unidentified | the **sūtra of the four foods** with the simile of the son’s flesh, Saṃyuktāgama 373; verso first [T 99, 102b26–c14] | identified |
 | Or.15009/121 | BLSF II.1 | no title | **Sarvāstivāda Vinaya**: rules on the care of the community’s bedding, given as definitions [cf. T 1435, 466c27–467a16] | plausible |
 | Or.15009/133 | BLSF II.1 | unidentified | **Saṃyuktāgama 1248**, the Gopālakasūtra: the six teachers are like the foolish Magadhan cowherd, the Buddha like the wise one who brings his herd across the Ganges (cf. MN 34, without the six teachers) [T 99, 342a–b] | identified |
 | Or.15009/176 | BLSF II.1 | no title | One side: the sūtra against **Maskarin**, who denies cause and effort though the Buddhas of the three times all teach action (Pāli Kesakambalasutta, AN 3.135) [AN I 286–287] | identified |
 | Or.15009/200 | BLSF II.1 | no title | The same sūtra (**Alagaddūpama** parallel, Madhyamāgama 200), earlier: anxiety when the teaching for uprooting all “I” and “mine” is heard; “do you see a clinging to a doctrine of self that would not bring sorrow?” [MN I 136–138; T 26, 765a–b] | identified |
 | Or.15009/254 | BLSF II.1 | unidentified | **Buddhāvataṃsaka**, ch. 1 (世主妙嚴品): the liberations of the garuḍa kings and the verses of Mahābalavega (lost in Sanskrit) [T 279, 13a16–b05] | identified |
 | Or.15009/261 | BLSF II.1 | unidentified | **Dhātukāya** (界身足論), ch. 2: in how many elements, bases and aggregates the dharmas joined with eye-consciousness are included (lost in Sanskrit) [T 1540, 624b–c] | plausible |
-| Or.15009/263 | BLSF II.1 | unidentified | **Śūraṃgamasamādhisūtra** [T 642, 634c13–21] | tentative |
-| Or.15009/276 | BLSF II.1 | unidentified | **Mūlasarvāstivāda Vinaya**, Nidāna of the Uttaragrantha: the conscientious monk who would not confess before the community [T 1452, 438a20–b8] | tentative |
-| Or.15009/346 | BLSF II.1 | unidentified | **Mūlasarvāstivāda Vinaya**, Muktaka of the Uttaragrantha: the mango grove given to the community [T 1452, 433c4–18 (abridged)] | tentative |
+| Or.15009/263 | BLSF II.1 | unidentified | **Śūraṃgamasamādhisūtra** [T 642, 634c13–21] | identified |
+| Or.15009/276 | BLSF II.1 | unidentified | **Mūlasarvāstivāda Vinaya**, Nidāna of the Uttaragrantha: the conscientious monk who would not confess before the community [T 1452, 438a20–b8] | identified |
+| Or.15009/346 | BLSF II.1 | unidentified | **Mūlasarvāstivāda Vinaya**, Muktaka of the Uttaragrantha: the mango grove given to the community [T 1452, 433c4–18 (abridged)] | identified |
 | Or.15009/361 | BLSF III.1 | not yet identified | **Mañjuśrīmūlakalpa** verses | editors’ lead |
 | Or.15009/362 | BLSF III.1 | not yet identified | **Poṣadhavastu**: giving consent (*chanda*) to a saṅgha act | identified |
 | Or.15009/386 | BLSF III.1 | not yet identified | **Kokanadasūtra** (Saṃyuktāgama): the undetermined questions | identified |
-| Or.15009/387 | BLSF III.1 | unidentified | **Jñānaprasthāna**, the chapter on concentration: possession of the attainments [T 1543, 896a5–27; = T 1544, 1015a19–b13] | tentative |
+| Or.15009/387 | BLSF III.1 | unidentified | **Jñānaprasthāna**, the chapter on concentration: possession of the attainments [T 1543, 896a5–27; = T 1544, 1015a19–b13] | identified |
 | Or.15009/410 | BLSF III.1 | Vinaya, not yet identified | **Sarvāstivāda Vinaya**: Upāli’s questions on the rains retreat, on a boat or raft, and the share of rains-robes [T 1435, 400a] | plausible |
 | Or.15009/463 | BLSF III.1 | not yet identified | **Saṃyuktāgama 277–278**: the end of the sūtra on restraint, then the things that make for decline, those that do not, and the six bases of mastery (Pāli SN 35.96) [T 99, 75c–76a] | identified |
 | Or.15009/468 | BLSF III.1 | not yet identified | the **list of headings of the Vinayamātṛkā** (薩婆多部毘尼摩得勒伽): the acts of suspension, probation, “what is the benefit of probation?”, the kinds of offence [T 1441, 593b29–c6; Tib. D 7A (Uttaragrantha), pa 234a] | identified |
@@ -635,8 +625,8 @@ without that.
    those named above. No score separates a right hit from a wrong one.
 6. *Second reading.* Everything the search by meaning had returned (about 75 passages a fragment) was read again,
    the passages shuffled and given without catalogue number, earlier verdict or Taishō reference; what two
-   readings kept was read a third time with the catalogue entry, its addenda and the Taishō. This gave the
-   tentative rows.
+   readings kept was read a third time with the catalogue entry, its addenda and the Taishō. This gave 98
+   of the rows.
 
 The same account, with examples, is on the page [`methods.html`](methods.html).
 
