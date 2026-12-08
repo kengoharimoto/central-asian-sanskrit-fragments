@@ -53,7 +53,7 @@ Fourteen more fragments are fixed by type of text only.
 | SHT 844 | SHT III | Schutzzauber | the second spell of the leaf is **Avalokiteśvara’s dhāraṇī against poison** of the 請觀世音菩薩消伏毒害陀羅尼呪經, with its homage formula; written here as an amulet for a named person [T 1043, 35a24–b8; quoted in 請觀世音菩薩消伏毒害陀羅尼三昧儀 T 1949, 971b3–13] | identified |
 | SHT 860 | SHT III | Sūtra-Fragment | **Ugradattaparipṛcchā** (or Ratnarāśisūtra), on living in the forest: the passage the Śikṣāsamuccaya quotes [郁迦羅越問菩薩行經 T 323 (favours the Ugradatta)] | already identified (index of SHT XIII) |
 | SHT 867 | SHT III | Sūtra-Fragment | **Sarvāstivāda Vinaya**, Upāli’s questions, section of fives: the five “non-dharmas” at the time of the counterfeit Dharma, taught to Nandi(ka) [十誦律 T 1435, 358c16–27] | identified |
-| SHT 889 | SHT III | undetermined | Śrāvakabhūmi-type lists for the ordinary yogācāra and the learner [T 1579] | plausible |
+| SHT 889 | SHT III | undetermined | **Saṅgharakṣa’s Yogācārabhūmi**, chapter 1: what is not yoga, what is yoga, and the three kinds of yogācāra (lost in Sanskrit) [T 607, 231a12–b13; T 606, 182b05–c11] | identified (K. Nakayama, personal communication) |
 | SHT 928 | SHT III | Sūtra-Fragment | **Buddhacarita 11.20–29**, the reply to Bimbisāra on desire [Tib. D 4156] | identified |
 | SHT 950 | SHT III | Sūtra-Fragment | **Gaṇḍavyūha**, Nidānaparivarta: the verses of the bodhisattvas who have come from the ten directions [ed. Vaidya pp. 18–19, vv. 13–26] | identified |
 | SHT 955 | SHT III | Sūtra-Fragment | the **Ugrasūtra** of the Madhyamāgama (MĀ 38, 郁伽長者經) [中阿含經 T 26, 480a3–25] | identified |
