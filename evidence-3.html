@@ -70,7 +70,11 @@ nav.top{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
 .toc{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:13.5px}
 .toc a{font-family:var(--mono)}
 .fig{margin:4px 0 0;font-size:13px;color:var(--muted)}
- .pali{margin-top:14px} .pali h4{margin:0 0 4px} .pali .lib{font-size:15px}</style></head><body>
+ .cmp{display:grid;grid-template-columns:auto minmax(0,5fr) minmax(0,7fr);gap:0 14px;align-items:baseline}
+.cmp>div{padding:5px 0;border-top:1px solid var(--rule);min-width:0}
+.cmp .sec{grid-column:1/-1;border-top:0;padding-top:14px;font:600 11.5px var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.cmp .ln{font:12.5px var(--mono);color:var(--muted);white-space:nowrap}
+@media (max-width:760px){.cmp{grid-template-columns:auto minmax(0,1fr)} .cmp .par{grid-column:2;border-top:0;padding-top:0} .cmp .par.empty{display:none}} .pali{margin-top:14px} .pali h4{margin:0 0 4px} .pali .lib{font-size:15px}</style></head><body>
 <main>
 <nav class="top"><a href="index.html">← Findings</a> <a href="methods.html">Methods</a> <a href="evidence-1.html">Undetermined fragments</a> <a href="evidence-2.html">Genre-labelled fragments</a> <b>Other hits</b> <a href="evidence-4.html">SHT VIII and XI</a> <a href="evidence-5.html">British Library</a> <a href="evidence-6.html">Through Chinese</a> <a href="evidence-7.html">St Petersburg</a> <a href="evidence-8.html">Read against a text</a> <a href="evidence-9.html">Second reading</a></nav>
 <header><div class="eyebrow">Central Asian Sanskrit fragments · evidence</div><h1>Other Hits</h1><p>The fragments in “The rest of the hits” on the findings page: parallels the editors already cite, stock formulae that fix only the genre, and fragments characterised by Dharmamitra alone.</p>

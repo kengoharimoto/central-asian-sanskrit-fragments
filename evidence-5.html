@@ -70,7 +70,11 @@ nav.top{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
 .toc{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:13.5px}
 .toc a{font-family:var(--mono)}
 .fig{margin:4px 0 0;font-size:13px;color:var(--muted)}
- .pali{margin-top:14px} .pali h4{margin:0 0 4px} .pali .lib{font-size:15px}</style></head><body>
+ .cmp{display:grid;grid-template-columns:auto minmax(0,5fr) minmax(0,7fr);gap:0 14px;align-items:baseline}
+.cmp>div{padding:5px 0;border-top:1px solid var(--rule);min-width:0}
+.cmp .sec{grid-column:1/-1;border-top:0;padding-top:14px;font:600 11.5px var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.cmp .ln{font:12.5px var(--mono);color:var(--muted);white-space:nowrap}
+@media (max-width:760px){.cmp{grid-template-columns:auto minmax(0,1fr)} .cmp .par{grid-column:2;border-top:0;padding-top:0} .cmp .par.empty{display:none}} .pali{margin-top:14px} .pali h4{margin:0 0 4px} .pali .lib{font-size:15px}</style></head><body>
 <main>
 <nav class="top"><a href="index.html">← Findings</a> <a href="methods.html">Methods</a> <a href="evidence-1.html">Undetermined fragments</a> <a href="evidence-2.html">Genre-labelled fragments</a> <a href="evidence-3.html">Other hits</a> <a href="evidence-4.html">SHT VIII and XI</a> <b>British Library</b> <a href="evidence-6.html">Through Chinese</a> <a href="evidence-7.html">St Petersburg</a> <a href="evidence-8.html">Read against a text</a> <a href="evidence-9.html">Second reading</a></nav>
 <header><div class="eyebrow">Central Asian Sanskrit fragments · evidence</div><h1>British Library Fragments</h1><p>Pieces the British Library volumes (BLSF I, II.1, III.1) print as “not yet identified”, or with no title.</p>
@@ -177,7 +181,7 @@ nav.top{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
 </article>
 <article class="ev" id="bl-or-15009-105">
   <h3><span class="sht">Or.15009/105</span> · Prasādanīyasūtra (Dīrghāgama): Śāriputra&#x27;s praise, “this, Lord, is unsurpassed …”</h3>
-  <div class="meta">BLSF II.1. The editors give no title. The words na bāhujanyaṃ na pṛthubhūtaṃ are not in DN 28 but are in the Dīrghāgama, fol. 294r (DiSimone 2016). Not in K. Wille’s list of Prasādanīyasūtra pieces (2014) nor named in DiSimone 2016; his edition (2016/2020) not checked for it. Or.15009/137, “parallel to Sampasādanīyasutta”, may be from the same manuscript. The parallels are the Sanskrit Dīrghāgama, the Pāli and the Chinese; the fragment was read against them word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F105">Images</a> (IDP).</div>
+  <div class="meta">BLSF II.1. The editors give no title. The words na bāhujanyaṃ na pṛthubhūtaṃ are not in DN 28 but are in the Dīrghāgama, fol. 294r (DiSimone 2016). Not in K. Wille’s list of Prasādanīyasūtra pieces (2014) nor named in DiSimone 2016; his edition (2016/2020) not checked for it. Or.15009/137, “parallel to Sampasādanīyasutta”, may be from the same manuscript. The parallels are the Sanskrit Dīrghāgama, the Pāli and the Chinese; the fragment was read against them word by word. Marked on both sides: the words that answer one another. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F105">Images</a> (IDP). Prasādanīyasūtra: Dīrghāgama (Gilgit/Schøyen manuscript), fol. 293v8–294r6 for this side of the fragment, ed. C. DiSimone (2016 article, BSR 33; edition in his dissertation, LMU 2016, and Perfect Awakening, 2020); the other side, on the ṛddhis, falls after it (the refrain as on fol. 295v1–2 in the transcript of Cousins &amp; Vasudeva, which lacks fol. 294). Pāli Sampasādanīya, DN 28 (III 106, 112–113); T 1, 77a, 78c (自歡喜經).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">1 /// <mark>pr̥thivyām unma</mark> .. .. [j]. .. + + + ///
 2 /// .. <mark>[ha]rdhikau mahānubhāvau • pāṇ[i]</mark> .. + ///
@@ -194,7 +198,18 @@ nav.top{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
 6 /// + + + <mark>[h]ujanyaṁ pṛthubhūtaṁ yāva</mark> .. + ///
 7 /// + .. .. <mark>me bhadanta bhagavatānu</mark> .. + + ///
 8 /// .. nā bah[u] dhā .. .. .i .. .. . + + + + ///</pre></div>
-    <div class="col"><h4>Prasādanīyasūtra: Dīrghāgama (Gilgit/Schøyen manuscript), fol. 293v8–294r6 for this side of the fragment, ed. C. DiSimone (2016 article, BSR 33; edition in his dissertation, LMU 2016, and Perfect Awakening, 2020); the other side, on the ṛddhis, falls after it (the refrain as on fol. 295v1–2 in the transcript of Cousins &amp; Vasudeva, which lacks fol. 294). Pāli Sampasādanīya, DN 28 (III 106, 112–113); T 1, 77a, 78c (自歡喜經).</h4><p class="lib"><i>pṛthivyām unma(jjana-)</i> = DN 28: paṭhaviyā pi ummujjanimujjaṃ karoti<br><i>(evaṃma)harddhikau mahānubhāvau pāṇi(nā)</i> = DN 28: evaṃmahiddhike evaṃmahānubhāve pāṇinā parimasati; 手捫日月<br><i>iyaṃ bhadanta bhagavata ṛddhi(r ity ucyate)</i> = DĀ (Cousins &amp; Vasudeva) 295v1–2: iyaṃ bhadanta bhagavata ṛddhir ity ucyate; DN 28: ayaṃ bhante iddhi<br><i>yadā me bhagavān dharmaṃ (deśayati)</i> = DĀ 293v8: yadā me bhagavāṃ dharmaṃ deśa(ya)ti yaduta prahāṇe‹ṣu›<br><i>(prahāṇ)aṃ sukhaṃ dhandhābhijñam asti</i> = DĀ 294r1: (asti prahā)ṇaṃ sukhaṃ dhaṃdhābhijñam asti prahāṇaṃ sukhaṃ kṣiprābhijña‹ṃ›; DN 28: sukhā paṭipadā dandhābhiññā; 樂滅遲得<br><i>(duḥ)khatvā(d) dhandhatvād dhīnam ākhyā(tam)</i> = DĀ 294r2, restored by DiSimone in the other order: (dhandhatvāt tadduḥkha)tvād dhīnam ākhyātaṃ; DN 28 has the fragment’s order: dukkhattā ca dandhattā ca hīnā akkhāyati; 二俱卑陋<br><i>na bāhujanyaṃ na pṛtha(bhūtaṃ)</i> = DĀ 294r1, 294r3: na bahujanyaṃ pṛthubhūtaṃ (the fragment has a second na); not in DN 28<br><i>(ba)hujanyaṃ pṛthubhūtaṃ yāva(d)</i> = DĀ 294r4: bhagavato, bhadanta, prahāṇaṃ sukhaṃ kṣiprābhijñaṃ bahujanyaṃ pṛthubhūtaṃ yāva‹d› devamanuṣyebhyaḥ<br><i>(aparam api) me bhadanta bhagavata ānu(ttaryaṃ)</i> = DĀ 294r5–6, the refrain opening the next section; DN 28: etad ānuttariyaṃ bhante<br></p></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 1, 77a22–a27</code> 智慧無餘，神通無餘，諸世間沙門、婆羅門無能與如來等者，況欲出其上？「如來說法復有上者，所謂為滅。滅者，謂苦滅遲得，<mark>二俱</mark><mark>卑陋</mark>；苦滅速得，唯苦卑陋；<mark>樂滅遲得</mark>，唯遲卑陋；樂滅速得，然不廣普，以不廣普，故名卑陋。如今如來樂滅速得，而復廣普，乃至天</p></div>
+  </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording restored) · the passage</div>
+<div class="ln">i 1</div><div class="frag">pṛthivyām unma(jjana-)</div><div class="lib par">DN 28: paṭhaviyā pi ummujjanimujjaṃ karoti</div>
+<div class="ln">i 2</div><div class="frag">(evaṃma)harddhikau mahānubhāvau pāṇi(nā)</div><div class="lib par">DN 28: evaṃmahiddhike evaṃmahānubhāve pāṇinā parimasati; 手捫日月</div>
+<div class="ln">i 5</div><div class="frag">iyaṃ bhadanta bhagavata ṛddhi(r ity ucyate)</div><div class="lib par">DĀ (Cousins &amp; Vasudeva) 295v1–2: iyaṃ bhadanta bhagavata ṛddhir ity ucyate; DN 28: ayaṃ bhante iddhi</div>
+<div class="ln">ii 2</div><div class="frag">yadā me bhagavān dharmaṃ (deśayati)</div><div class="lib par">DĀ 293v8: yadā me bhagavāṃ dharmaṃ deśa(ya)ti yaduta prahāṇe‹ṣu›</div>
+<div class="ln">ii 3</div><div class="frag">(prahāṇ)aṃ sukhaṃ dhandhābhijñam asti</div><div class="lib par">DĀ 294r1: (asti prahā)ṇaṃ sukhaṃ dhaṃdhābhijñam asti prahāṇaṃ sukhaṃ kṣiprābhijña‹ṃ›; DN 28: sukhā paṭipadā dandhābhiññā; 樂滅遲得</div>
+<div class="ln">ii 4</div><div class="frag">(duḥ)khatvā(d) dhandhatvād dhīnam ākhyā(tam)</div><div class="lib par">DĀ 294r2, restored by DiSimone in the other order: (dhandhatvāt tadduḥkha)tvād dhīnam ākhyātaṃ; DN 28 has the fragment’s order: dukkhattā ca dandhattā ca hīnā akkhāyati; 二俱卑陋</div>
+<div class="ln">ii 5</div><div class="frag">na bāhujanyaṃ na pṛtha(bhūtaṃ)</div><div class="lib par">DĀ 294r1, 294r3: na bahujanyaṃ pṛthubhūtaṃ (the fragment has a second na); not in DN 28</div>
+<div class="ln">ii 6</div><div class="frag">(ba)hujanyaṃ pṛthubhūtaṃ yāva(d)</div><div class="lib par">DĀ 294r4: bhagavato, bhadanta, prahāṇaṃ sukhaṃ kṣiprābhijñaṃ bahujanyaṃ pṛthubhūtaṃ yāva‹d› devamanuṣyebhyaḥ</div>
+<div class="ln">ii 7</div><div class="frag">(aparam api) me bhadanta bhagavata ānu(ttaryaṃ)</div><div class="lib par">DĀ 294r5–6, the refrain opening the next section; DN 28: etad ānuttariyaṃ bhante</div>
   </div>
   <div class="pali"><h4>The Pāli parallel: DN 28 (D III 112–113), the iddhis</h4><p class="lib">… -vidhāsu. dve &#x27;mā bhante iddhiyo. atthi bhante iddhi yā sāsavā sa-upadhikā <mark>&quot;no ariyā ti&quot; vuccati</mark>. atthi bhante iddhi yā anāsavā anupadhikā &quot;ariyā ti&quot; vuccati. katamā ca bhante iddhi yā sāsavā sa-upadhikā <mark>&quot;no ariyā ti&quot; vuccati</mark>? Idha bhante ekacco Samaṇo vā Brāhmaṇo vā ātappam anvāya padhānam anvāya anuyogam anvāya appamādam anvāya sammā-manasikāram anvāya tathā-rūpaṃ ceto-samādhiṃ phusati yathā-samāhite citte aneka-vihitaṃ iddhi-vidhaṃ paccanubhoti. eko pi hutvā bahudhā hoti, bahudhā pi hutvā eko hoti, āvibhāvaṃ tiro-bhāvaṃ tiro-kuḍḍaṃ tiropākāraṃ tiro-pabbataṃ asajjamān gacchati seyyathā pi ākāse, <mark>paṭhaviyā pi ummujja-nimujjaṃ</mark> karoti seyyathā pi udake, udake pi abhijjamāno gacchati seyyathā pi paṭhaviyaṃ, ākāse pi pallaṅkena kamati seyyathā pi pakkhi-sakuṇo, ime pi candima-suriye <mark>evaṃ-mahiddhike evaṃ-mahānubhāve</mark> <mark>pāṇinā parimasati</mark> parimajjati, yāva Brahma-lokā pi kāyena vasaṃ vatteti. <mark>ayaṃ bhante iddhi</mark> yā sāsavā sa-upadhikā <mark>&quot;no ariyā ti&quot; vuccati</mark>. katamā ca bhante iddhi yā anāsavā anupadhikā &quot;ariyā ti&quot; vuccati? Idh …<br>paṭikkūla-saññī tattha viharati. sace ākaṅkhati -- &quot;Paṭikkūle ca appaṭikkūle ca appaṭikkūla-saññī vihareyyan ti,&quot; appaṭikkūla-saññī tattha viharati. sace ākaṅkhati -- &quot;{Appaṭikkūle} ca paṭikkūle ca paṭikkūla-saññī vihareyyan ti,&quot; paṭikkūla-saññī tattha viharati. sace ākaṅkhati -- &quot;Paṭikkūlañ ca appaṭikkūlañ ca tad ubhayaṃ abhinivajjetvā upekhako vihareyyaṃ sato sampajāno ti,&quot; upekhako tattha viharati sato sampajāno. <mark>ayaṃ bhante iddhi</mark> anāsavā anupadhikā &quot;ariyā ti&quot; vuccati.</p></div>
   <div class="pali"><h4>The Pāli parallel: DN 28 (D III 106), the four modes of progress</h4><p class="lib">10. ‘Aparam pana bhante etad ānuttariyaṃ yathā Bhagavā dhammaṃ deseti paṭipadāsu. catasso imā bhante paṭipadā, dukkhā paṭipadā dandhābhiññā, dukkhā paṭipadā khippābhiññā, <mark>sukhā paṭipadā dandhābhiññā</mark>, sukhā paṭipadā khippābhiññā. tatra bhante yāyaṃ paṭipadā dukkhā dandhābhiññā, ayaṃ bhante paṭipadā ubhayen&#x27;; eva <mark>hīnā akkhāyati</mark> <mark>dukkhattā ca dandhattā ca</mark>. tatra bhante yāyaṃ paṭipadā dukkhā khippābhiññā, ayaṃ bhante paṭipadā dukkhattā <mark>hīnā akkhāyati</mark>. tatra bhante yāyaṃ paṭipadā sukhā dandhābhiññā, ayaṃ bhante paṭipadā dandhattā <mark>hīnā akkhāyati</mark>. tatra bhante yāyaṃ paṭipadā sukhā khippābhiññā, ayaṃ bhante paṭipadā ubhayen&#x27;; eva paṇītā akkhāyati sukhattā ca khippattā ca.<br><mark>etad ānuttariyaṃ bhante</mark> paṭipadāsu.</p></div>
@@ -277,7 +292,7 @@ c /// (<mark>b)r(a)</mark>[<mark>h]m(a)cāriṣu s[th]</mark>(<mark>av)</mark>[<
 <h2>Found by reading</h2><p>Pieces of BLSF I, II.1 and III.1 identified by reading them against the Chinese and Pāli; the matcher has no Sanskrit text for them.</p>
 <article class="ev" id="bl-or-15003-126">
   <h3><span class="sht">Or.15003/126</span> · Paramārthaśūnyatāsūtra (Saṃyuktāgama 335)</h3>
-  <div class="meta">BLSF I. Already identified (P. Skilling); found here independently. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F126">Images</a> (IDP).</div>
+  <div class="meta">BLSF I. Already identified (P. Skilling); found here independently. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked on both sides: the words that answer one another. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F126">Images</a> (IDP). Saṃyuktāgama 335 (T 99, 92c). Identified by P. Skilling (2010; so K. Wille 2014).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">1 /// .[ā]yaḥ <mark>katamaḥ [ca]kṣur u[tp](a)</mark> ///
 w /// .. [m]uktac[itt]. .. .[r]. + + + ///
@@ -287,12 +302,18 @@ x /// mi pūrvavad yāva[d y]. .u + .. ///
 y /// .. [n]. ke .. <mark>laṁ paripūrṇaṁ pari</mark> ///
 4 /// + .[ā]t* śro ..ṁ .. + + + ///
 z /// .. <mark>nāma dharmaparyāya</mark> sa ///</pre></div>
-    <div class="col"><h4>Saṃyuktāgama 335 (T 99, 92c). Identified by P. Skilling (2010; so K. Wille 2014).</h4><p class="lib"><i>cakṣur utpa(dyamānaṃ)</i> = 眼生時無有來處<br><i>kārakas tu n(opalabhyate)</i> = 有業報而無作者<br><i>nāma dharmaparyāyaḥ</i> = 第一義空經<br><i>(keva)laṃ paripūrṇaṃ pari(śuddham)</i> = 純一滿淨<br></p></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 99, 92c12–c20</code> （三三五）如是我聞：一時，佛住拘留搜調牛聚落。爾時，世尊告諸比丘：「我今當為汝等說法，初、中、後善，善義善味，<mark>純一滿淨</mark>，梵行清白，所謂<mark>第一義空經</mark>。諦聽，善思，當為汝說。「云何為第一義空經？諸比丘！<mark>眼生時無</mark><mark>有來處</mark>，滅時無有去處。如是眼不實而生，生已盡滅，<mark>有業報而無作者</mark>，此陰滅已，異陰相續，除俗數法。耳、鼻、舌、身、意亦如是說，除俗數法。俗數法者，謂此有故彼有，此</p></div>
+  </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording restored) · the passage</div>
+<div class="ln">1</div><div class="frag">cakṣur utpa(dyamānaṃ)</div><div class="lib par">眼生時無有來處</div>
+<div class="ln">3</div><div class="frag">kārakas tu n(opalabhyate)</div><div class="lib par">有業報而無作者</div>
+<div class="ln">z</div><div class="frag">nāma dharmaparyāyaḥ</div><div class="lib par">第一義空經</div>
+<div class="ln">y</div><div class="frag">(keva)laṃ paripūrṇaṃ pari(śuddham)</div><div class="lib par">純一滿淨</div>
   </div>
 </article>
 <article class="ev" id="bl-or-15003-128">
   <h3><span class="sht">Or.15003/128</span> · Saṃyuktāgama 1167–1168: the tortoise; the barley sheaf</h3>
-  <div class="meta">BLSF I. The editor gives no title. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F128">Images</a> (IDP).</div>
+  <div class="meta">BLSF I. The editor gives no title. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked on both sides: the words that answer one another. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F128">Images</a> (IDP). Saṃyuktāgama 1167–1168 (T 99, 311c–312a; SN 35.199 and 35.207).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">a /// + + + + + .. + +
 b /// + + + + .y. [t]. [ā]laṃb. +
@@ -306,14 +327,22 @@ c /// <mark>[ro]gah injitaṃ gaṇḍaḥ i</mark>
 d /// + + + <mark>(ñ)[ji]tam evaṃ manyatam</mark>*
 e /// + + + + .ī[t]i .. <mark>ṣṇā g.</mark> ..
 f /// + + + + + .ī .. +</pre></div>
-    <div class="col"><h4>Saṃyuktāgama 1167–1168 (T 99, 311c–312a; SN 35.199 and 35.207).</h4><p class="lib"><i>samādadhītātma(vitarkān)</i> = 密藏諸覺想 (the verse closing 1167; Udānavarga 26.1)<br><i>(u)panikṣiptaḥ syāt, atha ṣa(ṭ)</i> = 著四衢道頭，有六壯夫<br><i>(bha)viṣyāmīti i(ñjitam)</i> = 未來當有，是則動搖<br><i>rogaḥ, iñjitaṃ gaṇḍaḥ</i> = 動搖故病，動搖故癰<br><i>(i)ñjitam evaṃ manyatam</i> = 如動搖，如是思量<br><i>(t)ṛṣṇāg(atam)</i> = 是則為愛<br></p></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 99, 311c22–312a18</code> 不得其便。」爾時，世尊即說偈言：「龜蟲畏野干，藏六於殼內，比丘善攝心，<mark>密藏諸覺想</mark>。不依不怖彼，覆心勿言說。」佛說此經已，諸比丘聞佛所說，歡喜奉行。（一一六八）如是我聞：一時，佛住拘睒彌國瞿師羅園。爾時，世尊告諸比丘：「譬如䵃麥<mark>著四</mark><mark>衢道頭，有六壯夫</mark>執杖共打，須臾塵碎，有第七人執杖重打。諸比丘！於意云何？如䵃麥聚，六人共打，七人重打，當極碎不？」 <span class="cut">…</span> 入處之所搥打，猶復念求當來世有，如第七人重打令碎。「比丘！若言是我，是則動搖；言是我所，是則動搖。<mark>未來當有，是則動</mark><mark>搖</mark>；未來當無，是則動搖。當復有色，是則動搖；當復無色，是則動搖。當復有想，是則動搖；當復無想，是則動搖；當復非有想非無想，是則動搖。<mark>動搖故病，動搖故癰</mark>，動搖故刺，動搖故著。正觀察動搖故苦者，得不動搖心，多修習住，繫念正知。「<mark>如動搖。如是思量</mark>虛誑，有行因愛。言我，<mark>是則為愛</mark>；言我所，是則為愛。言當來有，是則為愛；言當來無，是則為愛。當有色，是則為愛；當無色，是則為</p></div>
+  </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording restored) · the passage</div>
+<div class="ln">i c</div><div class="frag">samādadhītātma(vitarkān)</div><div class="lib par">密藏諸覺想 (the verse closing 1167; Udānavarga 26.1)</div>
+<div class="ln">i d</div><div class="frag">(u)panikṣiptaḥ syāt, atha ṣa(ṭ)</div><div class="lib par">著四衢道頭，有六壯夫</div>
+<div class="ln">ii b</div><div class="frag">(bha)viṣyāmīti i(ñjitam)</div><div class="lib par">未來當有，是則動搖</div>
+<div class="ln">ii c</div><div class="frag">rogaḥ, iñjitaṃ gaṇḍaḥ</div><div class="lib par">動搖故病，動搖故癰</div>
+<div class="ln">ii d</div><div class="frag">(i)ñjitam evaṃ manyatam</div><div class="lib par">如動搖，如是思量</div>
+<div class="ln">ii e</div><div class="frag">(t)ṛṣṇāg(atam)</div><div class="lib par">是則為愛</div>
   </div>
   <div class="pali"><h4>The Pāli parallel: SN 35.199 (PTS; = 35.240; S IV 179), closing verse</h4><p class="lib"><mark>samodaham bhikkhu</mark> <mark>manovitakko</mark> ||</p></div>
   <div class="pali"><h4>The Pāli parallel: SN 35.207 (PTS; = 35.248; S IV 201–203)</h4><p class="lib">3 Seyyathāpi bhikkhave yavakalāpī <mark>catumahāpathe nikkhittā assa</mark> || <mark>atha cha purisā</mark> āgaccheyyuṃ vyābhaṅgihatthā te taṃ yavakalāpim chahi vyābhaṅgīhi haneyyuṃ || evaṃ hi sā bhikkhave yavakalāpī suhatā assa chahi vyābhaṅgīhi haññamānā || || Atha sattamo puriso āgaccheyya vyābhaṅgihattho so taṃ yavakalāpiṃ sattamāya vyābhaṅgiyā haneyya || evaṃ hi sā bhikkhave yavakalāpī suhatatarā assa sattamāya vyābhaṅgiyā haññamānā || ||<br>asmīti bhikkhave <mark>maññitam etaṃ</mark> Ayam aham asmīti <mark>maññitam etaṃ</mark> Bhavissan ti <mark>maññitam etaṃ</mark> Na bhavissan ti <mark>maññitam etaṃ</mark> || Rūpī bhavissan ti <mark>maññitam etaṃ</mark> Arūpī bhavissan ti <mark>maññitam etaṃ</mark> Saññī bhavissan ti Asaññī bhavissan ti maññitam etam Nevasaññīnāsaññī bhavissan ti <mark>maññitam etaṃ</mark> || maññitam bhikkhave rāgo maññitaṃ gaṇḍo maññitam sallaṃ || || Tasmāti ha bhikkhave amaññitamānena cetasā viharissāmāti || ||<br>9 Evañhi vo bhikkhave sikkhitabbaṃ || || Asmīti bhikkhave iñjitam etaṃ Ayam aham asmīti iñjitam etam <mark>Bhavissan ti iñjitam etaṃ</mark> Na <mark>bhavissan ti iñjitam etaṃ</mark> || Rūpī <mark>bhavissan ti iñjitam etaṃ</mark> Arūpī bhavissan ti iñjitam etam Saññī <mark>bhavissan ti iñjitam etaṃ</mark> Asaññī bhavissanti iñjitam etaṃ Nevasaññināsaññī <mark>bhavissan ti iñjitam etaṃ</mark> || iñjitam bhikkhave rāgo <mark>iñjitaṃ gaṇḍo</mark> iñjitaṃ sallaṃ</p></div>
 </article>
 <article class="ev" id="bl-or-15003-136">
   <h3><span class="sht">Or.15003/136</span> · Saṃyuktāgama 1168, the barley sheaf, further on</h3>
-  <div class="meta">BLSF I. The editor gives no title. Whether one leaf with Or.15003/128 is open. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F136">Images</a> (IDP).</div>
+  <div class="meta">BLSF I. The editor gives no title. Whether one leaf with Or.15003/128 is open. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked on both sides: the words that answer one another. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F136">Images</a> (IDP). Saṃyuktāgama 1168, further on (T 99, 312a16–b13).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">a /// ṣā <mark>devā[su]</mark> + ///
 a /// + + .. .y. [n]. + ///
@@ -325,7 +354,15 @@ d /// + <mark>[ba]d[dh](a)ṁ as[y].</mark> ///
 d /// .. tam etat* .. ///
 e /// + + .i [v]. .. ///
 e /// <mark>[s]mṛte[n](a)</mark> ..ṁ + ///</pre></div>
-    <div class="col"><h4>Saṃyuktāgama 1168, further on (T 99, 312a16–b13).</h4><p class="lib"><i>bhaviṣyām(īti)</i> = 未來當有<br><i>(as)mīti tṛṣṇā(gatam)</i> = 言我，是則為愛<br><i>smṛtena</i> = 正念正智<br><i>devāsu(ra)</i> = 阿修羅興軍與帝釋鬪<br><i>(pañca)mabandha(naiḥ)</i> = 縛以五繫<br><i>baddham asy(a)</i> = 見身被五繫縛<br></p></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 99, 312a07–b08</code> 入處之所搥打，猶復念求當來世有，如第七人重打令碎。「比丘！若言是我，是則動搖；言是我所，是則動搖。<mark>未來當有</mark>，是則動搖；未來當無，是則動搖。當復有色，是則動搖；當復無色，是則動搖。當復有想，是則動搖；當復無想，是則動搖；當復非有想非無想，是則動搖。動搖故病，動搖故癰，動搖故刺，動搖故著。正觀察動搖故苦者，得不動搖心，多修習住，繫念正知。「如動搖。如是思量虛誑，有行因愛。<mark>言我，是則為愛</mark>；言我所，是則為愛。言當來有，是則為愛；言當來無，是則為愛。當有色，是則為愛；當無色，是則為愛。當有想，是則為愛；當無想，是則為愛；當非想非非想，是則為愛。愛故為病，愛故為癰，愛故為刺。若善思觀察愛生苦者，當多住離愛心，<mark>正念正智</mark>。「諸比丘！過去世時，<mark>阿</mark><mark>修羅興軍與帝釋鬪</mark>。時，天帝釋告三十三天：『今日諸天、阿修羅苦戰，若諸天勝，阿修羅不如者，當生執阿修羅，<mark>縛以五繫</mark>，送還天宮。』阿修羅語其眾言：『今阿修羅軍與諸天戰，若阿修羅勝，諸天不如者，當生執帝 <span class="cut">…</span> 摩質多羅阿修羅王作是念：『唯阿修羅賢善聰慧，諸天雖善，我今且當還歸阿修羅宮。』作是念時，即自<mark>見身被五繫縛</mark>，諸天五欲自然化沒。「毘摩質多羅阿修羅王復作是念：『諸天賢善，智慧明徹，阿修羅雖善，我今且</p></div>
+  </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording restored) · the passage</div>
+<div class="ln">ii b</div><div class="frag">bhaviṣyām(īti)</div><div class="lib par">未來當有</div>
+<div class="ln">ii c</div><div class="frag">(as)mīti tṛṣṇā(gatam)</div><div class="lib par">言我，是則為愛</div>
+<div class="ln">ii e</div><div class="frag">smṛtena</div><div class="lib par">正念正智</div>
+<div class="ln">i a</div><div class="frag">devāsu(ra)</div><div class="lib par">阿修羅興軍與帝釋鬪</div>
+<div class="ln">ii b</div><div class="frag">(pañca)mabandha(naiḥ)</div><div class="lib par">縛以五繫</div>
+<div class="ln">ii d</div><div class="frag">baddham asy(a)</div><div class="lib par">見身被五繫縛</div>
   </div>
   <div class="pali"><h4>The Pāli parallel: SN 35.207 (S IV 201–202)</h4><p class="lib">5 Bhūtapubbam bhikkhave <mark>devāsurasaṅgāmo</mark> samupabbūḷho ahosi || || Atha kho bhikkhave Vepacitti asurindo asure āmantesi || sace mārisā devāsurasaṅgāme samupabbūḷhe asurā jineyyuṃ || devā parājineyyuṃ || yena taṃ Sakkaṃ devānam indam kaṇṭhe <mark>pañcamehi bandhanehi</mark> bandhitvā mama santike āneyyātha asurapuranti || || Sakko pi kho bhikkhave devānam indo deve Tāvatiṃse āmantesi || ||<br>sace mārisā devāsurasaṅgāme samupabbūḷhe devā jineyyuṃ asurā parājineyyuṃ || yena naṃ Vepacittim asurindaṃ kaṇṭhe <mark>pañcamehi bandhanehi</mark> bandhitvā mama santike āneyyātha Sudhammaṃ devasabhanti || ||<br>|| || Atha kho bhikkhave devā Tāvatiṃsā Vepacittim asurindaṃ kaṇṭhe <mark>pañcamehi bandhanehi</mark> bandhitvā Sakkassa devānam indassa santike ānesuṃ Sudhammaṃ devasabhaṃ || ||<br>7 Tatra sudam bhikkhave Vepacitti asurindo kaṇṭhe <mark>pañcamehi bandhanehi</mark> baddho hoti || || Yadā ca kho bhikkhave Vepacittissa asurindassa evaṃ hoti || Dhammikā kho devā adhammikā asurā idheva dānāham devapuraṃ gacchāmīti || atha kaṇṭhe <mark>pañcamehi bandhanehi</mark> muttam attānaṃ samanupassati || dibbehi ca pañcahi kāmaguṇehi samappito samaṅgībhūto paricāreti || || Yadā ca kho bhikkhave Vepacittissa asurindassa evaṃ hoti Dhammikā kho asurā adhammikā devā tattheva dānāham asurapuraṃ gamissāmīti || atha kaṇṭhe <mark>pañcamehi bandhanehi</mark> <mark>baddham attānaṃ</mark> samanupassati || dibbehi ca pañcahi kāmaguṇehi parihāyati || ||<br><mark>asmīti</mark> bhikkhave maññitam etaṃ Ayam aham <mark>asmīti</mark> maññitam etaṃ <mark>Bhavissan ti</mark> maññitam etaṃ Na <mark>bhavissan ti</mark> maññitam etaṃ || Rūpī <mark>bhavissan ti</mark> maññitam etaṃ Arūpī <mark>bhavissan ti</mark> maññitam etaṃ Saññī <mark>bhavissan ti</mark> Asaññī <mark>bhavissan ti</mark> maññitam etam Nevasaññīnāsaññī <mark>bhavissan ti</mark> maññitam etaṃ || maññitam bhikkhave rāgo maññitaṃ gaṇḍo maññitam sallaṃ || || Tasmāti ha bhikkhave amaññitamānena cetasā viharissāmāti || ||</p></div>
 </article>
@@ -401,7 +438,7 @@ e /// + <mark>vat[ā]nuttaryam ya[d].</mark> ///</pre></div>
 </article>
 <article class="ev" id="bl-or-15003-199">
   <h3><span class="sht">Or.15003/199</span> · A Saṃyuktāgama sūtra on the four foods (plausible)</h3>
-  <div class="meta">BLSF I. The editor gives no title. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F199">Images</a> (IDP).</div>
+  <div class="meta">BLSF I. The editor gives no title. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked on both sides: the words that answer one another. <a href="https://idp.bl.uk/collection/?term=Or+15003%2F199">Images</a> (IDP). A sūtra on the four foods, Saṃyuktāgama 374–378 (T 99, 102c–103c; SN 12.64). Plausible; which of the five is open.</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">a /// + .. .[u] + + + ///
 b /// <mark>[s]t[i] rāgaḥ</mark> pūrva ///
@@ -409,14 +446,20 @@ c /// <mark>[nd]ī asti rāga</mark> + ///
 a /// <mark>d[au]rmanasyo</mark> .. ///
 b /// <mark>[v]ijñānam avi</mark> .[u] ///
 c /// .[o] + + + + ///</pre></div>
-    <div class="col"><h4>A sūtra on the four foods, Saṃyuktāgama 374–378 (T 99, 102c–103c; SN 12.64). Plausible; which of the five is open.</h4><p class="lib"><i>asti rāgaḥ</i> = 有貪<br><i>(na)ndī asti rāga-</i> = 有貪有喜<br><i>(sa)daurmanasyo</i> = 有憂悲<br><i>vijñānam avi(rūḍham)</i> = 識不住不增長<br></p></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 99, 103a05–a19</code> 長故，當來有增長，當來有增長故，生、老、病、死、憂、悲、惱、苦集，如是純大苦聚集。「若於四食無貪無喜，無貪無喜故，<mark>識不住、不增長</mark>，識不住、不增長故，不入名色，不入名色故，行不增長，行不增長故，當來有不生不長，當來 <span class="cut">…</span> 眾生，令得住世攝受長養。何等為四？一者摶食，二者觸食，三意思食，四者識食。諸比丘！於此四食<mark>有貪有喜</mark>，則<mark>有憂悲</mark>、有塵垢，若於四食無貪無喜，則無憂悲，亦無塵垢。」佛說此經已，諸比丘聞佛所說，歡喜奉</p></div>
+  </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording restored) · the passage</div>
+<div class="ln">i b</div><div class="frag">asti rāgaḥ</div><div class="lib par">有貪</div>
+<div class="ln">i c</div><div class="frag">(na)ndī asti rāga-</div><div class="lib par">有貪有喜</div>
+<div class="ln">ii a</div><div class="frag">(sa)daurmanasyo</div><div class="lib par">有憂悲</div>
+<div class="ln">ii b</div><div class="frag">vijñānam avi(rūḍham)</div><div class="lib par">識不住不增長</div>
   </div>
   <div class="pali"><h4>The Pāli parallel: SN 12.64 (S II 101–102)</h4><p class="lib">4 Kabaliṃkāre ce bhikkhave āhāre <mark>atthi rāgo atthi nandi atthi taṇhā</mark> patiṭṭhitaṃ tattha viññāṇaṃ virūḷhaṃ || ||<br>yattha patiṭṭhitaṃ viññāṇaṃ virūḷhaṃ || atthi tattha nāmarūpassa avakkanti || Yattha atthi nāmarūpassa avakkanti atthi tattha saṅkhārāṇaṃ vuddhi || Yattha atthi saṅkhārānaṃ vuddhi atthi tattha āyatiṃ punabbhavābhinibbatti || Yattha atthi āyatiṃ punabbhavābhinibbatti atthi tattha āyatiṃ jātijarāmaraṇaṃ || Yattha atthi āyatiṃ jātijarāmaraṇaṃ sasokantam bhikkhave <mark>sadaraṃ saupāyāsan</mark>ti vadāmi || ||<br>7 Viññāṇe ce bhikkhave āhāre <mark>atthi rāgo atthi nandi atthi taṇhā</mark> patiṭṭhitaṃ tattha viññāṇaṃ virūḷhaṃ || || Yattha patiṭṭhitaṃ viññāṇaṃ virūḷhaṃ atthi tattha nāmarūpassa avakkanti || Yattha atthi nāmarūpassa avakkanti atthi tattha saṅkhārānaṃ vuddhi || Yattha atthi saṅkhārānaṃ vuddhi atthi tattha āyatiṃ punabbhavābhinibatti || Yattha atthi āyatiṃ punabbhavābhinibbatti atthi tattha āyatiṃ jātijarāmaraṇaṃ || Yattha atthi āyatiṃ jātijarāmaraṇaṃ sasokantaṃ <mark>sadaraṃ saupāyāsan</mark>ti vadāmi || ||<br>9 Evam eva kho bhikkhave kabaliṃkāre ce āhāre <mark>atthi rāgo atthi nandi atthi taṇhā</mark> patiṭṭhitam tattha viññāṇaṃ virūḷhaṃ || || Yattha patiṭṭhitaṃ viññāṇaṃ virūḷham atthi tattha nāmarūpassa avakkanti || Yattha atthi nāmarupassa avakkanti atthi tattha saṅkhārānam vuddhi || Yattha atthi saṅkhārānam vuddhi atthi tattha āyatiṃ punabbhavābhinibbatti || Yattha atthi āyatiṃ punabbhavābhinibbatti atthi tattha āyatiṃ jātijarāmaraṇaṃ || Yattha atthi āyatiṃ jātijarāmaraṇaṃ sasokantaṃ bhikkhave <mark>sadaraṃ saupāyāsan</mark> ti vadāmi || ||<br>12 Viññāne ce bhikkhave āhāre <mark>atthi rāgo atthi nandi atthi taṇhā</mark> patiṭṭhitaṃ tattha viññāṇaṃ virūḷhaṃ || ||<br>13 Kabaliṃkāre ce bhikkhave āhāre <mark>natthi rāgo natthi nandi</mark> natthi taṇhā appatiṭṭhitaṃ tattha <mark>viññāṇaṃ avirūḷhaṃ</mark> || || Yattha appatiṭṭhitaṃ viññāṇam {avirūḷhaṃ} natthi tattha nāmarūpassa avakkanti || Yattha natthi nāmarūpassa avakkanti natthi tattha saṅkhārānaṃ vuddhi ||</p></div>
 </article>
 <h2>Found by a search by meaning</h2><p>Pieces found by searching the Chinese canon by meaning on the local Dharmamitra stack, with an English rendering of the fragment as the query; each fragment was then read against the passage.</p>
 <article class="ev" id="bl-or-15010-179">
   <h3><span class="sht">Or.15010/179</span> · Paramārthadharmavijaya: no being is found; the seer’s vow</h3>
-  <div class="meta">BLSF II.1. The editors give no title. The editors of BLSF II.1 identified Or.15010/134 as this text; 179 has the same Hoernle number (H.143), script and five lines a side, so probably the same manuscript. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15010%2F179">Images</a> (IDP).</div>
+  <div class="meta">BLSF II.1. The editors give no title. The editors of BLSF II.1 identified Or.15010/134 as this text; 179 has the same Hoernle number (H.143), script and five lines a side, so probably the same manuscript. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked on both sides: the words that answer one another. <a href="https://idp.bl.uk/collection/?term=Or+15010%2F179">Images</a> (IDP). Paramārthadharmavijaya (第一義法勝經), T 833, 882a–b; also T 834 (大威燈光仙人問疑經), 886c.</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">1 /// : itvaro bhaṃduḥ rakṣaṇo asama
 2 /// .. ṇāḥ asamavadhānāḥ <mark>ṣaṭṭrim[ś]aṃ</mark> a
@@ -427,12 +470,22 @@ c /// .[o] + + + + ///</pre></div>
 2 /// .. yaṃnti tathā samudāgacchaṃti · ..
 3 /// t* <mark>adya prabhṛty ahaṃ bhagavan</mark>* tejo4 /// .. ryaṁntāt ^721  <mark>kalpānn ārabhya agnikhadā</mark>
 5 /// .. syād <mark>uccatvena kṣaṇe kṣaṇe</mark> ca me</pre></div>
-    <div class="col"><h4>Paramārthadharmavijaya (第一義法勝經), T 833, 882a–b; also T 834 (大威燈光仙人問疑經), 886c.</h4><p class="lib"><i>ṣaṭtriṃśa(d)</i> = 三十六種不淨之物<br><i>nāpi satvasya nāma</i> = 非…得眾生名<br><i>ye tu parīkṣakā dravy(a-)</i> = 若人思量分分觀察<br><i>(man)uja(ṃ) mānava(m) (na) upalabhante</i> = 彼不得…人摩那婆等<br><i>yaś ca maharṣe na satvo</i> = 大仙當知：…若無眾生，則是如來<br><i>adya prabhṛty ahaṃ bhagavan tejo(-)</i> = 世尊！我光明炬自從今日<br><i>(pa)ryantāt kalpān ārabhya agnikhadā(-)</i> = 無邊劫中常住火坑<br><i>uccatvena kṣaṇe kṣaṇe ca me</i> = 須彌樓山高大…念念自墮<br></p></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 833, 882a08–b16</code> 天中和合來生人者，迭互相見樂看不捨。人中若有如是相者，本於天中和合而來，應如是知。「<mark>大仙當知</mark>：眾生如是和合因相。」爾時，大仙名光明炬聞佛說已，心生歡喜，而白佛言：「世尊！若有不求一切智者，如是 <span class="cut">…</span> 細內我，是故不說。「又復，大仙！眼非眾生；如是，非耳、非鼻、非舌、非身、非意<mark>得眾生名</mark>。又復，大仙！非五取陰得眾生名，非十八界、非十二分、十二因緣得眾生名。又復，大仙！亦非內空得眾生名、亦非外空、非內外空得眾生名。「大仙當知：眼念不住，變異不停；如是，耳、鼻、舌、身、意等皆念不住，變異不停。如是，大仙！五陰亦爾，一念不住，變異不停。如是，大仙！<mark>三</mark><mark>十六種不淨之物</mark>皆念不住，變異不停。如是等中無眾生名。「又復，大仙！色物和合數名眾生。<mark>若人思量分</mark><mark>分觀察，彼不得</mark>命、不得養育富特伽耶、亦不得<mark>人摩那婆等</mark>。「大仙當知：若有眾生，如來不說四聖諦法；<mark>若無眾生，則是如來</mark>。若不知法，如和集取、如心取得。」爾時，大仙光明炬言：「<mark>世尊！我光明炬自從</mark><mark>今日</mark>求一切智。世尊！若一大劫為一日夜，數如是日三十為月，數如是月十二為歲，數如是歲以成一劫。世尊！我寧如是<mark>無邊劫中</mark><mark>常住火坑。須彌樓山高大</mark>乃至阿迦尼吒，我寧如是無邊劫中在彼山上<mark>念念自墮</mark>，投身在地。如劫火燒五處熾然，我寧如是無邊劫中常以如是五火自炙。世尊！我寧忍受如</p></div>
+  </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording restored) · the passage</div>
+<div class="ln">i 2</div><div class="frag">ṣaṭtriṃśa(d)</div><div class="lib par">三十六種不淨之物</div>
+<div class="ln">i 3</div><div class="frag">nāpi satvasya nāma</div><div class="lib par">非…得眾生名</div>
+<div class="ln">i 4</div><div class="frag">ye tu parīkṣakā dravy(a-)</div><div class="lib par">若人思量分分觀察</div>
+<div class="ln">i 5</div><div class="frag">(man)uja(ṃ) mānava(m) (na) upalabhante</div><div class="lib par">彼不得…人摩那婆等</div>
+<div class="ln">ii 1</div><div class="frag">yaś ca maharṣe na satvo</div><div class="lib par">大仙當知：…若無眾生，則是如來</div>
+<div class="ln">ii 3</div><div class="frag">adya prabhṛty ahaṃ bhagavan tejo(-)</div><div class="lib par">世尊！我光明炬自從今日</div>
+<div class="ln">ii 3</div><div class="frag">(pa)ryantāt kalpān ārabhya agnikhadā(-)</div><div class="lib par">無邊劫中常住火坑</div>
+<div class="ln">ii 5</div><div class="frag">uccatvena kṣaṇe kṣaṇe ca me</div><div class="lib par">須彌樓山高大…念念自墮</div>
   </div>
 </article>
 <article class="ev" id="bl-or-15010-204">
   <h3><span class="sht">Or.15010/204</span> · Ratnaketuparivarta: the bodhisattva healer of the 404 diseases</h3>
-  <div class="meta">BLSF II.1. The editors give no title. The Gilgit Sanskrit lacks this passage. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15010%2F204">Images</a> (IDP).</div>
+  <div class="meta">BLSF II.1. The editors give no title. The Gilgit Sanskrit lacks this passage. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked on both sides: the words that answer one another. <a href="https://idp.bl.uk/collection/?term=Or+15010%2F204">Images</a> (IDP). Ratnaketuparivarta (寶星陀羅尼經), T 402, 572c–573a.</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">1 /// + + + + + + + [rghā] ha .. (ta)[th]āgatasya + + ///
 2 /// + + + + + .. <mark>anā[g](a)te (?)dvani</mark> ^767  · varṣ. + ///
@@ -453,12 +506,20 @@ c /// .[o] + + + + ///</pre></div>
 8 /// + + + + + .. tur utvari ^770  <mark>rogaśatāni praśama</mark> .. ///
 9 /// + + + + + r[th]a · catu .. <mark>ramūlabhaiṣa</mark> + ///
 10 /// + + + + + .. .. + ta · yā[v]. + + ///</pre></div>
-    <div class="col"><h4>Ratnaketuparivarta (寶星陀羅尼經), T 402, 572c–573a.</h4><p class="lib"><i>anāgate ’dhvani varṣa(-)</i> = 未來之世人壽百歲<br><i>Kanakamun(i) ime tathāgata(ḥ)</i> = 拘那含如來亦如是說<br><i>gaṅgānadīvālukasamebhi(ḥ) mahāk(alpaiḥ)</i> = 乃至恒河沙等大劫<br><i>pṛthivīrasa vividhatṛṇamūla</i> = 大地淳濃精味，布散種種諸藥根<br><i>(ca)tur uttari rogaśatāni praśama(na-)</i> = 四百四病得消滅<br><i>(…)mūlabhaiṣa(jya)</i> = 根藥<br></p></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 402, 572c05–c27</code> 何？憶我往昔初入賢劫，當於拘留孫佛所發大誓願，普欲成就一切眾生示受女形，為令眾生<mark>四百四病得消滅</mark>故，復取大地精味，散布種種諸草木根，和合四百四味，隨藥功能眾生受用病皆消滅。示以根藥四百四種， <span class="cut">…</span> 佛及彼眾會，常作種種駈使給侍，本心希望得授記莂。是時，拘留孫佛便告我言：『善男子！<mark>未來之世人壽百歲</mark>，爾時有佛出現於世，名釋迦牟尼如來、阿羅訶、三藐三佛陀。釋迦如來以大願故，大集諸佛及菩薩眾，汝當於彼得授阿耨多羅三藐三菩提記。』從是已來，<mark>拘那含如來亦如是說</mark>，迦葉如來亦如是說。我自昔來久發此願：『<mark>乃至恒河沙等大劫</mark>，於此佛剎作大藥天，為除眾生一切病故。』我於彼時，久以<mark>大地淳濃精味，布散種種諸藥根</mark>枝華葉果實，令諸眾生普得受用，及滅內外諸病苦故。所有眾生若正和合受用之時，令</p></div>
+  </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording restored) · the passage</div>
+<div class="ln">i 2</div><div class="frag">anāgate ’dhvani varṣa(-)</div><div class="lib par">未來之世人壽百歲</div>
+<div class="ln">i 4</div><div class="frag">Kanakamun(i) ime tathāgata(ḥ)</div><div class="lib par">拘那含如來亦如是說</div>
+<div class="ln">i 5</div><div class="frag">gaṅgānadīvālukasamebhi(ḥ) mahāk(alpaiḥ)</div><div class="lib par">乃至恒河沙等大劫</div>
+<div class="ln">i 6</div><div class="frag">pṛthivīrasa vividhatṛṇamūla</div><div class="lib par">大地淳濃精味，布散種種諸藥根</div>
+<div class="ln">ii 8</div><div class="frag">(ca)tur uttari rogaśatāni praśama(na-)</div><div class="lib par">四百四病得消滅</div>
+<div class="ln">ii 9</div><div class="frag">(…)mūlabhaiṣa(jya)</div><div class="lib par">根藥</div>
   </div>
 </article>
 <article class="ev" id="bl-or-15009-254">
   <h3><span class="sht">Or.15009/254</span> · Buddhāvataṃsaka, ch. 1: the garuḍa kings and Mahābalavega’s verses</h3>
-  <div class="meta">BLSF II.1. The editors give no identification. The other side has verses of the same kind (imā gāthā(ḥ)), not placed. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F254">Images</a> (IDP).</div>
+  <div class="meta">BLSF II.1. The editors give no identification. The other side has verses of the same kind (imā gāthā(ḥ)), not placed. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked on both sides: the words that answer one another. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F254">Images</a> (IDP). Buddhāvataṃsaka, ch. 1 (世主妙嚴品), T 279, 13a16–b05: the garuḍa kings.</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">u /// .. .. [m]. [k]ṣ(a)ḥ ca[tv]. .r. .. ○ ///
 v /// .. samavasaraṇāsaṁ ○ ///
@@ -472,12 +533,19 @@ z /// + .āru buddha diśa jyotayātī 4 ///
 4 /// <mark>[d]iṣi kṣetri ni[ṣ]aṇḍa</mark> ^8  bo[dhi] + + ///
 5 /// .[ā]nāḥ <mark>pūja asama</mark> ○ ///
 6 /// + .i .. . apra .. . .o ○ ///</pre></div>
-    <div class="col"><h4>Buddhāvataṃsaka, ch. 1 (世主妙嚴品), T 279, 13a16–b05: the garuḍa kings.</h4><p class="lib"><i>(…)o nāma vimokṣaḥ</i> = …解脫門<br><i>(atha) khalu Mahābalavega(ḥ)</i> = 爾時，大速疾力迦樓羅王<br><i>(…)cakṣu lokanātho</i> = 佛眼廣大<br><i>(sarva)diśi kṣetri niṣaṇṇa bodhi(-)</i> = 遍坐十方覺樹下<br><i>pūja asama</i> = 供養一切諸如來<br></p></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 279, 13a15–b07</code> 顯示一切如來境，此威猛主能觀察。」復次，大速疾力迦樓羅王，得無著無礙眼普觀察眾生界<mark>解脫門</mark>；不可壞寶髻迦樓羅王，得普安住法界教化眾生解脫門；清淨速疾迦樓羅王，得普成就波羅蜜精進力解脫門； <span class="cut">…</span> 羅王，得了知一切眾生身而為現形解脫門；龍音大目精迦樓羅王，得普入一切眾生歿生行智解脫門。<mark>爾時，大速疾力迦樓羅王</mark>，承佛威力，普觀一切迦樓羅眾而說頌言：「<mark>佛眼廣大</mark>無邊際，普見十方諸國土，其中眾生不可量，現大神通悉調伏。佛神通力無所礙，<mark>遍坐十方覺樹下</mark>，演法如雲悉充滿，寶髻聽聞心不逆。佛於往昔修諸行，普淨廣大波羅蜜，<mark>供養一切諸如來</mark>，此速疾王深信解。如來一一毛孔中，一念普現無邊行，如是難思佛境界，不退莊嚴悉明覩。</p></div>
+  </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording restored) · the passage</div>
+<div class="ln">1</div><div class="frag">(…)o nāma vimokṣaḥ</div><div class="lib par">…解脫門</div>
+<div class="ln">2</div><div class="frag">(atha) khalu Mahābalavega(ḥ)</div><div class="lib par">爾時，大速疾力迦樓羅王</div>
+<div class="ln">3</div><div class="frag">(…)cakṣu lokanātho</div><div class="lib par">佛眼廣大</div>
+<div class="ln">4</div><div class="frag">(sarva)diśi kṣetri niṣaṇṇa bodhi(-)</div><div class="lib par">遍坐十方覺樹下</div>
+<div class="ln">5</div><div class="frag">pūja asama</div><div class="lib par">供養一切諸如來</div>
   </div>
 </article>
 <article class="ev" id="bl-or-15009-133">
   <h3><span class="sht">Or.15009/133</span> · Saṃyuktāgama 1248, the Gopālakasūtra</h3>
-  <div class="meta">BLSF II.1. The editors give no identification. The text is known in Sanskrit from SHT VI 1381; this is another manuscript. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F133">Images</a> (IDP).</div>
+  <div class="meta">BLSF II.1. The editors give no identification. The text is known in Sanskrit from SHT VI 1381; this is another manuscript. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked on both sides: the words that answer one another. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F133">Images</a> (IDP). Saṃyuktāgama 1248, the Gopālakasūtra, T 99, 342a–b; cf. MN 34. Sanskrit also in SHT VI 1381 (E. Waldschmidt).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">1 /// + [p]aḥ <mark>[ṣaṇṇāṁ] śāstrṇām</mark> a .. ///
 2 /// + <mark>keśaka[ṇ]bala[s]ya • kra[ku]</mark> ///
@@ -487,13 +555,20 @@ z /// + .āru buddha diśa jyotayātī 4 ///
 2 /// .y. <mark>m apārāt pāram uttī</mark> + ///
 3 /// .y. <mark>pā[p]īyasa</mark> .ī .y. śloka ///
 4 /// .. yati [p]. [li]nogādamya ///</pre></div>
-    <div class="col"><h4>Saṃyuktāgama 1248, the Gopālakasūtra, T 99, 342a–b; cf. MN 34. Sanskrit also in SHT VI 1381 (E. Waldschmidt).</h4><p class="lib"><i>ṣaṇṇāṃ śāstṝṇām</i> = 六師富蘭那等<br><i>Keśakambalasya, Kraku(da-)</i><br><i>yathā khalu Māgadha(ka-)</i> = 彼摩竭提牧牛者<br><i>apārāt pāram uttī(rṇa-)</i> = 安度彼岸<br><i>pāpīyas(-)</i> = 橫截惡魔世間貪流<br></p></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 99, 342b04–b21</code> 皆次第安隱得度。新生犢子愛戀其母，亦隨其後，得度彼岸。「如是，比丘！我說斯譬，當知其義。<mark>彼摩竭提牧牛者</mark>，愚癡無慧；彼諸<mark>六師富蘭那等</mark>亦復如是，習諸邪見，向於邪道。如彼牧牛人愚癡無慧，夏末秋初，不善觀察此岸彼岸，高峻山嶮，從峻岸下， <span class="cut">…</span> 如來、應、等正覺。如牧牛者善觀此岸，善觀彼岸，善度其牛，於平博山谷，先度大牛能領群者，橫截急流，<mark>安度彼岸</mark>。如是我聲聞能盡諸漏，乃至自知不受後有。<mark>橫截</mark><mark>惡魔世間貪流</mark>，安隱得度生死彼岸。「如摩竭提國善牧牛者，次度第二多力少牛，截流橫度。如是我諸聲聞斷五下分結，得阿</p></div>
+  </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording restored) · the passage</div>
+<div class="ln">i 1</div><div class="frag">ṣaṇṇāṃ śāstṝṇām</div><div class="lib par">六師富蘭那等</div>
+<div class="ln">i 2</div><div class="frag">Keśakambalasya, Kraku(da-)</div><div class="lib par empty"></div>
+<div class="ln">i 3</div><div class="frag">yathā khalu Māgadha(ka-)</div><div class="lib par">彼摩竭提牧牛者</div>
+<div class="ln">ii 2</div><div class="frag">apārāt pāram uttī(rṇa-)</div><div class="lib par">安度彼岸</div>
+<div class="ln">ii 3</div><div class="frag">pāpīyas(-)</div><div class="lib par">橫截惡魔世間貪流</div>
   </div>
   <div class="pali"><h4>The Pāli parallel: MN 34 (M I 225–227): the cowherd and the verses only; the Pāli does not have the six teachers</h4><p class="lib">atha kho bhikkhave gāvo majjhe Gaṅgāya nadiyā sote āmaṇḍaliyaṃ karitvā tatth&#x27; eva anayabyasanaṃ āpajjiṃsu; taṃ kissa hetu: Tathā hi so bhikkhave <mark>Māgadhako gopālako</mark> duppaññājātiko vassānaṃ pacchime māse saradasamaye asamavekkhitvā Gaṅgāya nadiyā oriman-tīraṃ asamavekkhitvā pāriman-tīraṃ atitthen&#x27; eva gāvo patāresi uttaran-tīraṃ Suvidehānaṃ. evam-eva kho bhikkhave ye hi keci samaṇā vā brāhmaṇā vā akusalā imassa lokassa akusalā parassa lokassa, akusalā Māradheyyassa akusalā a-Māradheyyassa, akusalā Maccudheyyassa akusalā a-Maccudheyyassa, tesaṃ ye sotabbaṃ saddahātabbaṃ maññissanti tesaṃ taṃ bhavissati dīgharattaṃ ahitāya dukkhāya.<br>bhūtapubbaṃ bhikkhave <mark>Māgadhako gopālako</mark> sappaññajātiko vassānaṃ pacchime māse saradasamaye samavekkhitvā Gaṅgāya nadiyā oriman-tīraṃ samavekkhitvā pāriman-tīraṃ titthen&#x27; eva gāvo patāresi uttaran-tīraṃ Suvidehānaṃ. so paṭhamaṃ patāresi ye te usabhā gopitaro gopariṇāyakā, te tiriyaṃ Gaṅgāya sotaṃ chetvā <mark>sotthinā pāraṃ agamaṃsu</mark>; athāpare patāresi balavagāve dammagāve, te pi tiriyaṃ Gaṅgāya sotaṃ chetvā <mark>sotthinā pāraṃ agamaṃsu</mark>; athāpare patāresi vacchatare vacchatariyo, te pi tiriyaṃ Gaṅgāya sotaṃ chetvā <mark>sotthinā pāraṃ agamaṃsu</mark>; athāpare patāresi vacchake kisabalake, te pi tiriyaṃ Gaṅgāya sotaṃ {chetvā} <mark>sotthinā pāraṃ agamaṃsu</mark>. bhūtapubbaṃ bhikkhave vacchako taruṇako tāvad-eva jātako mātu goravakena vuyha …<br>seyyathā pi bhikkhave ye te usabhā gopitaro gopariṇāyakā te tiriyaṃ Gaṅgāya sotaṃ chetvā <mark>sotthinā pāraṃ agamaṃsu</mark>, evam-eva kho bhikkhave ye te bhikkhū arahanto khīṇāsavā vusitavanto katakaraṇīyā ohitabhārā anuppattasadatthā parikkhīṇabhavasaṃyojanā samma-d-aññā vimuttā, te pi tiriyaṃ Mārassa sotaṃ chetvā sotthinā pāraṃ gatā.<br>seyyathā pi te bhikkhave balavagavā dammagavā tiriyaṃ Gaṅgāya sotaṃ chetvā <mark>sotthinā pāraṃ agamaṃsu</mark>, evam-eva kho bhikkhave ye te bhikkhū pañcannaṃ orambhāgiyānaṃ saṃyojanānaṃ parikkhayā opapātikā tatthaparinibbāyino anāvattidhammā tasmā lokā, te pi tiriyaṃ Mārassa sotaṃ chetvā sotthinā pāraṃ gamissanti. seyyathā pi te bhikkhave vacchatarā vacchatariyo tiriyaṃ Gaṅgāya sotaṃ chetvā <mark>sotthinā pāraṃ agamaṃsu</mark>, evam-eva kho bhikkhave ye te bhikkhū tiṇṇaṃ saṃyojanānaṃ parikkhayā rāgadosamohānaṃ tanuttā sakadāgāmino sakid-eva imaṃ lokaṃ āgantvā dukkhass&#x27; antaṃ karissanti, te pi tiriyaṃ Mārassa sotaṃ chetvā sotthinā pāraṃ gamissanti. seyyathā pi te bhikkhave vacchakā kisabalakā tiriyaṃ Gaṅgāya sotaṃ chetvā <mark>sotthinā pāraṃ agamaṃsu</mark>, evam-eva kho bhikkhave ye te bhikkhū tiṇṇaṃ saṃyojanānaṃ parikkhayā sotāpannā  …<br><mark>chinnaṃ pāpimato sotaṃ</mark> viddhastaṃ vinaḷīkataṃ,</p></div>
 </article>
 <article class="ev" id="bl-or-15009-261">
   <h3><span class="sht">Or.15009/261</span> · Dhātukāya, ch. 2: the pairs with eye-consciousness (plausible)</h3>
-  <div class="meta">BLSF II.1. The editors give no identification. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F261">Images</a> (IDP).</div>
+  <div class="meta">BLSF II.1. The editors give no identification. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked on both sides: the words that answer one another. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F261">Images</a> (IDP). Dhātukāya (界身足論), ch. 2, T 1540, 624b–c: the pairs with eye-consciousness. Plausible; which pair, open.</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">1 /// + + + .. + + .ānasamprayuk[t]ā[s] c[a] dh. ///
 2 /// .. yata .. <mark>[s]tādaśa[bhi]r dhātu</mark> + ///
@@ -507,12 +582,20 @@ z /// + .āru buddha diśa jyotayātī 4 ///
 4 /// + <mark>samgr[h]itāḥ kiṁ pr[ś]taṁ</mark>* ca[k]ṣurv[i]jñā + ///
 5 /// + .. ā dharmās <mark>te dharmāḥ paṁcabhi skandh[ai]r dv[ā]da</mark> .. ///
 6 /// + + + .i .. .ḥ praśnaḥ ^12  cakṣurvijñāna[s]aṁ ///</pre></div>
-    <div class="col"><h4>Dhātukāya (界身足論), ch. 2, T 1540, 624b–c: the pairs with eye-consciousness. Plausible; which pair, open.</h4><p class="lib"><i>(a)ṣṭādaśabhir dhātu(bhiḥ)</i> = 十八界<br><i>(katib)hiḥ skandhaiḥ katibhir āyatan(aiḥ)</i> = 幾界、幾處、幾蘊<br><i>kiṃ sthāpitaṃ</i> = 此何為餘<br><i>kaḥ praśnaḥ</i> = 此何所問<br><i>saṃgṛhītāḥ, kiṃ pṛṣṭaṃ</i> = 何所攝 … 此何所問<br><i>te dharmāḥ pañcabhi skandhair dvāda(śabhir āyatanaiḥ)</i> = 十八界、十二處、五蘊<br></p></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 1540, 624b03–b11</code> 行方便如理當思。此諸門中有差別者，相似異位皆不應說。乃至眼識相應、眼觸不相應<mark>十八界、十二處、五蘊</mark>。眼識相應，<mark>何所攝</mark>？謂心所法一界、一處、三蘊。<mark>此何為餘</mark>？謂眼識自性、色、無為、心不相應行十八界、十二處、五蘊。眼觸不相應，何所攝？謂眼觸自性、色、無為、心不相應行十七界、十二處、五蘊。<mark>此何所問</mark>？謂除眼識相應及眼觸不相應法，即除一切法：十八界、十二處、五蘊。眼觸相應、眼識不相應</p></div>
+  </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording restored) · the passage</div>
+<div class="ln">i 2</div><div class="frag">(a)ṣṭādaśabhir dhātu(bhiḥ)</div><div class="lib par">十八界</div>
+<div class="ln">i 3</div><div class="frag">(katib)hiḥ skandhaiḥ katibhir āyatan(aiḥ)</div><div class="lib par">(the question “by how many aggregates, how many bases”; the Chinese abridges it here and gives only the answers)</div>
+<div class="ln">i 5</div><div class="frag">kiṃ sthāpitaṃ</div><div class="lib par">此何為餘</div>
+<div class="ln">ii 3</div><div class="frag">kaḥ praśnaḥ</div><div class="lib par">此何所問</div>
+<div class="ln">ii 4</div><div class="frag">saṃgṛhītāḥ, kiṃ pṛṣṭaṃ</div><div class="lib par">何所攝 … 此何所問</div>
+<div class="ln">ii 5</div><div class="frag">te dharmāḥ pañcabhi skandhair dvāda(śabhir āyatanaiḥ)</div><div class="lib par">十八界、十二處、五蘊</div>
   </div>
 </article>
 <article class="ev" id="bl-or-15009-410">
   <h3><span class="sht">Or.15009/410</span> · Sarvāstivāda Vinaya: Upāli’s questions on the rains retreat (plausible)</h3>
-  <div class="meta">BLSF III.1. Printed as “Vinaya, not yet identified”. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F410">Images</a> (IDP).</div>
+  <div class="meta">BLSF III.1. Printed as “Vinaya, not yet identified”. Found by a search by meaning (an English rendering of the fragment against the Chinese canon); the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked on both sides: the words that answer one another. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F410">Images</a> (IDP). Sarvāstivāda Vinaya, Upāli’s questions on the rains retreat, T 1435, 400a. Plausible.</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">1 /// .. tr. vastavyaṁ bhaga + + ///
 2 /// + <mark>cīvarapratyaṁśabha</mark> .. + + ///
@@ -520,12 +603,18 @@ z /// + .āru buddha diśa jyotayātī 4 ///
 4 /// + + <mark>tra varṣoṣitā vakta[vy].</mark> ///
 5 /// + + + <mark>[b]ahulā nāvā</mark> .. ///
 6 /// + + + .āva[v]. .. + + ///</pre></div>
-    <div class="col"><h4>Sarvāstivāda Vinaya, Upāli’s questions on the rains retreat, T 1435, 400a. Plausible.</h4><p class="lib"><i>cīvarapratyaṃśabh(āga-)</i> = 安居衣物分<br><i>samānasaṃvā(sa-)</i> = 共一界內安居<br><i>(ta)tra varṣoṣitā vaktavy(āḥ)</i> = 得名安居<br><i>(…)bahulā nāvā</i> = 船𥱼筏上安居<br></p></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 1435, 400a06–a23</code> 法，飛在上住至於地了，是名破安居，亦名離衣宿，亦名違自誓，得罪。」問：「諸比丘眾多住處，<mark>共一界內安居</mark>，自恣竟捨是大界，各以寺牆壁作界，是中檀越施安居眾僧現前可分物，是物應屬誰？」答：「雖離大界，應屬本大界內安居眾僧。云何應分？次第等分，第四分與沙彌。」問：「頗有一比丘，四住處安居，亦名安居不？」答：「若床榻材木連接四界，是中安居，<mark>得名安居</mark>。」又問：「是比丘何處應與安居施物？」答：「四處一切合與一分。」問：「若比丘虛空中受安居，得名安居不？」答：「不得。一切虛空無界故，一切僧事諸羯磨不成。」問：「若比丘<mark>船𥱼筏上安居</mark>，得名安居不？」答：「若是船𥱼筏上水下水，不得；若繫在柱、若樹、若橛、若石沈不移，得安居。」「是比丘何處應與<mark>安居</mark><mark>衣物分</mark>？」答：「即隨船𥱼筏上所得。」問：「若比丘不受前安居、不受後安居，名為何人？」答：「是破安居無所得人。」</p></div>
+  </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording restored) · the passage</div>
+<div class="ln">2</div><div class="frag">cīvarapratyaṃśabh(āga-)</div><div class="lib par">安居衣物分</div>
+<div class="ln">3</div><div class="frag">samānasaṃvā(sa-)</div><div class="lib par">共一界內安居</div>
+<div class="ln">4</div><div class="frag">(ta)tra varṣoṣitā vaktavy(āḥ)</div><div class="lib par">得名安居</div>
+<div class="ln">5</div><div class="frag">(…)bahulā nāvā</div><div class="lib par">船𥱼筏上安居</div>
   </div>
 </article>
 <article class="ev" id="bl-or-15009-463">
   <h3><span class="sht">Or.15009/463</span> · Saṃyuktāgama 277–278: decline, non-decline, the six bases of mastery</h3>
-  <div class="meta">BLSF III.1. Printed “not yet identified”. J. Chung (2008) has these sūtras only from SHT VI 1226, fragments 12–13, without the opening of 278. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F463">Images</a> (IDP).</div>
+  <div class="meta">BLSF III.1. Printed “not yet identified”. J. Chung (2008) has these sūtras only from SHT VI 1226, fragments 12–13, without the opening of 278. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked on both sides: the words that answer one another. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F463">Images</a> (IDP). Saṃyuktāgama 277–278 (T 99, 75c–76a; SN 35.96).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">1 /// + + [rso] v[i]harati .. śrotraṁ [gh]rā[ṇa] + + kāyamaṇo .. cy. ... ///
 2 /// + + tat praty uktam* || || <mark>pārihā[nī] ..ś ca .o dharman de</mark> ..ya a .. ///
@@ -539,13 +628,23 @@ z /// + .āru buddha diśa jyotayātī 4 ///
 4 /// + .. <mark>abhibhvāyatanam caitad uktam bhagavatā</mark> e[v]aṁ śrotraghrāṇa .. ///
 5 /// + .. nti sa<mark>rāganigham api pra[h]ī[ṇa]ṁ</mark> [s]amanupa[ś]ya .. [dv]eṣa[n]i .. ///
 6 /// + .. <mark>jeva vijī[ta]saṁgrāmaḥ</mark> an. + + [y]āti <mark>brāhma[dha]</mark> .. ||</pre></div>
-    <div class="col"><h4>Saṃyuktāgama 277–278 (T 99, 75c–76a; SN 35.96).</h4><p class="lib"><i>pārihāṇī(yāṃ)ś ca vo dharmān de(śayiṣye)</i> = 有退、不退法、六勝入處<br><i>abhinandaty abhivadaty adhyavasyati</i> = 歡喜讚歎，執取繫著<br><i>pārihāṇīyāś caite dharmā uktā bhagavatā</i> = 世尊所說，是名退法<br><i>notpadyante smarasaṃkalpāḥ saṃyojan(īyāḥ)</i> = 不生欲覺、結<br><i>abhibhvāyatanaṃ caitad uktaṃ bhagavatā</i> = 是名勝入處，世尊所說<br><i>rāganigham api prahīṇaṃ</i> = 貪欲結斷<br><i>(rā)jeva vijitasaṃgrāmaḥ</i> = 譬如王者，摧敵勝怨<br><i>brāhma-</i> = 勝婆羅門<br></p></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 99, 76a02–a20</code> 比丘聞佛所說，歡喜奉行。（二七八）如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「<mark>有退、不退法</mark>、<mark>六勝入處</mark>。諦聽，善思，當為汝說。「云何退法？謂眼識色生欲覺，彼比丘<mark>歡喜讚歎，執取繫</mark><mark>著</mark>，隨順彼法迴轉，當知是比丘退諸善法，<mark>世尊所說，是名退法</mark>。耳、鼻、舌、身、意亦復如是。「云何名不退法？眼識色緣，生欲覺結，彼比丘不喜、不讚歎、不執取、不繫著，於彼法不隨順迴轉，當知是比丘不退轉諸善法，世尊說是不退法。耳、鼻、舌、身、意亦復如是。「云何六勝入處？眼識色緣，<mark>不生欲覺、結</mark>染著，當知是比丘勝彼入處。<mark>勝彼入處，是世</mark><mark>尊所說</mark>。耳、鼻、舌、身、意亦復如是。若彼比丘於六勝入處勝已，<mark>貪欲結斷</mark>，瞋恚、愚癡結斷。<mark>譬如王者，摧敵勝怨</mark>，名曰勝王；斷除眾結，名<mark>勝婆羅門</mark>。」佛說此經已，諸比丘聞佛所說，歡喜奉行。（二七九）如是我聞：一時，佛住舍衛國祇樹給</p></div>
+  </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording restored) · the passage</div>
+<div class="ln">i 2</div><div class="frag">pārihāṇī(yāṃ)ś ca vo dharmān de(śayiṣye)</div><div class="lib par">有退、不退法、六勝入處</div>
+<div class="ln">i 4</div><div class="frag">abhinandaty abhivadaty adhyavasyati</div><div class="lib par">歡喜讚歎，執取繫著</div>
+<div class="ln">i 5</div><div class="frag">pārihāṇīyāś caite dharmā uktā bhagavatā</div><div class="lib par">世尊所說，是名退法</div>
+<div class="ln">ii 3</div><div class="frag">notpadyante smarasaṃkalpāḥ saṃyojan(īyāḥ)</div><div class="lib par">不生欲覺、結</div>
+<div class="ln">ii 4</div><div class="frag">abhibhvāyatanaṃ caitad uktaṃ bhagavatā</div><div class="lib par">勝彼入處，是世尊所說</div>
+<div class="ln">ii 5</div><div class="frag">rāganigham api prahīṇaṃ</div><div class="lib par">貪欲結斷</div>
+<div class="ln">ii 6</div><div class="frag">(rā)jeva vijitasaṃgrāmaḥ</div><div class="lib par">譬如王者，摧敵勝怨</div>
+<div class="ln">ii 6</div><div class="frag">brāhma-</div><div class="lib par">勝婆羅門</div>
   </div>
   <div class="pali"><h4>The Pāli parallel: SN 35.96 (S IV 76–77): the counterpart of Saṃyuktāgama 278 only</h4><p class="lib">2 <mark>Parihānadhammañca vo bhikkhave desissāmi</mark> aparihānadhammañca cha ca abhibhāyatanāni || ||<br>3 Kathañca bhikkhave <mark>parihānadhammo</mark> hoti ||<br>4-6 Idha bhikkhave bhikkhuno cakkhunā rūpaṃ disvā uppajjanti pāpakā akusalā dhammā <mark>sarasaṅkappā saṃyojaniyā</mark> || || Taṃ ce bhikkhu adhivāseti na pajahati na vinodeti na vyantikaroti na anabhāvam gameti || veditabbam etam bhikkhave bhikkhunā Parihāyāmi kusalehi dhammehi || parihānaṃ hetaṃ vuttam Bhagavāti || || la || ||<br>9 Puna ca param bhikkhave bhikkhuno manasā dhammaṃ viññāya uppajjanti pāpakā akusalā dhammā <mark>sarasaṅkappā saṃyojaniyā</mark><br>10 Evaṃ kho bhikkhave <mark>parihānadhammo</mark> hoti || ||<br>11 Kathañca bhikkhave <mark>a<mark>parihānadhammo</mark></mark> hoti || ||<br>12-14 Idha bhikkhave bhikkhuno cakkhunā rūpaṃ disvā uppajjanti pāpakā akusala dhammā <mark>sarasaṅkappā saṃyojaniyā</mark> || || Taṃ ce bhikkhave bhikkhu nādhivaseti pajahati vinodati vyantikaroti anabhāvaṃ gameti || veditabbam etam bhikkhave bhikkhunā Na parihāyāmi kusalehi dhammehi ||<br>18 Evam kho bhikkhave <mark>a<mark>parihānadhammo</mark></mark> hoti || ||<br>20-24 Idha bhikkhave bhikkhuno cakkhunā rūpaṃ disvā <mark>nuppajjanti</mark> pāpakā akusalā dhammā <mark>sarasaṅkappā saṃyojaniyā</mark> || || Veditabbam etam bhikkhave bhikkhunā Abhibhūtam etam āyatanaṃ || <mark>abhibhāyatanaṃ hetam vuttam Bhagavatā</mark> ti || || gha || ||<br>25 Puna ca param bhikkhave bhikkhuno manasā dhammaṃ viññāya <mark>nuppajjanti</mark> pāpakā akusalā dhammā <mark>sarasaṅkappā saṃyojaniyā</mark> || || veditabbam etam bhikkhave bhikkhunā Abhibhūtam etam āyatanaṃ || abhibhāyatanaṃ hetaṃ vuttam Bhagavatā ti || ||</p></div>
 </article>
 <article class="ev" id="bl-or-15007-315">
   <h3><span class="sht">Or.15007/315</span> · Parallel to the Alagaddūpamasutta (Madhyamāgama 200), the end</h3>
-  <div class="meta">BLSF III.1. The editors give no title. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15007%2F315">Images</a> (IDP).</div>
+  <div class="meta">BLSF III.1. The editors give no title. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked on both sides: the words that answer one another. <a href="https://idp.bl.uk/collection/?term=Or+15007%2F315">Images</a> (IDP). Parallel to the Alagaddūpamasutta, MN 22 (I 140–141); Madhyamāgama 200 (T 26, 766a–b).</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">1 /// .. <mark>kaparivrājak.</mark> + ///
 2 /// <mark>[śrama]ṇabrāhmaṇ[ā]</mark> + ///
@@ -559,7 +658,17 @@ z /// + .āru buddha diśa jyotayātī 4 ///
 4 /// .. .. yaṁ [v]ā [• e]va[m] e ///
 5 /// [cch]. [t]. ś <mark>cchinnaploti[k].</mark> + ///
 6 /// + [c]. d <mark>āśravāṇāṁ k[śa]</mark> ///</pre></div>
-    <div class="col"><h4>Parallel to the Alagaddūpamasutta, MN 22 (I 140–141); Madhyamāgama 200 (T 26, 766a–b).</h4><p class="lib"><i>(anyatīrthi)kaparivrājak-</i><br><i>śramaṇabrāhmaṇā</i> = 諸沙門梵志誣謗我<br><i>ākrośeyuḥ roṣ(ayeyuḥ)</i> = akkoseyyuṃ … roseyyuṃ<br><i>(sa)tkuryur gurukuryur</i> = sakkareyyuṃ garukareyyuṃ<br><i>kiṃ manyadhve bhikṣa(vaḥ)</i> = taṃ kiṃ maññatha bhikkhave<br><i>evaṃ syād a(smān)</i> = amhe jano harati (the grass of the Jetavana)<br><i>chinnaplotik(aḥ)</i> = chinnapilotiko<br><i>āśravāṇāṃ kṣa(yāt)</i> = āsavānaṃ khayā<br></p></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 26, 766a06–a11</code> 來，有因提羅及天伊沙那，有梵及眷屬，彼求不能得如來所依識，如來是梵，如來是冷，如來不煩熱，如來是不異。我如是說：『<mark>諸</mark><mark>沙門、梵志誣謗我</mark>，虛妄言、不真實，沙門瞿曇御無所施設，彼實有眾生，施設斷滅壞，若此中無我不說，彼如來於現法中說無憂。</p></div>
+  </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording restored) · the passage</div>
+<div class="ln">i 1</div><div class="frag">(anyatīrthi)kaparivrājak-</div><div class="lib par empty"></div>
+<div class="ln">i 2</div><div class="frag">śramaṇabrāhmaṇā</div><div class="lib par">諸沙門梵志誣謗我</div>
+<div class="ln">i 6</div><div class="frag">ākrośeyuḥ roṣ(ayeyuḥ)</div><div class="lib par">akkoseyyuṃ … roseyyuṃ</div>
+<div class="ln">ii 1</div><div class="frag">(sa)tkuryur gurukuryur</div><div class="lib par">sakkareyyuṃ garukareyyuṃ</div>
+<div class="ln">ii 2</div><div class="frag">kiṃ manyadhve bhikṣa(vaḥ)</div><div class="lib par">taṃ kiṃ maññatha bhikkhave</div>
+<div class="ln">ii 3</div><div class="frag">evaṃ syād a(smān)</div><div class="lib par">amhe jano harati (the grass of the Jetavana)</div>
+<div class="ln">ii 5</div><div class="frag">chinnaplotik(aḥ)</div><div class="lib par">chinnapilotiko</div>
+<div class="ln">ii 6</div><div class="frag">āśravāṇāṃ kṣa(yāt)</div><div class="lib par">āsavānaṃ khayā</div>
   </div>
   <div class="pali"><h4>The Pāli parallel: MN 22 (M I 140–141)</h4><p class="lib">diṭṭhe vāhaṃ bhikkhave dhamme tathāgataṃ ananuvejjo ti vadāmi. evaṃvādiṃ kho maṃ bhikkhave evamakkhāyiṃ eke <mark>samaṇabrāhmaṇā</mark> asatā tucchā musā abhūtena abbhācikkhanti:<br>… ññāpetīti. yathā vāhaṃ bhikkhave na, yathā cāhaṃ na vadāmi, tathā maṃ te bhonto <mark>samaṇabrāhmaṇā</mark> asatā tucchā musā abhūtena abbhācikkhanti: Venayiko samaṇo Gotamo, sato sattassa ucchedaṃ vināsaṃ vibhavaṃ paññāpetīti. pubbe cāhaṃ bhikkhave etarahi ca dukkhañ-c&#x27; eva paññāpemi dukkhassa ca nirodhaṃ. tatra ce bhikkhave pare Tathāgataṃ akkosanti paribhāsanti rosenti, tatra bhikkhave Tathāgatassa na hoti āghāto na appaccayo na cetaso anabhiraddhi. tatra ce bhikkhave pare Tathāgataṃ sakkaronti garukaronti mānenti pūjenti, tatra bhikkhave Tathāgatassa na hoti ānando na somanassaṃ na cetaso ubbillāvitattaṃ. tatra ce bhikkhave pare Tathāgataṃ sakkaronti garukaronti mānenti pūjenti, tatra bhikkhave Tathāgatassa evaṃ hoti: Yaṃ kho idaṃ pubbe pariññātaṃ tattha me evarūpā kārā karīyantīti. tasmātiha bhikkhave tumhe ce pi pare <mark>akkoseyyuṃ paribhāseyyuṃ roseyyuṃ</mark>, tatra tumhehi na āghāto na appaccayo na cetaso anabhiraddhi karaṇīyā.<br>tasmātiha bhikkhave tumhe ce pi pare <mark>sakkareyyuṃ garukareyyuṃ</mark> māneyyuṃ pūjeyyuṃ, tatra tumhehi na ānando na somanassaṃ na cetaso ubbillāvitattaṃ karaṇīyaṃ. tasmātiha bhikkhave tumhe ce pi pare <mark>sakkareyyuṃ garukareyyuṃ</mark> māneyyuṃ pūjeyyuṃ, tatra tumhākaṃ evam-assa: Yaṃ kho idaṃ pubbe pariññātaṃ tattha no evarūpā kārā karīyantīti.<br>bhavissati. saṅkhārā bhikkhave na tumhākaṃ, te pajahatha, te vo pahīnā d. h. s. bhavissanti. viññāṇaṃ bhikkhave na tumhākaṃ. taṃ pajahatha, taṃ vo pahīnaṃ dīgharattaṃ hitāya sukhāya bhavissati. <mark>taṃ kim-maññatha bhikkhave</mark>:<br>yaṃ imasmiṃ Jetavane tiṇa-kaṭṭha-sākhā-palāsaṃ taṃ jano hareyya vā ḍaheyya vā yathāpaccayaṃ vā kareyya; <mark>api nu tumhākaṃ evam-assa</mark>: Amhe jano harati vā ḍahati vā yathāpaccayaṃ vā karotīti. -- No h&#x27; etam-bhante, taṃ kissa hetu: na hi no etam-bhante attā vā attaniyaṃ vā ti. -Evam-eva kho bhikkhave yaṃ na tumhākaṃ taṃ pajahatha, taṃ vo pahīnaṃ dīgharattaṃ hitāya sukhāya bhavissati.<br>evaṃ svākkhāto bhikkhave mayā dhammo, uttāno vivaṭo pakasito <mark>chinnapilotiko</mark>; evaṃ svākkhāte bhikkhave mayā dhamme, uttāne vivaṭe pakāsite chinnapilotike, ye te bhikkhū arahanto <mark>khīṇāsavā</mark> vusitavanto katakaraṇīyā ohitabhārā anuppattasadatthā parikkhīṇabhavasaṃyojanā samma-d-aññā vimuttā, vaṭṭaṃ tesaṃ na-tthi paññāpanāya. evaṃ svākkhāto bhikkhave mayā dhammo . . . <mark>chinnapilotiko</mark>; evaṃ svākkhāte bhikkhave mayā dhamme . . . chinnapilotike, yesaṃ bhikkhūnaṃ pañc&#x27; orambhāgiyāni saṃyojanāni pahīnāni sabbe te opapātikā tattha parinibbāyino anāvattidhammā tasmā lokā.</p></div>
 </article>
@@ -607,7 +716,7 @@ z + + + rāṇaṁ + + + ///
 </article>
 <article class="ev" id="bl-or-15009-78">
   <h3><span class="sht">Or.15009/78</span> · Saṃyuktāgama 1259–1260 (plausible)</h3>
-  <div class="meta">BLSF II.1. The editors give no title. The word kūrma (ta ku rma ta) is unexplained. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F78">Images</a> (IDP).</div>
+  <div class="meta">BLSF II.1. The editors give no title. The word kūrma (ta ku rma ta) is unexplained. Found by reading; the parallel is Chinese or Pāli, so the fragment was read against it word by word. Marked on both sides: the words that answer one another. <a href="https://idp.bl.uk/collection/?term=Or+15009%2F78">Images</a> (IDP). Saṃyuktāgama 1259–1260 (T 99, 345b–c; SN 20.10). Plausible: the two sūtras share the passage on the monk; which side is which is open.</div>
   <div class="pair">
     <div class="col"><h4>Fragment (BLSF transliteration)</h4><pre class="frag">a /// + + + .v. ..
 b /// + + <mark>[no]pajagā</mark>
@@ -625,7 +734,17 @@ e /// + + .. : <mark>ante śikṣāṁ</mark>
 f /// + + <mark>ṣyāmaḥ na ca</mark>
 g /// + + .. ḥśṛtya ny[ā]ṁ
 h /// + + .. [dh]ā[ma]ṁ +</pre></div>
-    <div class="col"><h4>Saṃyuktāgama 1259–1260 (T 99, 345b–c; SN 20.10). Plausible: the two sūtras share the passage on the monk; which side is which is open.</h4><p class="lib"><i>(pi)ṇḍāya praviśa(ti)</i> = 入村乞食<br><i>nimittam udgṛhṇā(ti)</i> = 取其色相<br><i>sa paridahya(te)</i> = 燒其身心<br><i>ante śikṣāṃ</i> = 捨戒還俗<br><i>(śikṣi)ṣyāmaḥ</i> = 當如是學<br><i>(te)nopajagā(ma)</i><br><i>yena vyasa(nam)</i><br><i>(khā)ditaḥ, evam eva</i><br></p></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 99, 345b27–c19</code> 丘！當速燃不？」比丘白佛：「如是，世尊！」佛告比丘：「愚癡之人依聚落住，晨朝著衣持鉢，<mark>入村乞食</mark>，不善護身，不守根門，心不繫念，若見年少女人，不正思惟，<mark>取其色相</mark>，起貪欲心；欲燒其心，欲燒其身；身心燒已，<mark>捨</mark><mark>戒退減</mark>。是愚癡人長夜當得非義饒益。是故，比丘！<mark>當如是學</mark>：『善護其身，守護根門，繫念，入村乞食。』當如是學。」佛說此經已，諸比丘聞佛所說，歡喜奉行。 <span class="cut">…</span> 鉢，入村乞食，不善護身，不守根門，心不繫念，見諸女人，起不正思惟，而取色相，發貪欲心，貪欲發已，欲火熾燃，<mark>燒其身心</mark>；燒身心已，馳心狂逸，不樂精舍、不樂空閑、不樂樹下，為惡不善心侵食內法，捨戒退減，</p></div>
+  </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording restored) · the passage</div>
+<div class="ln">ii b</div><div class="frag">(pi)ṇḍāya praviśa(ti)</div><div class="lib par">入村乞食</div>
+<div class="ln">ii c</div><div class="frag">nimittam udgṛhṇā(ti)</div><div class="lib par">取其色相</div>
+<div class="ln">ii d</div><div class="frag">sa paridahya(te)</div><div class="lib par">燒其身心</div>
+<div class="ln">ii e</div><div class="frag">ante śikṣāṃ</div><div class="lib par">捨戒退減</div>
+<div class="ln">ii f</div><div class="frag">(śikṣi)ṣyāmaḥ</div><div class="lib par">當如是學</div>
+<div class="ln">i b</div><div class="frag">(te)nopajagā(ma)</div><div class="lib par empty"></div>
+<div class="ln">i e</div><div class="frag">yena vyasa(nam)</div><div class="lib par empty"></div>
+<div class="ln">i f</div><div class="frag">(khā)ditaḥ, evam eva</div><div class="lib par empty"></div>
   </div>
   <div class="pali"><h4>The Pāli parallel: SN 20.10 (S II 270–271)</h4><p class="lib">6 Bhūtapubbaṃ bhikkhave biḷāro sandhisamalasaṅkaṭīre ṭhito ahosi mudumūsiṃ maggayamāno || || Yadāyam mudumūsī gocarāya pakkamissati tattheva naṃ gahetvā <mark>khādi</mark>ssāmīti || ||<br>tassa mudumūsī antam pi <mark>khādi</mark> antaguṇam pi <mark>khādi</mark> || so tatonidānaṃ maraṇaṃ pi nigacchati maraṇamattam pi dukkhaṃ<br>8 <mark>Evam eva kho bhikkhave</mark> idhekacco bhikkhu pubbaṇhasamayaṃ nivāsetvā pattacīvaram ādāya gāmaṃ va nigamam va <mark>piṇḍāya pavisati</mark> arakkhiteneva kāyena arakkhitāya vācāya arakkhitena cittena anupaṭṭhitāya satiyā asaṃvutehi indriyehi || ||<br>10 Maraṇañhetam bhikkhave ariyassa vinaye yo <mark>sikkham paccakkhāya</mark> hināyāvattati || maraṇamattañhetaṃ bhikkhave dukkhaṃ yadidam aññataraṃ saṅkiliṭṭham āpattim āpajjati || yathārūpāya āpattiyā vuṭṭhānaṃ paññāyati || ||</p></div>
 </article>

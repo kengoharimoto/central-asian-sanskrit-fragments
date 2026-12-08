@@ -70,7 +70,11 @@ nav.top{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
 .toc{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:13.5px}
 .toc a{font-family:var(--mono)}
 .fig{margin:4px 0 0;font-size:13px;color:var(--muted)}
- .pali{margin-top:14px} .pali h4{margin:0 0 4px} .pali .lib{font-size:15px}</style></head><body>
+ .cmp{display:grid;grid-template-columns:auto minmax(0,5fr) minmax(0,7fr);gap:0 14px;align-items:baseline}
+.cmp>div{padding:5px 0;border-top:1px solid var(--rule);min-width:0}
+.cmp .sec{grid-column:1/-1;border-top:0;padding-top:14px;font:600 11.5px var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.cmp .ln{font:12.5px var(--mono);color:var(--muted);white-space:nowrap}
+@media (max-width:760px){.cmp{grid-template-columns:auto minmax(0,1fr)} .cmp .par{grid-column:2;border-top:0;padding-top:0} .cmp .par.empty{display:none}} .pali{margin-top:14px} .pali h4{margin:0 0 4px} .pali .lib{font-size:15px}</style></head><body>
 <main>
 <nav class="top"><a href="index.html">← Findings</a> <a href="methods.html">Methods</a> <a href="evidence-1.html">Undetermined fragments</a> <a href="evidence-2.html">Genre-labelled fragments</a> <a href="evidence-3.html">Other hits</a> <b>SHT VIII and XI</b> <a href="evidence-5.html">British Library</a> <a href="evidence-6.html">Through Chinese</a> <a href="evidence-7.html">St Petersburg</a> <a href="evidence-8.html">Read against a text</a> <a href="evidence-9.html">Second reading</a></nav>
 <header><div class="eyebrow">Central Asian Sanskrit fragments · evidence</div><h1>SHT VIII and XI</h1><p>Identifications among the fragments of SHT VIII (2000) and XI (2012).</p>
@@ -217,7 +221,7 @@ f /// <mark>ṇītena </mark>[<mark>kh]āda[n]</mark>(<mark>ī</mark>) + + /// ^
 </article>
 <article class="ev" id="sht-5150">
   <h3><span class="sht">SHT 5150</span> · Saṃghabhadra on Kośa IV.55–57 (plausible)</h3>
-  <div class="meta">SHT XI: “unbekannter Kommentar zu Vasubandhu, Abhidharmakośakārikā”; the index of SHT XIII keeps it there, not under the Nyāyānusāra (checked by K. Kano). Read against the passage. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+5150">Images</a> (IDP).</div>
+  <div class="meta">SHT XI: “unbekannter Kommentar zu Vasubandhu, Abhidharmakośakārikā”; the index of SHT XIII keeps it there, not under the Nyāyānusāra (checked by K. Kano). Read against the passage. Marked on both sides: the words that answer one another. <a href="https://idp.bl.uk/collection/?term=SHT+5150">Images</a> (IDP). Saṃghabhadra, Nyāyānusāra, T 1562, 571c–572a (the Samayapradīpikā has the same wording, T 1563, 876c–877a); Kośa IV.55–57. Plausible.</div>
   <div class="pair">
     <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">V1 /// .. <mark>naṁ tato &#x27;tya[nt].</mark> ///
 V2 /// <mark>[g](a)manāḍ=anu</mark> (○) ///
@@ -227,19 +231,32 @@ R1 /// + + .. . (○) ///
 R2 /// + <mark>[syā]t=karma</mark> ○ ///
 R3 /// + <mark>ky=eva dhyānā</mark> (○) ///
 R4 /// <mark>(kā)[y](i)kī hy=ekā</mark> .. ///</pre></div>
-    <div class="col"><h4>Saṃghabhadra, Nyāyānusāra, T 1562, 571c–572a (the Samayapradīpikā has the same wording, T 1563, 876c–877a); Kośa IV.55–57. Plausible.</h4><p class="lib"><i>tato ’tyant(avairāgyāt)</i> = not placed with certainty<br><i>(adharabhūmyanā)gamanād anu(pādāya)</i> = 必不生下，定涅槃故 (not in the Bhāṣya)<br><i>maitrī, da(rśana)</i> = kārikā IV.56 or its list<br><i>syāt karma(ṇaś)</i> = 頗有唯招心受異熟<br><i>(caitasi)ky eva dhyānā(ntarāt)</i> = 謂從中定, at once after the kārikā (the Bhāṣya puts avitarkaṃ karma between)<br><i>kāyikī hy ekā(ntena)</i> = 身受必定與尋相應 (Bhāṣya: tasyā avaśyaṃ savitarkavicāratvāt)<br></p></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 1562, 571c19–572a29</code> 異熟果。若於異熟亦不定者，永離染故不受異熟。諸不還者及阿羅漢，於欲三界設退起染，<mark>必不生下，定涅槃故</mark>。異熟定業皆成現受，餘隨所應類此當說。何田起業定即受耶？頌曰： <span class="cut">…</span> 即果。若從餘定餘果出時，由前所修定非殊勝，修所斷惑未畢竟盡，故彼相續非勝福田。異熟果中受最為勝，今應思擇於諸業中，<mark>頗</mark><mark>有唯招心受異熟</mark>、或招身受非心受耶？亦有。云何？頌曰：諸善無尋業，許唯感心受，惡唯感身受，是感受業異。論曰：善無尋業，<mark>謂從中定</mark>乃至有頂所有善業。於中能招受異熟者，應知但感心受非身，於彼地中無身受故，<mark>身受必定與尋相應</mark>，非無尋業感有尋果。諸不善業能感受者，應知但感身受非心，以不善因苦受為果。意地苦</p></div>
+  </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording restored) · the passage</div>
+<div class="ln">V1</div><div class="frag">tato ’tyant(avairāgyāt)</div><div class="lib par">not placed with certainty</div>
+<div class="ln">V2</div><div class="frag">(adharabhūmyanā)gamanād anu(pādāya)</div><div class="lib par">必不生下，定涅槃故 (not in the Bhāṣya)</div>
+<div class="ln">V3</div><div class="frag">maitrī, da(rśana)</div><div class="lib par">kārikā IV.56 or its list</div>
+<div class="ln">R2</div><div class="frag">syāt karma(ṇaś)</div><div class="lib par">頗有唯招心受異熟</div>
+<div class="ln">R3</div><div class="frag">(caitasi)ky eva dhyānā(ntarāt)</div><div class="lib par">謂從中定, at once after the kārikā (the Bhāṣya puts avitarkaṃ karma between)</div>
+<div class="ln">R4</div><div class="frag">kāyikī hy ekā(ntena)</div><div class="lib par">身受必定與尋相應 (Bhāṣya: tasyā avaśyaṃ savitarkavicāratvāt)</div>
   </div>
 </article>
 <article class="ev" id="sht-1925">
   <h3><span class="sht">SHT 1925</span> · Tattvārthā (Sthiramati), ch. 1: a quotation of Saṃghabhadra on sound</h3>
-  <div class="meta">SHT VIII. To be treated in Kano 2027 (forthcoming). Read against the passage. Marked: the words that carry the identification. <a href="https://idp.bl.uk/collection/?term=SHT+1925">Images</a> (IDP).</div>
+  <div class="meta">SHT VIII. To be treated in Kano 2027 (forthcoming). Read against the passage. Marked on both sides: the words that answer one another. <a href="https://idp.bl.uk/collection/?term=SHT+1925">Images</a> (IDP). Tattvārthā, ch. 1 (identified by K. Kano): Sthiramati quotes Saṃghabhadra on sound. Beside it the quoted passage, Nyāyānusāra, T 1562, 334b4–9; the SHT note (F. Enomoto) already points to 334a28 ff. and to T 1563, 781b26 ff.</div>
   <div class="pair">
     <div class="col"><h4>Fragment (SHT transliteration)</h4><pre class="frag">a + + + + + <mark>ācārya sam</mark> + + + + + ///
 b <mark>dvividha eva śabdaḥ upāttānapatta[bhūt](ahetuk).</mark> ///
 c teḥ <mark>śabdasya tu hetur=eva dvividho na rūpā</mark> .[i] ///
 d bhidhānair=v=ātyalpam=idam=ucyate | pu .[e] + + ///
 e p(r)ek[š](a)[š]. satvābhisam[s](k)ā + + + + + ///</pre></div>
-    <div class="col"><h4>Tattvārthā, ch. 1 (identified by K. Kano): Sthiramati quotes Saṃghabhadra on sound. Beside it the quoted passage, Nyāyānusāra, T 1562, 334b4–9; the SHT note (F. Enomoto) already points to 334a28 ff. and to T 1563, 781b26 ff.</h4><p class="lib"><i>ācārya-saṃ(ghabhadra)</i> = the teacher is named<br><i>dvividha eva śabdaḥ upāttānupāttabhūtahetuk(aḥ)</i> = 八中唯有初二應理，以…即有執受及無執受大種為因聲所攝故<br><i>śabdasya tu hetur eva dvividho na rūpād(īnām)</i> = 然由聲處自性難知，故但就因說有二種。色等不爾<br></p></div>
+    <div class="col"><h4>The passage in the Taishō</h4><p class="lib"><code>T 1562, 334b02–b11</code> 鍾鼓等聲，後謂風林河等所發。有情數者語手等聲，餘聲即是非有情數。如是諸聲聞生悅者名可意聲，與此相違名不可意。<mark>八中唯</mark><mark>有初二應理，以</mark>有情數非有情數<mark>即有執受</mark><mark>及無執受大種為因聲所攝故</mark>。於色等中亦應可說可意等異，何獨在聲？色等亦應說有執受及無執受大種為因，理實應說，<mark>然由聲</mark><mark>處自性難知，故但就因說有二種。色等不爾</mark>，是故不說。本論所攝聲相無異，故不應立此八種聲。豈不有聲用有執受及無執受大種為</p></div>
+  </div>
+  <div class="cmp"><div class="sec" style="padding-top:0">Line by line: the fragment (side and line, wording restored) · the passage</div>
+<div class="ln">a</div><div class="frag">ācārya-saṃ(ghabhadra)</div><div class="lib par">the teacher is named</div>
+<div class="ln">b</div><div class="frag">dvividha eva śabdaḥ upāttānupāttabhūtahetuk(aḥ)</div><div class="lib par">八中唯有初二應理，以…即有執受及無執受大種為因聲所攝故</div>
+<div class="ln">c</div><div class="frag">śabdasya tu hetur eva dvividho na rūpād(īnām)</div><div class="lib par">然由聲處自性難知，故但就因說有二種。色等不爾</div>
   </div>
 </article>
 <article class="ev" id="sht-1933">
