@@ -70,7 +70,7 @@ Fourteen more fragments are fixed by type of text only.
 | SHT 1116 | SHT V | undetermined | the **Sarvāstivāda Vinaya**: the hired boy who feeds the Buddha and the monks after they have eaten their fill of pork at a festival [十誦律 T 1435, 87b10–c13] | identified |
 | SHT 1127 | SHT V | Sūtra-Fragment | **Saṃyuktāgama 650–652**, discourses on the faculties [雜阿含經 T 99, 183a–c] | already identified (J. Chung; SHT X, Ergänzungen) |
 | SHT 1135 | SHT V | Sūtra-Fragment | **Saṃyuktāgama 615**: Ānanda at the nuns’ residence, the four *smṛtyupasthānas*; verso first [雜阿含經 T 99, 172b1–22] | identified |
-| SHT 1139 | SHT V | Sūtra-Fragment | **Mahāvadānasūtra**, opening at the Karīrikamaṇḍalavāṭa [七佛經 T 2] | identified |
+| SHT 1139 | SHT V | Sūtra-Fragment | a sūtra on the monks’ worldly talk in the Karīrika pavilion at Śrāvastī, and the beginning of the next sūtra; the opening frame is that of the **Mahāvadānasūtra**, the sūtra is another | editors’ lead |
 | SHT 1144 | SHT V | undetermined | the **Mūlasarvāstivāda Vinaya**: the Buddha sends Śāriputra with five hundred monks to a householder’s rest house [根本說一切有部毘奈耶 T 1442, 818b24–c12] | identified |
 | SHT 1146 | SHT V | Sūtra-Fragment | **The descent from the Trāyastriṃśa heaven**, as in the Avadānaśataka [Tib. (Avś); 雜阿含經 T 99] | already identified (index of SHT XIII) |
 | SHT 1149 | SHT V | undetermined | **Madhyamāgama 168** (意行經): gods of the formless spheres and the monk in the same attainment feel the same, “first the concentration, then rebirth there” [中阿含經 T 26, 700c–701b] | identified |
@@ -147,7 +147,7 @@ Fourteen more fragments are fixed by type of text only.
 | SHT 1641 | SHT VII | undetermined | the **recipe of the root with the shapes of animals and men** (after the 結藥界陀羅尼) in the *Tuoluoni zaji* 陀羅尼雜集, fasc. 9; the same text as SHT 1620 [T 1336, 632a15–28] | identified |
 | SHT 1643+1652 | SHT VII | undetermined | **最無比經**: the merit of going for refuge to the Saṅgha surpasses filling a world with Buddhas, serving them and building their stūpas [T 691, 787a–c; also 佛說希有挍量功德經 T 690, 784c] | identified |
 | SHT 1660 | SHT VII | undetermined | **Abhidharmahṛdaya** (法勝, 阿毘曇心論), ch. 2: the mental factors by sphere, the atom of ten, nine and eight substances, the passage to the formations dissociated from mind (lost in Sanskrit) [T 1550, 811a28–b16] | identified (K. Kano); Kano 2027 |
-| SHT 1663 | SHT VII | undetermined | the journey to the island of the fruit, as told of Supriya in the **Divyāvadāna** (8), in Middle Indic; cf. Mahāvastu | editors’ lead |
+| SHT 1663 | SHT VII | undetermined | a story of merchants stranded on the island of the rākṣasīs and brought home by the yakṣa Bharuka, where the other versions have the horse king; in Middle Indic. A version not otherwise known (the editors) | editors’ lead |
 | SHT 1667 | SHT VII | undetermined | **Tridaṇḍamālā** 26.1.10–11, 34.3.1–3 (SHT XIII, Hartmann), which quotes Saundarananda 16.4–6 | already identified (J.-U. Hartmann, SHT XIII) |
 | SHT 1670 | SHT VII | undetermined | the **Nāga king’s verses** of the Zabaozang jing, story 29 (龍王偈緣): the same text as SHT 1601; two of the verses are quoted in the Tattvasiddhi [雜寶藏經 T 203, 463a5–18; 成實論 T 1646, 337a3–5] | identified |
 | SHT 1676 | SHT VII | undetermined | **Lalitavistara** 7, the gifts at the Bodhisattva's birth; recension open (Mahāvastu close) [方廣大莊嚴經 T 187, 普曜經 186; Tib.] | identified |
@@ -185,7 +185,7 @@ Fourteen more fragments are fixed by type of text only.
 | SHT 1881 | SHT VIII | undetermined | **Saṃyuktāgama 255**: Mahākātyāyana explains to the brahmin Lohitya the guarded and unguarded doors (SN 35.132) [雜阿含經 T 99, 64a8–b] | identified |
 | SHT 1883 | SHT VIII | undetermined | the **great robber and the bad monk**, in triads, as in the Sarvāstivāda Vinaya, section of threes (cf. AN 5.103, 3.50) [十誦律 T 1435, 356a13–b19] | identified |
 | SHT 1897 | SHT VIII | undetermined | **Nyāyānusāra** (Saṃghabhadra): the reply to the Sthavira on mental karma as the substance of the ānantarya acts; the leaf after SHT VIII 1917 (lost in Sanskrit) [阿毘達磨順正理論 T 1562, 586c29–587a21] | editors’ lead (the passage found by K. Kano); Kano 2027 |
-| SHT 1909 | SHT VIII | undetermined | **Mahāparinirvāṇasūtra**, the flowers | identified |
+| SHT 1909 | SHT VIII | undetermined | **Madhyamāgama 117** (柔軟經): the Buddha on the delicate life of his youth, the ponds and flowers laid out for him, the four bath attendants, the food in his father’s house (AN 3.38) [中阿含經 T 26, 607c7–20; AN I 145] | identified |
 | SHT 1916 | SHT VIII | undetermined | the closing cases of the **Cīvaravastu** (robes sent through another monk), in a wording of its own | plausible |
 | SHT 1925 | SHT VIII | Abhidharma-Text | **Tattvārthā** (Sthiramati’s Kośa commentary), ch. 1, 18b9–19a2: a quotation of Saṃghabhadra on sound [Tib. (Tattvārthā)] | identified (K. Kano); Kano 2027 |
 | SHT 1927 | SHT VIII | undetermined | **Abhidharmadīpa**, kārikās 534–546 and the lost end of VIII 1 (vv. 14–19): verses only. Probably one leaf with 1932 | identified; Kano 2027 |
