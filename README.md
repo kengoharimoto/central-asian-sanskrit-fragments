@@ -100,7 +100,7 @@ Fourteen more fragments are fixed by type of text only.
 | SHT 1366 | SHT VI | undetermined | **Devadatta wins over Ajātaśatru** by magic (Mūlasarvāstivāda Vinaya) [根本說一切有部毘奈耶 T 1442, 701a; cf. SBV II (Gnoli)] | plausible |
 | SHT 1367 | SHT VI | undetermined | the end of the **Dhātuvibhaṅgasūtra** (Madhyamāgama 162): “I am” as a wavering, the sage at peace, Puṣkarasārin’s attainment and confession [中阿含經 T 26, 692a22–b12; MN 140 (III 246–247)] | identified |
 | SHT 1371 | SHT VI | undetermined | the **Susīmasūtra**, Saṃyuktāgama 347: Susīma is ordained and questions the monks; the text follows on that of SHT 4121 [雜阿含經 T 99, 96c24–97a10] | identified |
-| SHT 1380 | SHT VI | undetermined | **Madhyamāgama 28** (教化病經): Śāriputra consoles the sick Anāthapiṇḍada, who tells him how he first heard of the Buddha [中阿含經 T 26, 459a12–17, 459c9–18] | identified |
+| SHT 1380 | SHT VI | undetermined | **Madhyamāgama 28** (教化病經): Śāriputra consoles the sick Anāthapiṇḍada, who tells him how he first heard of the Buddha [中阿含經 T 26, 459c1–16] | identified |
 | SHT 1386 | SHT VI | Vinaya-Fragment | **Sarvāstivāda Vinaya**: the end of the list of “pure” things and the beginning of the questions on the first pārājika (fragment a; fragment b not placed) [十誦律 T 1435, 424b1–21] | identified |
 | SHT 1389 | SHT VI | undetermined | **Jñānaprasthāna**: can one lie deliberately with full awareness? (lost in Sanskrit) [阿毘達磨發智論 T 1544, 927c] | already identified (J. Chung; SHT XII, Ergänzungen) |
 | SHT 1390 | SHT VI | undetermined | **Saṃyuktāgama 842–843** in sequence [雜阿含經 T 99, 215b] | plausible |
