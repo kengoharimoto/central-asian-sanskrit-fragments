@@ -143,7 +143,7 @@ Fourteen more fragments are fixed by type of text only.
 | SHT 1466 | SHT VI | Prātimokṣavibhaṅga der Sarvāstivādin(?) | **Sarvāstivāda Vinayavibhaṅga**: the pātayantika on regretting the consent given to a lawful act of the community [十誦律 T 1435, 105a18–29] | identified |
 | SHT 1467 | SHT VI | undetermined | **Saṃyuktāgama 505**: Śakra and Mahāmaudgalyāyana, the question on liberation through the destruction of craving [雜阿含經 T 99, 133c4–14] | identified |
 | SHT 1474 | SHT VI | undetermined | **Saṅghabhedavastu** II | editors’ lead |
-| SHT 1475 | SHT VI | undetermined | **Saṃyuktāgama**, end of 280 and **sūtra 281** (the wanderer Śikhin Maudgalyāyana; SN 46.6); SHT 4004 is of the same manuscript and the same two sūtras [雜阿含經 T 99, 77a26–b17] | identified |
+| SHT 1475 | SHT VI | undetermined | **Saṃyuktāgama**, end of 280 and **sūtra 281** (the wanderer Śikhin Maudgalyāyana; SN 46.6); SHT 4004 is a piece of the same leaf [雜阿含經 T 99, 77a23–b18] | identified |
 | SHT 1480 | SHT VI | undetermined | **Sarvāstivāda Vinaya**, the schism of Devadatta: Śāriputra and Maudgalyāyana go to his assembly [十誦律 T 1435, 265b17–29] | identified |
 | SHT 1485 | SHT VI | undetermined | **Sarvāstivāda Vinaya**: the pāyantikas on eavesdropping and on leaving a legal act [十誦律 T 1435, 119b–c] | identified |
 | SHT 1488 | SHT VI | undetermined | the list of the body's parts, as in the **Śikṣāsamuccaya** | editors’ lead |
@@ -272,7 +272,7 @@ Fourteen more fragments are fixed by type of text only.
 | SHT 3424 | SHT X | undetermined | **Abhidharmadīpa**, Vibhāṣāprabhāvṛtti on kārikās 143–145: sound does not convey meaning. Joins SHT VII 1705 f [Abhidh-d 110–112 (Jaini)] | identified; Kano 2027 |
 | SHT 3434 | SHT X | undetermined | **Sarvāstivāda Vinayavibhaṅga**, pārājika 3: the casuistry of the means of killing [十誦律 T 1435, 8b26–c18] | identified |
 | SHT 3436 | SHT X | undetermined | **Sarvāstivāda Vinaya**, cases under the second pārājika: Maudgalyāyana rescues the caravan from robbers; side B first [十誦律 T 1435, 432c4–17] | identified |
-| SHT 3441 | SHT X | undetermined | the **sūtra of the carpenter Pañcakāṅga**, Madhyamāgama 179 (MN 78) [中阿含經 T 26, 720c13–721a21] | identified |
+| SHT 3441 | SHT X | undetermined | the **sūtra of the carpenter Pañcakāṅga**, Madhyamāgama 179 (MN 78). SHT 1919 A, which J. Chung placed in Madhyamāgama 189, has the same phrase and may be the close of this sūtra [中阿含經 T 26, 720c13–721a21] | identified |
 | SHT 3442+4251 | SHT X | undetermined | **Saṃyuktāgama 234**: “I do not say the end of the world is reached by walking”; Ānanda explains the Buddha’s brief saying (SN 35.116) [雜阿含經 T 99, 56c13–57a6] | identified |
 | SHT 3452 | SHT X | Wahrscheinlich Vinaya-Fragment | **Sarvāstivāda Vinayavibhaṅga**: the end of pātayantika 44 (food given with one’s own hand to a naked ascetic) and the beginning of 45 (going to see an army), the story of King Prasenajit [十誦律 T 1435, 101a1–17] | identified |
 | SHT 3469 | SHT X | undetermined | **Abhidharmakośa 4.6–7 with a prose commentary**, near the Bhāṣya but with sentences it lacks [阿毘達磨俱舍論 T 1558, 70c1–19] | plausible |
@@ -281,7 +281,7 @@ Fourteen more fragments are fixed by type of text only.
 | SHT 3489+3526 | SHT X | Prātimokṣa / undetermined | **Prātimokṣasūtra**, closing verses [根本說一切有部戒經 T 1454; Tib.] | already identified (the editors; index of SHT XIII) |
 | SHT 3535 | SHT X | undetermined | **Āśīviṣopamasūtra** (Saṃyuktāgama 1172): the simile of the snakes explained, item by item [雜阿含經 T 99, 313c14–22] | already identified (J.-U. Hartmann, SHT XIII) |
 | SHT 3543 | SHT X | undetermined | the **word-by-word explanation of the sphere of infinite space**, which the Dharmaskandha and the Saṅgītiparyāya share; the work is open [阿毘達磨法蘊足論 T 1537, 488c7–23; = 阿毘達磨集異門足論 T 1536, 443c24–444a14] | identified |
-| SHT 3547 | SHT X | undetermined | **Jñānaprasthāna**, the section on the fetters: are the fetters that belong to the sphere of desire located in it? Side B first; one manuscript with SHT 3994 [阿毘達磨發智論 T 1544, 931c12–18; 阿毘曇八犍度論 T 1543, 787b14–22] | identified |
+| SHT 3547 | SHT X | undetermined | **Jñānaprasthāna**, the section on the fetters: are the fetters that belong to the sphere of desire located in it? Side B first. SHT 3994, of the same manuscript, has the same questions; its line is open [阿毘達磨發智論 T 1544, 931c12–18; 阿毘曇八犍度論 T 1543, 787b14–22] | identified |
 | SHT 3566 | SHT X | undetermined | **Abhidharmakośa 4.98–99 with a prose commentary**, the Bhāṣya or a text very close to it: the schism of the community [阿毘達磨俱舍論 T 1558, 93a26–b12] | identified |
 | SHT 3633 | SHT X | undetermined | **Jñānaprasthāna**: unshared ignorance and restlessness; then whether the arising of material things is material (lost in Sanskrit) [阿毘達磨發智論 T 1544, 925c27–926a5] | identified |
 | SHT 3743 | SHT X | undetermined | **Prakaraṇapāda**, the chapter of the thousand questions: the questions on the indeterminate as cause and on the immediately preceding condition, which recur in each section [阿毘達磨品類足論 T 1542, 743b2–22 (one instance)] | plausible |
