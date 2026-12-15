@@ -96,10 +96,10 @@ Fourteen more fragments are fixed by type of text only.
 | SHT 1198 | SHT V | Dhāraṇī | **Saddharmapuṇḍarīka**, dhāraṇī chapter [Tib.] | already identified (G. Melzer 2024; SHT XIII, Ergänzungen) |
 | SHT 1205 | SHT VI | undetermined | a **word-by-word commentary on Saṃyuktāgama 273**, the sūtra of the simile of the clapping hands; no Chinese counterpart of the commentary itself was found [雜阿含經 T 99, 72c13–16, 72c28 (the sūtra)] | identified |
 | SHT 1219 | SHT VI | undetermined | a verse also in the **Cāṇakyanīti** 4.18 (source open) | plausible |
-| SHT 1243 | SHT VI | undetermined | the **sūtra on the two bodies of the Buddha** [佛說法身經 T 766, 699b–c] | plausible |
+| SHT 1243 | SHT VI | undetermined | the **sūtra on the two bodies of the Buddha** [Dharmaśarīrasūtra, 佛說法身經 T 766, 699b–c] | plausible |
 | SHT 1249 | SHT VI | undetermined | end of the **Brahmajālasūtra** as in the Dīrghāgama: the earthquake, the monk who fans the Buddha, the names of the sūtra [長阿含經 T 1, 94a5–13] | plausible |
 | SHT 1252 | SHT VI | undetermined | pieces b and c: a run of **short sūtras known from the Gilgit Ekottarāgama** (“do not fear merit”; on the virtuous; on giving and sharing), in another order [EĀ ed. Tripathi 18.2, 18.4, 18.6; It 22, It 26; Sarvāstivāda Vinaya, 十誦律 T 1435, 353b2–c7] | identified |
-| SHT 1265 | SHT VI | Dhāraṇī | the **spell for clearing the eyes**, spoken for the Śākya Kṣema(ka): 雜寶藏經 (*Saṃyuktaratnapiṭaka, T 203), no. 75 [T 203, 478c11–28; later version 能淨一切眼疾病陀羅尼經 T 1324, 490a22–b8] | identified |
+| SHT 1265 | SHT VI | Dhāraṇī | the **spell for clearing the eyes**, spoken for the Śākya Kṣema(ka): 雜寶藏經 (*Saṃyuktaratnapiṭaka, T 203), no. 75 [T 203, 478c11–28; later version Cakṣurviśodhanīvidyā, 能淨一切眼疾病陀羅尼經 T 1324, 490a22–b8] | identified |
 | SHT 1281 | SHT VI | undetermined | the **sūtra on whom to honour**: after the awakening the Buddha asks whom he should honour (SĀ 1188; Pāli Gāravasutta, SN 6.2; AN 4.21) [雜阿含經 T 99, 321c18–322a] | plausible |
 | SHT 1292 | SHT VI | undetermined | the **three things in whose presence a faithful man gains much merit** (AN 3.41; Ekottarikāgama 24.7) [A I 150; 增壹阿含經 T 125, 626a26–b2] | plausible |
 | SHT 1297 | SHT VI | undetermined | **Vinayavibhaṅga**: the end of pāyantika 29 and the opening story of 30 (food obtained through a nun’s praise: Mahākāśyapa and the householder), in the form of the Mūlasarvāstivāda Vinaya [根本說一切有部毘奈耶 T 1442, 808b2–17] | plausible |
@@ -193,7 +193,7 @@ Fourteen more fragments are fixed by type of text only.
 | SHT 1746 | SHT VII | Saṃghabhadra, Nyāyānusāra | **Nyāyānusāra** (Saṃghabhadra) on Kośa IV.51–53: in which realms the four kinds of karma are produced (lost in Sanskrit) [阿毘達磨順正理論 T 1562, 571a–b] | already identified (SHT VIII, Ergänzungen; joined with X 3534 by K. Wille) |
 | SHT 1754 | SHT VII | undetermined | **Sarvāstivāda Vinaya**, two leaves. a: the story of Velāṣṭa, who abuses the Buddha before his visit (the passage of SHT 1147); b: the women who visit the monastery [十誦律 T 1435, 189a6–22; T 1435, 14c22–15a4] | identified |
 | SHT 1766 | SHT VII | undetermined | **verses on the merit of making an image of the Buddha**, those of 佛說造立形像福報經 T 693; the frame differs [T 693, 789c–790a] | plausible |
-| SHT 1770 | SHT VII | undetermined | sides c A and d A: parallel to **Madhyamāgama 160** (the editors); the same reckoning of a life in the Āyuḥparyantasūtra [中阿含經 T 26, 684b25–c13; cf. Āyuṣparyantasūtra, 佛說較量壽命經 T 759; Tib.] | editors’ lead |
+| SHT 1770 | SHT VII | undetermined | sides c A and d A: parallel to **Madhyamāgama 160** (the editors); the same reckoning of a life in the Āyuḥparyantasūtra [中阿含經 T 26, 684b25–c13; cf. 佛說較量壽命經 T 759; Tib.] | editors’ lead |
 | SHT 1790 | SHT VII | undetermined | the **Aparājitā spell**: 無能勝大明陀羅尼經 (T 1234; tr. Dharmadeva) [T 1234, 173c19–174a7] | identified |
 | SHT 1816+1819 | SHT VIII | undetermined | **Mahāvibhāṣā**: the perception of impurity and of repulsiveness in food; side B first [阿毘達磨大毘婆沙論 T 1545, 840a10–b12; *Abhidharmavibhāṣā, 阿毘曇毘婆沙論 T 1546, 153c] | identified |
 | SHT 1821 | SHT VIII | undetermined | a **word commentary on the Pravāraṇasūtra** (Saṃyuktāgama 1212): the praise of Śāriputra and his question about the five hundred monks; the commentary itself is not found [雜阿含經 T 99, 330b1–24 (the sūtra)] | identified |
