@@ -22,7 +22,7 @@ catalogues only. Privately shared material and what rests on it are left out (se
 | confirms a lead the editors give | 6 | 3 | – | 9 |
 | already identified elsewhere | 36 | 2 | – | 38 |
 
-Fourteen more fragments are fixed by type of text only.
+Sixteen more fragments are fixed by type of text only.
 
 - **106 of the rows** (93 identified, 13 plausible) are identifications by Kazuo Kano (December 2026), compared again
   here with the parallel texts. They are credited to K. Kano in the last column and have an evidence page of their own
