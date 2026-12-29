@@ -18,7 +18,7 @@ catalogues only. Privately shared material and what rests on it are left out (se
 | | Berlin (SHT) | British Library | St Petersburg | all |
 |---|---|---|---|---|
 | identified | 280 | 74 | 6 | 360 |
-| plausible | 97 | 13 | 1 | 111 |
+| plausible | 98 | 13 | 1 | 112 |
 | confirms a lead the editors give | 6 | 3 | – | 9 |
 | already identified elsewhere | 36 | 3 | – | 39 |
 
@@ -77,6 +77,7 @@ Sixteen more fragments are fixed by type of text only.
 | SHT 927 | SHT III | Sūtra- oder Avadāna-Text | side V: the **yakṣa reborn as a god** who comes to see the Buddha, as Kumbhīra in the Saṅghabhedavastu, in another arrangement [Saṅghabhedavastu II 168–169; 根本說一切有部毘奈耶破僧事 T 1450, 192c18–29] | plausible |
 | SHT 928 | SHT III | Sūtra-Fragment | **Buddhacarita 11.20–29**, the reply to Bimbisāra on desire [Tib. D 4156] | identified |
 | SHT 939 | SHT III | Sūtra-Fragment | the **former teacher** who taught the way to the Brahma world, and “now the Tathāgata has arisen”: Madhyamāgama 8 or 160, in another recension (fragment a) (lost in Sanskrit) [中阿含經 T 26, 429b16–c25; T 26, 684a16–b17] | plausible |
+| SHT 946 | SHT III | Abhidharma-Text | the preliminary, the act proper and the sequel of slander, harsh speech and idle talk, as in the **Mahāvibhāṣā**; the work is open (lost in Sanskrit) [阿毘達磨大毘婆沙論 T 1545, 583c11–584a9] | plausible |
 | SHT 950 | SHT III | Sūtra-Fragment | **Gaṇḍavyūha**, Nidānaparivarta: the verses of the bodhisattvas who have come from the ten directions [ed. Vaidya pp. 18–19, vv. 13–26] | identified |
 | SHT 955 | SHT III | Sūtra-Fragment | the **Ugrasūtra** of the Madhyamāgama (MĀ 38, 郁伽長者經, 中阿含經 T 26) (lost in Sanskrit) [中阿含經 T 26, 480a3–25] | identified |
 | SHT 965 | SHT III | Sūtra-Fragment | the **simile of the burning head** in the self-examination sūtras, Madhyamāgama 110 (equally 95 and 96; AN 10.51ff.), fragment b (lost in Sanskrit) [中阿含經 T 26, 599a9–15] | plausible |
