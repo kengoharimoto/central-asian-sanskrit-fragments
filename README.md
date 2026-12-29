@@ -17,7 +17,7 @@ catalogues only. Privately shared material and what rests on it are left out (se
 
 | | Berlin (SHT) | British Library | St Petersburg | all |
 |---|---|---|---|---|
-| identified | 280 | 74 | 6 | 360 |
+| identified | 281 | 74 | 6 | 361 |
 | plausible | 98 | 13 | 1 | 112 |
 | confirms a lead the editors give | 6 | 3 | – | 9 |
 | already identified elsewhere | 36 | 3 | – | 39 |
@@ -145,6 +145,7 @@ Sixteen more fragments are fixed by type of text only.
 | SHT 1337 | SHT VI | undetermined | **Aniruddha and the robbers**, the story before the pātayantika on sleeping under one roof with a woman, as told in the Mūlasarvāstivāda Vinayavibhaṅga (lost in Sanskrit) [根本說一切有部毘奈耶 T 1442, 850a5–24] | plausible |
 | SHT 1338 | SHT VI | undetermined | **Kṣudrakavastu** (Mūlasarvāstivāda): the son of the yakṣiṇī and the lute whose first string must not be touched (lost in Sanskrit) [根本說一切有部毘奈耶雜事 T 1451, 348c] | identified |
 | SHT 1342 | SHT VI | undetermined | **Vinayavibhaṅga** of the Mūlasarvāstivādins, pātayantika 65 (passing the night in one house with a woman): Aniruddha, the woman who is converted, and her two brothers who come with drawn sword (lost in Sanskrit) [根本說一切有部毘奈耶 T 1442, 849c9–24; Tib. D 3, ja 260a–261a] | identified |
+| SHT 1353 | SHT VI | undetermined; Cīvaravastu der Sarvāstivādin(?) | **Sarvāstivāda Vinaya**, miscellaneous rules: robes assigned to a monk who dies, leaves the order or is dismissed, and the hut made of robes (pieces b and c, one leaf) (lost in Sanskrit) [十誦律 T 1435, 284b29–c19] | identified |
 | SHT 1354 | SHT VI | not yet identified | Saṃyuktāgama (雜阿含經, T 99) no. 624, in which Uttiya asks for a brief teaching and is told to purify the starting point first; no. 625, on Bāhiya, has the same text and cannot be excluded (lost in Sanskrit) [T 99 (雜阿含經) no. 624, 174c21–175a16 (and no. 625, 175a17 ff.); Pāli: Saṃyuttanikāya 47.16 and 47.15, compare 47.3 (V 142–143)] | identified (K. Kano) |
 | SHT 1363 | SHT VI | undetermined | **Sarvāstivāda Vinaya**: end of the act of reconciliation and the suspension of Chanda for not seeing an offence; side B first (lost in Sanskrit) [十誦律 T 1435, 225a29–b17] | identified |
 | SHT 1365 | SHT VI | undetermined | **Saṃyuktāgama 1319–1320**: the yakṣa who lodges the Buddha and five hundred monks, the verses on mindfulness, and the beginning of the next sūtra (lost in Sanskrit) [雜阿含經 T 99, 362a9–b9] | identified |
