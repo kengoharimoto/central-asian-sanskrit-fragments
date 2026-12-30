@@ -17,7 +17,7 @@ catalogues only. Privately shared material and what rests on it are left out (se
 
 | | Berlin (SHT) | British Library | St Petersburg | all |
 |---|---|---|---|---|
-| identified | 291 | 78 | 6 | 375 |
+| identified | 292 | 79 | 6 | 377 |
 | plausible | 98 | 15 | 1 | 114 |
 | confirms a lead the editors give | 6 | 4 | – | 10 |
 | already identified elsewhere | 36 | 3 | – | 39 |
@@ -73,6 +73,7 @@ Thirteen more fragments are fixed by type of text only.
 | SHT 860 | SHT III | Sūtra-Fragment | **Ugradattaparipṛcchā** (leaf 42 V) and **Ratnarāśisūtra** (leaf 42 R), on living in the forest: the two passages the Śikṣāsamuccaya quotes [Śikṣ 199.7–12 and 200.12–16; Mahāratnakūṭa, 大寶積經 T 310 (19), vol. 11, p. 478] | already identified (index of SHT XIII) |
 | SHT 867 | SHT III | Sūtra-Fragment | **Sarvāstivāda Vinaya**, Upāli’s questions, section of fives: the five “non-dharmas” at the time of the counterfeit Dharma, taught to Nandi(ka) (lost in Sanskrit) [十誦律 T 1435, 358c16–27] | identified |
 | SHT 889 | SHT III | undetermined | **Saṅgharakṣa’s Yogācārabhūmi**, chapter 1: what is not yoga, what is yoga, and the three kinds of yogācāra (lost in Sanskrit) [道地經 T 607, 231a12–b13; 修行道地經 T 606, 182b05–c11] | identified (K. Nakayama, personal communication) |
+| SHT 900 | SHT III | Zauber | recto: **Avalokiteśvara’s dhāraṇī against all pains of the eyes** (觀世音說除一切眼痛陀羅尼) of the 陀羅尼雜集 (T 1336); the fever spells of the verso are open (lost in Sanskrit) [T 1336, 612c27–613a9 (the spell in Chinese transcription)] | identified |
 | SHT 903 | SHT III | Zauber | the **spell of the seven great jewels** (佛說大七寶陀羅尼經, T 1368), fragment a, R3–7 (lost in Sanskrit) [T 1368, 885b22–26; = 陀羅尼雜集 T 1336, 618c14–19] | identified |
 | SHT 924 | SHT III | fragment of a non-canonical doctrinal text | Vijñānakāya of Devaśarman (阿毘達磨識身足論, T 1539), section on the condition as object: obscured-indeterminate states of mind, and whether they and their objects have been abandoned [T 1539, 571c20–572a7 (formless realm) or 570a1–19 (realm of form), where nearly the same text stands; the same sentences recur in part at 575c14–25 and 577b11–22] | identified (K. Kano) |
 | SHT 927 | SHT III | Sūtra- oder Avadāna-Text | side V: the **yakṣa reborn as a god** who comes to see the Buddha, as Kumbhīra in the Saṅghabhedavastu, in another arrangement [Saṅghabhedavastu II 168–169; 根本說一切有部毘奈耶破僧事 T 1450, 192c18–29] | plausible |
@@ -554,6 +555,7 @@ Thirteen more fragments are fixed by type of text only.
 | Or.15009/410 | BLSF III.1 | Vinaya, not yet identified | **Sarvāstivāda Vinaya**: Upāli’s questions on the rains retreat, on a boat or raft, and the share of rains-robes (lost in Sanskrit) [十誦律 T 1435, 400a] | plausible |
 | Or.15009/463 | BLSF III.1 | not yet identified | **Saṃyuktāgama 277–278**: the end of the sūtra on restraint, then the things that make for decline, those that do not, and the six bases of mastery (Pāli SN 35.96) (lost in Sanskrit) [雜阿含經 T 99, 75c–76a] | identified |
 | Or.15009/468 | BLSF III.1 | not yet identified | the **list of headings of the Vinayamātṛkā** (薩婆多部毘尼摩得勒伽, T 1441): the acts of suspension, probation, “what is the benefit of probation?”, the kinds of offence (lost in Sanskrit) [T 1441, 593b29–c6; Tib. D 7A (Uttaragrantha), pa 234a] | identified |
+| Or.15009/471 | BLSF II.1 | unidentified | **Avalokiteśvara’s dhāraṇī against all pains of the eyes** (觀世音說除一切眼痛陀羅尼) of the 陀羅尼雜集 (T 1336); the same spell as SHT 900, recto (lost in Sanskrit) [T 1336, 612c27–613a9 (the spell in Chinese transcription)] | identified |
 | Or.15009/476 | BLSF III.1 | not yet identified | Uttaragrantha of the Mūlasarvāstivāda Vinaya, the Mātṛkā (list of topics), section of definitions “connected with …” (pratisaṃyukta): disputes, schism, concord and salutation (lost in Sanskrit) [Tibetan Derge no. 7a, pa 276a–276b; compare Sarvāstivāda-vinaya-mātṛkā (薩婆多部毘尼摩得勒伽) *Sarvāstivādavinayamātṛkā, T 1441, 601a9–21] | identified (K. Kano) |
 | Or.15009/498 | BLSF III.1 | not yet identified | a **Śrāmaṇyaphala** passage, as in the Saṅghabhedavastu | editors’ lead |
 | Or.15009/515 | BLSF III.1 | not yet identified | Karmaprajñapti, the third part of the Prajñaptiśāstra: wrong view born of greed, hatred and delusion, and the results of slight, medium and grave killing (lost in Sanskrit) [Tibetan Tanjur, D 4088 (mngon pa, i), 196b1–197a2. The Chinese version of the treatise (施設論, T 1538) does not contain this part.] | identified (K. Kano) |
