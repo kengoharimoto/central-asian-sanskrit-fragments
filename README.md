@@ -17,12 +17,12 @@ catalogues only. Privately shared material and what rests on it are left out (se
 
 | | Berlin (SHT) | British Library | St Petersburg | all |
 |---|---|---|---|---|
-| identified | 291 | 77 | 6 | 374 |
+| identified | 291 | 78 | 6 | 375 |
 | plausible | 98 | 15 | 1 | 114 |
 | confirms a lead the editors give | 6 | 4 | – | 10 |
 | already identified elsewhere | 36 | 3 | – | 39 |
 
-Fourteen more fragments are fixed by type of text only.
+Thirteen more fragments are fixed by type of text only.
 
 - **182 of the rows** (152 identified, 30 plausible) are identifications by Kazuo Kano (December 2026), compared again
   here with the parallel texts. They are credited to K. Kano in the last column and have an evidence page of their own
@@ -507,6 +507,7 @@ Fourteen more fragments are fixed by type of text only.
 | Or.15007/329 | BLSF III.1 | no title | a sūtra on **what is foremost** (*agraprajñapti*), with the prince Cunda [cf. AN 5.32 (AN III 35–36)] | plausible |
 | Or.15007/331 | BLSF III.1 | Abhidharma text | Prakaraṇapāda (品類足論), chapter of the thousand questions: which of the twelve sense-bases follow the course of thought and which are associated with feeling (lost in Sanskrit) [阿毘達磨品類足論 T 1542, 758a15–25; 眾事分阿毘曇論 T 1541, 683c14–23] | identified (K. Kano) |
 | Or.15007/366 | BLSF III.1 | Abhidharma not yet identified, chapter anuśaya | **Jñānaprasthāna**: the five classes of latent defilements, and the consciousness that has a faculty as its object (lost in Sanskrit) [阿毘達磨發智論 T 1544, 944a19–b10] | identified |
+| Or.15007/501 | BLSF III.1 | unidentified | **Prajñāpāramitā**, the chapter on honouring the book: the place where it is kept is safe like the seat of awakening, and to honour it earns more than to honour relics; side B comes first; the version is open [Aṣṭasāhasrikā, ch. 3 (ed. Vaidya, pp. 28–29); 小品般若波羅蜜經 T 227, 542b11–20; Pañcaviṃśatisāhasrikā Prajñāpāramitā, 摩訶般若波羅蜜經 T 223, 283c2–16] | identified |
 | Or.15007/514 | BLSF III.1 | two fragments, unidentified | Saṃyuktāgama, discourses 1167 and 1168 of the Chinese version: the closing verse of the simile of the tortoise, and the simile of the sheaf of barley with the list of “I am” and “I shall have form” as agitations (lost in Sanskrit) [雜阿含經 T 99, 311c23–312a12; Pāli: Saṃyuttanikāya 35.199 and 35.207 (numbering as in Kano’s note); verse: Udānavarga 26.1] | identified (K. Kano) |
 | Or.15007/537 | BLSF III.1 | no title | **Saṃyuktāgama 263**: effort without cultivation; the hen and her eggs (Pāli SN 22.101) (lost in Sanskrit) [雜阿含經 T 99, 67a25–b5] | identified |
 | Or.15007/563 | BLSF III.1 | unidentified, no title and no note | Saṃyuktāgama, discourse 482 of the Chinese version: Anāthapiṇḍada’s three months of gifts, the Buddha’s advice not to be content with this but to train in the joy of seclusion, and Śāriputra’s praise (lost in Sanskrit) [雜阿含經 T 99, 122c24–123a18; Pāli: Aṅguttaranikāya 5.176; another Sanskrit manuscript: SHT VI 1406] | identified (K. Kano) |
@@ -603,7 +604,6 @@ Fixed by type of text only:
 | SHT 1809 | SHT VIII | a catechism on the latent defilements and their objects (*katy anuśayā anuśerate*, *… vaktavyāḥ yāvad ārūpyapratisaṃ(yuktāḥ)*), in the manner of the canonical Abhidharma treatises (cf. Jñānaprasthāna, T 1544, 944a; SHT XI 4827 compares Abhidh-k-bh 147.24); the editors: from the *anuśaya* chapter of an Abhidharma text not yet known. The Abhidharmadīpa passage found by the match shares the subject only |
 | SHT 4217 | SHT X | an Abhidharma polemic in formal inferences with both examples (*… vāyuvat, vaidharmyeṇa …*); it shares the formula *vaidharmyeṇa śaśaviṣāṇam* with SHT 1907, a piece of the Sängim manuscript of an unknown Abhidharmakośa commentary (1747, 1903–1908, 3278), and may be the same text. The Nayacakra, which the search named, lays out its inferences in the same way (reason, similar example, dissimilar example) but argues other matters; the fragment’s argument is not in it |
 | SHT 4750 | SHT XI | a commentary on Kośabhāṣya 1.13 (the unmanifest as matter) that quotes lemmata with *iti*, names the speakers (*kāśmīrāḥ*, *ācāryaḥ*) and takes over Saṃghabhadra’s arguments in order (T 1562, 338b5–c1); not the Nyāyānusāra itself, as which SHT XII lists it with a query (Karashima; per K. Kano’s list), and not Yaśomitra |
-| Or. 15009/76 | BLSF II.1 | a drive to see someone, in the stock words *kṣipraṃ bhadraṃ yānaṃ yoja(ya)* … *yāvad yānabhūmi-* … *ehi mahā-*; it stood here as Mahāparinirvāṇasūtra 10.5–6 (Āmrapālī) on 33 shared letters, but the formula serves any such drive (the Bodhisattva’s outings, SBV I; a king’s visit), the order to yoke is given twice, and nothing names Āmrapālī |
 | Or.15009/402 | BLSF III.1 | Abhidharma: the path of removal (*ānantarya-*, *vimuktimārga*); confirms the editors' “possibly Abhidharma” |
 <!-- findings:end -->
 
