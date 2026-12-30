@@ -13,13 +13,13 @@
 This is the publishable account of two working projects. It holds results reached from published editions and
 catalogues only. Privately shared material and what rests on it are left out (see "What is not here").
 
-## Results (state of 29 Dec 2026)
+## Results (state of 30 Dec 2026)
 
 | | Berlin (SHT) | British Library | St Petersburg | all |
 |---|---|---|---|---|
-| identified | 287 | 74 | 6 | 367 |
-| plausible | 98 | 13 | 1 | 112 |
-| confirms a lead the editors give | 6 | 3 | – | 9 |
+| identified | 288 | 77 | 6 | 371 |
+| plausible | 98 | 15 | 1 | 114 |
+| confirms a lead the editors give | 6 | 4 | – | 10 |
 | already identified elsewhere | 36 | 3 | – | 39 |
 
 Fourteen more fragments are fixed by type of text only.
@@ -313,6 +313,7 @@ Fourteen more fragments are fixed by type of text only.
 | SHT 2090 | SHT IX | not yet identified | Saptasūryodayasūtra (“Discourse on the Rising of Seven Suns”): the former teacher Sunetra avoids rebirth in the same place as his disciples by cultivating a higher loving-kindness (lost in Sanskrit) [中阿含經 (Madhyamāgama, T 26) no. 8, T 26, 429b14–c3; Tibetan: the sūtra as quoted in Śamathadeva’s Abhidharmakośaṭīkopāyikā, Derge no. 4094, ju 105a2–b2 (Honjō [3008]), and the same story in the Bhaiṣajyavastu of the Mūlasarvāstivāda Vinaya, Derge no. 1, kha 261a7–262a1; compare AN 7.62 (IV 104–105)] | identified (K. Kano) |
 | SHT 2094 | SHT IX | undetermined | **Abhidharmakośakārikā** III 54–56 and 61–62, the verses without the Bhāṣya [Kośa III 54–56, 61–62] | identified |
 | SHT 2098 | SHT IX | undetermined | the **Rāṣṭrapālasūtra** (Madhyamāgama): the four kinds of decline for which men go forth (MN 82) (lost in Sanskrit) [中阿含經 T 26, 626a27–b20] | identified |
+| SHT 2108 | SHT IX | undetermined | **Buddhacarita** 13.1–11: Māra is alarmed and speaks to the Bodhisattva [Buddhacarita 13.1–11 (ed. Johnston)] | identified |
 | SHT 2127 | SHT IX | undetermined | **Mahāvadānasūtra**, prologue (piece a) [MAV, ed. Fukita, pp. 32–34] | plausible |
 | SHT 2168 | SHT IX | not yet identified | Gaṇḍavyūha: Sudhana attains the same qualities as the bodhisattvas and the night goddess (the list of “fellowships”, sabhāgatā) [Gaṇḍavyūha, ed. Vaidya, 266; Buddhāvataṃsaka, 大方廣佛華嚴經 T 279, 396c14–397a17; Tibetan D 44, a 182a3–b3 (reference from Kano)] | identified (K. Kano) |
 | SHT 2180 | SHT IX | not yet identified | Dhvajāgrakeyūrādhāraṇī (佛說無能勝幡王如來莊嚴陀羅尼經, T 943): the Buddha gives the protective spell to Indra [Dhvajāgrakeyūrādhāraṇī (Sanskrit, ed. Giunta); 佛說無能勝幡王如來莊嚴陀羅尼經 T 943, 98b20–c9; Tibetan D 612, ba 45b2 ff. (reference from Kano)] | identified (K. Kano) |
@@ -479,7 +480,10 @@ Fourteen more fragments are fixed by type of text only.
 | FK 895 | XIII | no identification | Pañcapāramitānirdeśa (“Exposition of the Five Perfections”), chapter on giving, end of section 8 and section 9: the Bodhisattva gives without distinctions, and the simile of the prince who rewards his attendants [Tibetan Derge no. 181, mdo sde, tsa 28b1–6 (side A) and 29b7–30a6 (side B); 大般若波羅蜜多經, 11th assembly, 大般若波羅蜜多經(第1卷-第200卷) T 220 (7), 1017b27–c12 and 1018a24–b4] | identified (K. Kano) |
 | FK 917 | XIII | Prajñāpāramitā? Possibly the same manuscript as FK 916 | Pañcapāramitānirdeśa (“Exposition of the Five Perfections”), chapter on meditation, section 4: the Buddhas do not allow the Bodhisattva to enter the attainment of cessation [Tibetan Derge no. 181, mdo sde, tsa 74a6–b2 (side A) and 75a6–b3 (side B); 大般若波羅蜜多經, 14th assembly, 大般若波羅蜜多經(第1卷-第200卷) T 220 (7), 1064b13–19 and 1064c15–29] | identified (K. Kano) |
 | FK 1047 | XIII | Prajñāpāramitā? | Larger Prajñāpāramitā, chapter on the entrusting of the text to Ānanda: words can be measured, the perfection of wisdom cannot [Aṣṭādaśasāhasrikā Prajñāpāramitā, Gilgit text (AdSPG, ed. Conze) I 82–83; 大般若波羅蜜多經(第1卷-第200卷) T 220, second assembly (第二分), vol. 7, 314a23–b13] | identified (K. Kano) |
+| Or.15001/2 | BLSF II.1 | Prajñāpāramitā text? | **Larger Prajñāpāramitā**: gifts and meditation dedicated to awakening, with and without the perfection of wisdom [Pañcaviṃśatisāhasrikā IV, ed. Kimura, p. 170; 摩訶般若波羅蜜經 T 223, 345a10–21] | plausible |
+| Or.15001/36 | BLSF II.1 | Prajñāpāramitā text? | **Vajracchedikā** §10, on the adornment of buddha-fields, in the form of Kumārajīva’s translation; the side printed second comes first [Vajracchedikā §10a–c; 金剛般若波羅蜜經 T 235, 749c17–21] | plausible |
 | Or.15003/20 | BLSF I | no title | **Prasādanīyasūtra** (Dīrghāgama; Pāli Sampasādanīya, DN 28): the Buddha’s unsurpassed qualities, the attainments of vision and the factors of awakening [DN III 104–106] | identified |
+| Or.15003/61 | BLSF I | unidentified | **Udānavarga** 17.8–10, the chapter on water; the side printed second comes first [Udānavarga 17.8c–10d (ed. Bernhard)] | identified |
 | Or.15003/79 | BLSF I | unidentified | the **Māgandikasūtra** of the Madhyamāgama (MĀ 153, 鬚閑提經, 中阿含經 T 26) (lost in Sanskrit) [中阿含經 T 26, 672a29–b25] | plausible |
 | Or.15003/90 | BLSF I | no title | **Jinarṣabhasūtra** (Dīrghāgama; Pāli Janavasabhasutta, DN 18): the yakṣa makes himself heard and names himself; the assembly of the Thirty-three [DN II 205–208; 長阿含經 T 1, 34c–35b] | identified |
 | Or.15003/122 | BLSF I | no title | Sermon on living with respect towards one’s fellows, worded as in the **Śayanāsanavastu** [AN 5.21–22] | plausible |
@@ -492,6 +496,7 @@ Fourteen more fragments are fixed by type of text only.
 | Or.15003/216 | BLSF I | no title | **Prātimokṣasūtra**, Niḥsargika 7–8: robes accepted from a householder | identified |
 | Or.15003/245 | BLSF I | no title | **Bhayabhairavasūtra** (Dīrghāgama; Pāli MN 4): the Buddha among those pure in conduct who live in the forest; how he dispelled fear in whatever posture it came [MN I 17–21] | identified |
 | Or.15007/2 | BLSF III.1 | no title and no note | Uttaragrantha of the Mūlasarvāstivāda Vinaya, Vṛttakhaṇḍaka (chapter on duties) of the Mātṛkā: what a pupil must do when his preceptor falls into a wrong view (lost in Sanskrit) [Derge Kanjur no. 7, ’Dul ba, Pa 303a3–6 (the sentence on wrong view and the two that follow it); the Sanskrit of the passage just before it is in Or.15009/554] | identified (K. Kano) |
+| Or.15007/44 | BLSF III.1 | Bhikṣuprātimokṣavibhaṅga? | **Sarvāstivāda Vinaya**, first pārājika: Sudinna’s mother and his former wife (the story was recognised by the editors) (lost in Sanskrit) [十誦律 T 1435, 1a22–b7] | editors’ lead |
 | Or.15007/145 | BLSF III.1 | unidentified | Prakaraṇapāda (品類足論), chapter on the seven topics: definitions of the six elements and of the ten mental factors that accompany every thought (lost in Sanskrit) [阿毘達磨品類足論 T 1542, 699c3–14; the older translation is 眾事分阿毘曇論 T 1541, 635a1–8] | identified (K. Kano) |
 | Or.15007/151 | BLSF III.1 | unidentified | **Pañcavastuka** (Prakaraṇa, ch. 1): the definitions of visible form, sound, smell and taste; the side printed second comes first (lost in Sanskrit) [薩婆多宗五事論 T 1556, 996a2–13; 阿毘達磨品類足論 T 1542, 692c16–27] | identified |
 | Or.15007/230 | BLSF III.1 | unidentified | **Saṃyuktāgama 934**: Ānanda answers Mahānāma on the morality, concentration and wisdom of the trainee and of the adept (Pāli AN 3.73); the side printed second comes first (lost in Sanskrit) [雜阿含經 T 99, 239a7–21; AN I 219–220] | identified |
@@ -503,6 +508,7 @@ Fourteen more fragments are fixed by type of text only.
 | Or.15007/537 | BLSF III.1 | no title | **Saṃyuktāgama 263**: effort without cultivation; the hen and her eggs (Pāli SN 22.101) (lost in Sanskrit) [雜阿含經 T 99, 67a25–b5] | identified |
 | Or.15007/563 | BLSF III.1 | unidentified, no title and no note | Saṃyuktāgama, discourse 482 of the Chinese version: Anāthapiṇḍada’s three months of gifts, the Buddha’s advice not to be content with this but to train in the joy of seclusion, and Śāriputra’s praise (lost in Sanskrit) [雜阿含經 T 99, 122c24–123a18; Pāli: Aṅguttaranikāya 5.176; another Sanskrit manuscript: SHT VI 1406] | identified (K. Kano) |
 | Or.15007/566 | BLSF III.1 | not identified | Sūtra on Poverty of the Madhyamāgama (貧窮經, no. 125), the counterpart of the Pāli Iṇasutta: the evil-doer compared with a debtor who ends in bonds, from the last part of the prose to the closing verses (lost in Sanskrit) [中阿含經 T 26, 614b25–c28; compare Aṅguttaranikāya 6.45 (AN III 353–354)] | identified (K. Kano) |
+| Or.15007/625 | BLSF III.1 | unidentified | **Udānavarga** 15.12–26, the chapter on mindfulness: the refrain “the disciples of Gautama awake to a good awakening”; the verses cannot be numbered [Udānavarga 15.12–26 (ed. Bernhard)] | identified |
 | Or.15007/666 | BLSF III.1 | unidentified | Uttaragrantha of the Mūlasarvāstivāda Vinaya, Vṛttakhaṇḍaka (chapter on duties) of the Mātṛkā: rules for the needle, the needle case and gruel (lost in Sanskrit) [Derge Kanjur no. 7, ’Dul ba, Pa 285b4–286a2; other Sanskrit manuscripts of the same place: Or.15009/57, Or.15009/443 and Or.15007/504] | plausible (K. Kano) |
 | Or.15008/35 | BLSF III.1 | Prajñāpāramitā text? | Larger Prajñāpāramitā: how the bodhisattva fulfils the perfection of patience among dharmas without marks, and then the perfection of vigour [Pañcaviṃśatisāhasrikā Prajñāpāramitā, ed. Kimura VI–VIII, pp. 21–23; Aṣṭādaśasāhasrikā Prajñāpāramitā, ed. Conze II, pp. 16–17] | identified (K. Kano) |
 | Or.15008/40 | BLSF III.1 | unidentified, no title | Larger Prajñāpāramitā, chapter on rejoicing and dedication: rejoicing in the merits of buddhas, solitary buddhas and disciples, and dedicating them to supreme awakening [Pañcaviṃśatisāhasrikā Prajñāpāramitā, ed. Kimura II–III, pp. 139–140] | identified (K. Kano) |
@@ -565,6 +571,7 @@ Fourteen more fragments are fixed by type of text only.
 | Or.15010/202 | BLSF II.1 | Prajñāpāramitā text? | Larger Prajñāpāramitā, chapter on whether a bodhisattva’s destiny is fixed and whether he can be born in a bad state. The wording is closer to the Gilgit version in 18,000 lines (Aṣṭādaśasāhasrikā) than to the printed Pañcaviṃśatisāhasrikā [Pañcaviṃśatisāhasrikā, ed. Kimura, VI–VIII, 130–131; Aṣṭādaśasāhasrikā from Gilgit, chapter 78, ed. Conze, II 106–108; compare 摩訶般若波羅蜜經 T 223, 409b] | identified (K. Kano) |
 | Or.15010/204 | BLSF II.1 | no title | **Ratnaketuparivarta** (寶星陀羅尼經, T 402): the bodhisattva who since Krakucchanda has taken a woman’s form as healer of the 404 diseases [T 402, 572b23–573a1] | identified |
 | Or.15010/209 | BLSF II.1 | no identification | Candragarbha section of the Mahāsaṃnipāta (大方等大集經月藏分), chapter 20 on the extinction of the teaching: verses prophesying the disasters that follow when the monks of Kauśāmbī have killed one another [T 397, 379a21–b29; the same verses in Tibetan in Atiśa’s Mahāsūtrasamuccaya, Derge no. 3961, 133b–134a; compare the prose version, Derge no. 356, 217b–220b] | identified (K. Kano) |
+| Or.15015/234 | BLSF III.1 | unidentified | **Udānavarga** 10.3–12, the chapter on faith [Udānavarga 10.3c–12b (ed. Bernhard)] | identified |
 | IOL San 397 | BLSF I | not yet identified: a Mahāyāna charm | The victory verses of the **Mahāsāhasrapramardanī** (“the Buddha has defeated Māra, the Dharma what is not Dharma … water has defeated fire”), in another wording | plausible |
 | IOL San 664 | BLSF II.1 | Ratnaketuparivarta | **Ratnaketuparivarta**: the Buddha entrusts the Dharma to the world-guardians | already identified (K. Wille, BLSF II.1) |
 | SI P/16 no. 2 | MO 4/4 | explanation of the term *śūnyatāsamādhi* | **A commentary on the Jñānaprasthāna**, chapter on concentration: who possesses the samādhi of emptiness of the past and that of wishlessness of the present, and in which states (lost in Sanskrit) [Mahāvibhāṣā, 阿毘達磨大毘婆沙論 T 1545, 921a29–b21; 阿毘達磨發智論 T 1544, 1020a] | identified |
