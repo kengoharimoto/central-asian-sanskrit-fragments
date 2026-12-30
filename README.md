@@ -17,7 +17,7 @@ catalogues only. Privately shared material and what rests on it are left out (se
 
 | | Berlin (SHT) | British Library | St Petersburg | all |
 |---|---|---|---|---|
-| identified | 288 | 77 | 6 | 371 |
+| identified | 291 | 77 | 6 | 374 |
 | plausible | 98 | 15 | 1 | 114 |
 | confirms a lead the editors give | 6 | 4 | – | 10 |
 | already identified elsewhere | 36 | 3 | – | 39 |
@@ -48,6 +48,7 @@ Fourteen more fragments are fixed by type of text only.
 | fragment | edition | catalogue | result | status |
 |---|---|---|---|---|
 | SHT 23 | SHT I | Stücke aus Schenkungsformularen | leaf b: the three **verses in praise of buttermilk**, added by a second hand, are kept in the medical nighaṇṭus (Rājanighaṇṭu 15.56–57; Bhāvaprakāśa, takravarga 7) [Rājanighaṇṭu 15.56–57; Bhāvaprakāśa, takravarga 7] | identified |
+| SHT 30 l 1 | SHT IV | not identified (Saṃyuktāgama manuscript) | **Saṃyuktāgama 272**: one who goes forth and still lives as a fool, and the three bad thoughts (Pāli SN 22.80, Piṇḍolya); side B comes first (lost in Sanskrit) [雜阿含經 T 99, 72a15–25; SN III 93] | identified |
 | SHT 30 i 1–2 | SHT IV | unidentified pieces kept with a Saṃyuktāgama manuscript | Jñānaprasthāna, chapter on the great elements, section on what is appropriated (大種蘊 執受納息): how many of the practices are cultivated in the present and how many in the future on the path to the supernormal knowledges (lost in Sanskrit) [阿毘達磨發智論 T 1544, 990c17–991b4 (Kano: 990b29–991a5); 阿毘曇八犍度論 T 1543, 866b19–c20 (Kano: 866b)] | identified (K. Kano) |
 | SHT 30 k | SHT IV | unidentified piece kept with a Saṃyuktāgama manuscript | Jñānaprasthāna, chapter on the fetters, section on the unwholesome (結蘊 不善納息): in which realm the fetters fall and are found, and which of them five kinds of persons possess (lost in Sanskrit) [阿毘達磨發智論 T 1544, 932a9–b7; 阿毘曇八犍度論 T 1543, 787c24–788a20] | identified (K. Kano) |
 | SHT 30 m | SHT IV | unidentified piece kept with a Saṃyuktāgama manuscript | Saṃyuktāgama, sūtra 110, the debate with the Jain Saccaka or Satyaka (薩遮尼犍子; Pāli Cūḷasaccakasutta, MN 35): the similes of the Licchavi Durmukha (lost in Sanskrit) [雜阿含經 T 99, 36b25–c8; MN 35, I 234] | identified (K. Kano) |
@@ -86,6 +87,7 @@ Fourteen more fragments are fixed by type of text only.
 | SHT 989 | SHT III | Abhidharma-Text | a **Vibhāṣā on the *smṛtyupasthānas***, with the wording of the Mahāvibhāṣā; the two blocks stand in the reverse order (lost in Sanskrit) [阿毘達磨大毘婆沙論 T 1545, 943a3–17 (side A); 942a28–b13 (side B)] | identified |
 | SHT 995 | SHT III | Sūtra-Fragment | **Brahmajālasūtra**: from the “minor matters of morality” to the “other dharmas, deep …” by which the Tathāgata is rightly praised [長阿含經 T 1, 89c18–21 (DĀ 21); DN 1 (I 12)] | plausible |
 | SHT 1009 | SHT III | undetermined | the dhāraṇī taught to Śakra against the asuras’ magic: the Sanskrit of **金有陀羅尼經** (T 2910; Dunhuang) (lost in Sanskrit) [T 2910 (T 85, 1455c)] | identified |
+| SHT 1022 b–g | SHT V | undetermined | **larger Prajñāpāramitā** (Aṣṭādaśasāhasrikā, as piece a), two leaves: b and c, the bodhisattva who has mounted the Great Vehicle; d–g, the marks that are no marks [Pañcaviṃśatisāhasrikā (ed. Kimura) I-2, pp. 44–46, and IV, pp. 68–70; 摩訶般若波羅蜜經 T 223, 247a21–c14 and 325b23–326a9] | identified |
 | SHT 1026 | SHT V | undetermined | **Saṃyuktāgama 975** (the wanderer 補縷低迦); side B comes first (lost in Sanskrit) [雜阿含經 T 99, 252b7–20] | identified |
 | SHT 1032 | SHT V | Sūtra-Fragment | two short sūtras on **good and bad conduct**: side V as the second half of AN 2.19 (cf. Saṃyuktāgama 1245), side R as Saṃyuktāgama 1244 (lost in Sanskrit) [A I 58; 雜阿含經 T 99, 341b17–24; T 99, 341a8–13] | plausible |
 | SHT 1040 | SHT V | Vinayavibhaṅga (?), discussion of pātayantika rules | Vinayavibhaṅga of the Mūlasarvāstivādins, pātayantika 30 (food obtained through a nun’s praise): the opening story, preceded by the end of the explanation of pātayantika 29 (lost in Sanskrit) [根本說一切有部毘奈耶 T 1442, 808a28–b21 (for lines B 1–2 cf. 807c29–808a1); Tibetan D 3, ja 104b4–105b4 (reference from Kano)] | identified (K. Kano) |
@@ -453,6 +455,7 @@ Fourteen more fragments are fixed by type of text only.
 | SHT 4756 | SHT XI | undetermined | **Abhidharmakośabhāṣya** on 4.56 (who is a field of merit) and 4.58 (madness), fragment b [ed. Pradhan 232–234; 阿毘達磨俱舍論 T 1558, 83a9–18; 阿毘達磨俱舍釋論 T 1559, 239b1–7] | identified |
 | SHT 4763 | SHT XI | a: Sūtra-Fragment, Saṃyuktāgama 622; b: undetermined | **Saṃyuktāgama 622**: Āmrapālī's invitation and meal (parallel in the Mahāparinirvāṇasūtra) [雜阿含經 T 99, 174a12–b1] | already identified (J. Chung and K. Wille, SHT XI) |
 | SHT 4764, piece a | SHT XI | not yet identified | Doṇa Sūtra, Madhyamāgama 158 (頭那經), counterpart of the Pāli Doṇabrāhmaṇasutta: the five kinds of brahmin (lost in Sanskrit) [中阿含經 T 26, 680b–681c; Aṅguttaranikāya 5.192] | identified (K. Kano) |
+| SHT 4765 a | SHT XI | undetermined | the **sermon on the complete lay follower** as in Saṃyuktāgama 929 (cf. Pāli AN 8.25) (lost in Sanskrit) [雜阿含經 T 99, 237a3–9; 別譯雜阿含經 T 100, 431c14–20] | identified |
 | SHT 4820 | SHT XI | not yet identified | Saṃyuktāgama 917–919 (雜阿含經, T 99): horses and persons that have or lack speed, colour and good build (lost in Sanskrit) [T 99, 232b24–233b; compare Aṅguttaranikāya 9.22] | plausible (K. Kano) |
 | SHT 4943 | SHT XI | not yet identified | Saṃyuktāgama 968 (雜阿含經, T 99): the householder Anāthapiṇḍada argues with ascetics of other schools about their views (lost in Sanskrit) [T 99, 248c6–249a28; Sanskrit edited by N. Hosoda, Anāthapiṇḍada, §§ 8–13; compare Aṅguttaranikāya 10.93] | plausible (K. Kano) |
 | SHT 5135 | SHT XI | probably an Abhidharma text (the editor compares SHT IX 2070 and SHT X 3444) | Prakaraṇapāda (Chinese translation 阿毘達磨品類足論, T 1542), chapter of the Thousand Questions: questions on the twenty-two faculties (indriya) (lost in Sanskrit) [T 1542, 755a29–c1] | identified (K. Kano) |
