@@ -18,7 +18,7 @@ catalogues only. Privately shared material and what rests on it are left out (se
 | | Berlin (SHT) | British Library | St Petersburg | all |
 |---|---|---|---|---|
 | identified | 342 | 92 | 6 | 440 |
-| plausible | 101 | 16 | 1 | 118 |
+| plausible | 98 | 15 | 1 | 114 |
 | confirms a lead the editors give | 6 | 3 | – | 9 |
 | already identified elsewhere | 36 | 3 | – | 39 |
 
@@ -35,11 +35,11 @@ Thirteen more fragments are fixed by type of text only.
   fragment, and what is known of other fragments of the same text, stands in its row and on its card.
   Not checked, for these as for the other rows: Chung 2008 and Chung and Fukita 2011.
 
-- **Nine rows** (5 identified, 4 plausible; 31 December 2026) come from a search of the Vinaya and the treatises of the
-  Tibetan canon, and from matches put aside earlier because the catalogue had a label: SHT 968, 1184, 1388 + 4279, 1511,
-  1806, 1903, 1906, Or.15009/327 and Or.15015/134. How they were found is told in [`methods.html`](methods.html#tibetan).
+- **Five rows** (all identified; 31 December 2026) come from a search of the Vinaya and the treatises of the
+  Tibetan canon, and from matches put aside earlier because the catalogue had a label: SHT 1388 + 4279, 1511, 1806, 1906
+  and Or.15009/327. How they were found is told in [`methods.html`](methods.html#tibetan).
 
-- **SHT XII (2017) and XIII (2026)** are not held here. K. Kano looked the Berlin rows up in them, except the nine just named.
+- **SHT XII (2017) and XIII (2026)** are not held here. K. Kano looked the Berlin rows up in them, except the four just named.
 - The parallel and the basis of every row are in [`results/findings.md`](results/findings.md).
 - [`FINDINGS.html`](FINDINGS.html) is the same table as a web page, and `evidence-1.html` to `evidence-10.html`
   are its evidence pages (the ninth for the rows of the second reading, the tenth for those of K. Kano): for each row a card that sets the fragment's printed transliteration beside the passage
@@ -90,7 +90,6 @@ Thirteen more fragments are fixed by type of text only.
 | SHT 950 | SHT III | Sūtra-Fragment | **Gaṇḍavyūha**, Nidānaparivarta: the verses of the bodhisattvas who have come from the ten directions [ed. Vaidya pp. 18–19, vv. 13–26] | identified |
 | SHT 955 | SHT III | Sūtra-Fragment | the **Ugrasūtra** of the Madhyamāgama (MĀ 38, 郁伽長者經, 中阿含經 T 26) (lost in Sanskrit) [中阿含經 T 26, 480a3–25] | identified |
 | SHT 965 | SHT III | Sūtra-Fragment | the **simile of the burning head** in the self-examination sūtras, Madhyamāgama 110 (equally 95 and 96; AN 10.51ff.), fragment b (lost in Sanskrit) [中阿含經 T 26, 599a9–15] | plausible |
-| SHT 968 | SHT III | Sūtra-Fragment | the sūtras on **the four foods and the four streams of merit** (Saṃyuktāgama 838–841) (lost in Sanskrit) [雜阿含經 T 99, 214c25–215a24; also 299a17–b15] | plausible |
 | SHT 974 | SHT III | Ekottarikāgama | **Ekottarikāgama 16**, the hindrances | already identified (Tripāṭhī 1995) |
 | SHT 975 | SHT III | Ekottarikāgama | **Ekottarāgama** (ed. Tripāṭhī) 3.12–4.11, the mind | already identified (Tripāṭhī 1995; SHT VIII, Ergänzungen) |
 | SHT 989 | SHT III | Abhidharma-Text | a **Vibhāṣā on the *smṛtyupasthānas***, with the wording of the Mahāvibhāṣā; the two blocks stand in the reverse order (lost in Sanskrit) [阿毘達磨大毘婆沙論 T 1545, 943a3–17 (side A); 942a28–b13 (side B)] | identified |
@@ -129,7 +128,6 @@ Thirteen more fragments are fixed by type of text only.
 | SHT 1164 | SHT V | Sūtra-Fragment | **Saṃyuktāgama 355 and 356**: the sūtra on knowing ageing-and-death, its origin, cessation and path, and the opening of the forty-four cases of knowledge (≈ SN 12.33) (lost in Sanskrit) [雜阿含經 T 99, 99c4–26] | identified |
 | SHT 1165 | SHT V | undetermined | **Madhyamāgama 65** (烏鳥喻經, 中阿含經 T 26): the brahmin in the forest and the animals who leave the dried-up pond, afraid only of men (lost in Sanskrit) [中阿含經 T 26, 506b17–c] | identified |
 | SHT 1176 | SHT V | Abhidharma-Text | **Jñānaprasthāna**, the section on knowledge: which knowledges know each item, “except the knowledge of cessation and of the path” (lost in Sanskrit) [阿毘達磨發智論 T 1544, 964a3–11; 阿毘曇八犍度論 T 1543, 830a] | identified |
-| SHT 1184 | SHT V | Sūtra-Fragment mit Anklängen an das CPS | the sūtra on **the one person who arises in the world** (Ekapudgalasūtra), with Śāriputra as the one who turns the wheel after the Buddha (lost in Sanskrit) [D 4094, second part, 86b (quoted by Śamathadeva); cf. AN 1.13] | plausible |
 | SHT 1185 | SHT V | Sūtra- oder Vinaya-Fragment | ***Śivapathikāsūtra** (Madhyamāgama 139): the new monk who goes to the charnel ground [Tridaṇḍamālā 21.2; 中阿含經 T 26, 646c–647a] | plausible |
 | SHT 1187 b | SHT V | narrative text from a sūtra or the Vinaya, not yet identified | Sūtra with the simile of the nurse who removes an object from an infant’s mouth, as in Saṃyuktāgama (雜阿含經, T 99) no. 685 (counterpart of AN 5.7) (lost in Sanskrit) [T 99 (no. 685), 187b7–26; Aṅguttaranikāya 5.7 (III 6)] | identified (K. Kano) |
 | SHT 1188 | SHT V | Sūtra-Fragment | the **Buddha’s account of the second and third knowledges**, each closed by its name, as in Madhyamāgama 157 (lost in Sanskrit) [中阿含經 T 26, 680a18–b7] | plausible |
@@ -304,7 +302,6 @@ Thirteen more fragments are fixed by type of text only.
 | SHT 1881 | SHT VIII | undetermined | **Saṃyuktāgama 255**: Mahākātyāyana explains to the brahmin Lohitya the guarded and unguarded doors (SN 35.132) (lost in Sanskrit) [雜阿含經 T 99, 64a8–b] | identified |
 | SHT 1883 | SHT VIII | undetermined | the **great robber and the bad monk**, in triads, as in the Sarvāstivāda Vinaya, section of threes (cf. AN 5.103, 3.50) (lost in Sanskrit) [十誦律 T 1435, 356a13–b19] | identified |
 | SHT 1897 | SHT VIII | undetermined | **Nyāyānusāra** (Saṃghabhadra): the reply to the Sthavira on mental karma as the substance of the ānantarya acts; the leaf after SHT VIII 1917 (lost in Sanskrit) [阿毘達磨順正理論 T 1562, 586c29–587a21] | editors’ lead (the passage found by K. Kano); Kano 2027 |
-| SHT 1903 | SHT VIII | Abhidharma-Text | a commentary on the Abhidharmakośa not known elsewhere: **on verse 2.73**, the states of mind obtained when a defiled one arises (work not known elsewhere) [cf. Abhidharmakośabhāṣya on 2.73] | plausible |
 | SHT 1906 | SHT VIII | undetermined | a commentary on the Abhidharmakośa not known elsewhere: **on verse 3.25ab**, dependent origination as a series of states (work not known elsewhere) [cf. 阿毘達磨俱舍論 T 1558, 48c20 and 50a10–18] | identified |
 | SHT 1909 | SHT VIII | undetermined | **Madhyamāgama 117** (柔軟經, 中阿含經 T 26): the Buddha on the delicate life of his youth, the ponds and flowers laid out for him, the four bath attendants, the food in his father’s house (AN 3.38) (lost in Sanskrit) [中阿含經 T 26, 607c7–27; AN I 145] | identified |
 | SHT 1916 | SHT VIII | undetermined | the closing cases of the **Cīvaravastu** (robes sent through another monk), in a wording of its own [cf. Cīvaravastu (ed. N. Dutt, Gilgit Manuscripts III.2), end] | plausible |
@@ -646,7 +643,6 @@ Thirteen more fragments are fixed by type of text only.
 | Or.15010/202 | BLSF II.1 | Prajñāpāramitā text? | Larger Prajñāpāramitā, chapter on whether a bodhisattva’s destiny is fixed and whether he can be born in a bad state. The wording is closer to the Gilgit version in 18,000 lines (Aṣṭādaśasāhasrikā) than to the printed Pañcaviṃśatisāhasrikā [Pañcaviṃśatisāhasrikā, ed. Kimura, VI–VIII, 130–131; Aṣṭādaśasāhasrikā from Gilgit, chapter 78, ed. Conze, II 106–108; compare 摩訶般若波羅蜜經 T 223, 409b] | identified (K. Kano) |
 | Or.15010/204 | BLSF II.1 | no title | **Ratnaketuparivarta** (寶星陀羅尼經, T 402): the bodhisattva who since Krakucchanda has taken a woman’s form as healer of the 404 diseases [T 402, 572b23–573a1] | identified |
 | Or.15010/209 | BLSF II.1 | no identification | Candragarbha section of the Mahāsaṃnipāta (大方等大集經月藏分), chapter 20 on the extinction of the teaching: verses prophesying the disasters that follow when the monks of Kauśāmbī have killed one another [T 397, 379a21–b29; the same verses in Tibetan in Atiśa’s Mahāsūtrasamuccaya, Derge no. 3961, 133b–134a; compare the prose version, Derge no. 356, 217b–220b] | identified (K. Kano) |
-| Or.15015/134 | BLSF III.1 | unidentified | **Vinayavibhaṅga on Saṃghāvaśeṣa 4**: a monk who praises sexual service to himself; the school is open (lost in Sanskrit) [cf. Sarvāstivāda Vinaya, 十誦律 T 1435, 17a15–b19; D 3, first part, 224a–228a] | plausible |
 | Or.15015/234 | BLSF III.1 | unidentified | **Udānavarga** 10.3–12, the chapter on faith [Udānavarga 10.3c–12b (ed. Bernhard)] | identified |
 | IOL San 397 | BLSF I | not yet identified: a Mahāyāna charm | The victory verses of the **Mahāsāhasrapramardanī** (“the Buddha has defeated Māra, the Dharma what is not Dharma … water has defeated fire”), in another wording | plausible |
 | IOL San 664 | BLSF II.1 | Ratnaketuparivarta | **Ratnaketuparivarta**: the Buddha entrusts the Dharma to the world-guardians | already identified (K. Wille, BLSF II.1) |
