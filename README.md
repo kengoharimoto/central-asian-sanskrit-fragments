@@ -17,7 +17,7 @@ catalogues only. Privately shared material and what rests on it are left out (se
 
 | | Berlin (SHT) | British Library | St Petersburg | all |
 |---|---|---|---|---|
-| identified | 342 | 92 | 6 | 440 |
+| identified | 355 | 94 | 6 | 455 |
 | plausible | 98 | 15 | 1 | 114 |
 | confirms a lead the editors give | 6 | 3 | – | 9 |
 | already identified elsewhere | 36 | 3 | – | 39 |
